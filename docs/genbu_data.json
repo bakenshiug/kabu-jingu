@@ -1,58 +1,63 @@
 {
-  "generated_at": "2026-12-03T21:20:29.909729+00:00",
-  "generated_jst": "2026-12-04 06:20 JST",
+  "generated_at": "2026-12-04T10:55:40.134844+00:00",
+  "generated_jst": "2026-12-04 19:55 JST",
   "source": "yfinance quarterly_income_stmt",
   "metric": "売上YoY成長率＋加速度",
   "genbu": {
+    "AES": {
+      "grade": "B",
+      "note": "YoY +15.5% ↓",
+      "yoy": 15.5
+    },
     "AMD": {
       "grade": "A",
       "note": "YoY +44.7% ↓",
       "yoy": 44.7
-    },
-    "AOS": {
-      "grade": "D",
-      "note": "YoY -0.2% ↓",
-      "yoy": -0.2
-    },
-    "MMM": {
-      "grade": "C",
-      "note": "YoY +1.0% ↓",
-      "yoy": 1.0
     },
     "ABT": {
       "grade": "B",
       "note": "YoY +16.8% ↓",
       "yoy": 16.8
     },
-    "AES": {
-      "grade": "B",
-      "note": "YoY +15.5% ↓",
-      "yoy": 15.5
-    },
-    "ADBE": {
-      "grade": "C",
-      "note": "YoY +12.9% ↓",
-      "yoy": 12.9
-    },
-    "AFL": {
+    "AOS": {
       "grade": "D",
-      "note": "YoY -29.6% ↓",
-      "yoy": -29.6
+      "note": "YoY -0.2% ↓",
+      "yoy": -0.2
     },
     "ACN": {
       "grade": "C",
       "note": "YoY +6.2% ↓",
       "yoy": 6.2
     },
+    "ADBE": {
+      "grade": "C",
+      "note": "YoY +12.9% ↓",
+      "yoy": 12.9
+    },
     "ABBV": {
       "grade": "C",
       "note": "YoY +10.3% ↓",
       "yoy": 10.3
     },
+    "MMM": {
+      "grade": "C",
+      "note": "YoY +1.0% ↓",
+      "yoy": 1.0
+    },
+    "AFL": {
+      "grade": "D",
+      "note": "YoY -29.6% ↓",
+      "yoy": -29.6
+    },
     "APD": {
       "grade": "C",
       "note": "YoY +12.3% ↓",
       "yoy": 12.3
+    },
+    "AKAM": {
+      "grade": "C",
+      "note": "YoY +6.4% ↓",
+      "yoy": 6.4
     },
     "A": {
       "grade": "C",
@@ -64,40 +69,30 @@
       "note": "YoY +18.9% ↓",
       "yoy": 18.9
     },
-    "ALB": {
-      "grade": "B",
-      "note": "YoY +18.8% ↓",
-      "yoy": 18.8
-    },
-    "ARE": {
-      "grade": "D",
-      "note": "YoY -11.2% ↓",
-      "yoy": -11.2
-    },
-    "AKAM": {
-      "grade": "C",
-      "note": "YoY +6.4% ↓",
-      "yoy": 6.4
-    },
-    "ALGN": {
-      "grade": "C",
-      "note": "YoY +1.9% ↓",
-      "yoy": 1.9
-    },
     "ALLE": {
       "grade": "C",
       "note": "YoY +9.6% ↓",
       "yoy": 9.6
+    },
+    "ALB": {
+      "grade": "B",
+      "note": "YoY +18.8% ↓",
+      "yoy": 18.8
     },
     "LNT": {
       "grade": "A",
       "note": "YoY +33.7% ↓",
       "yoy": 33.7
     },
-    "GOOGL": {
-      "grade": "B",
-      "note": "YoY +24.7% ↓",
-      "yoy": 24.7
+    "ALGN": {
+      "grade": "C",
+      "note": "YoY +1.9% ↓",
+      "yoy": 1.9
+    },
+    "ARE": {
+      "grade": "D",
+      "note": "YoY -11.2% ↓",
+      "yoy": -11.2
     },
     "ALL": {
       "grade": "D",
@@ -109,11 +104,6 @@
       "note": "YoY +20.4% ↓",
       "yoy": 20.4
     },
-    "AMCR": {
-      "grade": "C",
-      "note": "YoY +6.7% ↓",
-      "yoy": 6.7
-    },
     "GOOG": {
       "grade": "B",
       "note": "YoY +24.7% ↓",
@@ -124,20 +114,30 @@
       "note": "YoY +3.6% ↓",
       "yoy": 3.6
     },
-    "AXP": {
-      "grade": "C",
-      "note": "YoY +8.9% ↓",
-      "yoy": 8.9
-    },
     "AEE": {
       "grade": "B",
       "note": "YoY +29.8% ↓",
       "yoy": 29.8
     },
+    "AMCR": {
+      "grade": "C",
+      "note": "YoY +6.7% ↓",
+      "yoy": 6.7
+    },
+    "GOOGL": {
+      "grade": "B",
+      "note": "YoY +24.7% ↓",
+      "yoy": 24.7
+    },
     "AEP": {
       "grade": "C",
       "note": "YoY +13.7% ↓",
       "yoy": 13.7
+    },
+    "AXP": {
+      "grade": "C",
+      "note": "YoY +8.9% ↓",
+      "yoy": 8.9
     },
     "AMT": {
       "grade": "C",
@@ -149,75 +149,80 @@
       "note": "YoY +4.1% ↓",
       "yoy": 4.1
     },
-    "AME": {
+    "AIG": {
       "grade": "B",
-      "note": "YoY +17.3% ↓",
-      "yoy": 17.3
-    },
-    "APH": {
-      "grade": "A",
-      "note": "YoY +81.0% ↓",
-      "yoy": 81.0
-    },
-    "AMGN": {
-      "grade": "C",
-      "note": "YoY +8.5% ↓",
-      "yoy": 8.5
+      "note": "YoY +16.4% ↓",
+      "yoy": 16.4
     },
     "AMP": {
       "grade": "C",
       "note": "YoY +6.8% ↓",
       "yoy": 6.8
     },
-    "AIG": {
-      "grade": "B",
-      "note": "YoY +16.4% ↓",
-      "yoy": 16.4
-    },
-    "APO": {
-      "grade": "D",
-      "note": "YoY -51.8% ↓",
-      "yoy": -51.8
-    },
-    "APP": {
+    "APA": {
       "grade": "A",
-      "note": "YoY +55.5% ↓",
-      "yoy": 55.5
+      "note": "YoY +30.9% ↓",
+      "yoy": 30.9
+    },
+    "AMGN": {
+      "grade": "C",
+      "note": "YoY +8.5% ↓",
+      "yoy": 8.5
+    },
+    "APH": {
+      "grade": "A",
+      "note": "YoY +81.0% ↓",
+      "yoy": 81.0
     },
     "AON": {
       "grade": "C",
       "note": "YoY +2.6% ↓",
       "yoy": 2.6
     },
+    "AME": {
+      "grade": "B",
+      "note": "YoY +17.3% ↓",
+      "yoy": 17.3
+    },
+    "APO": {
+      "grade": "D",
+      "note": "YoY -51.8% ↓",
+      "yoy": -51.8
+    },
     "AAPL": {
       "grade": "C",
       "note": "YoY +11.7% ↓",
       "yoy": 11.7
-    },
-    "APA": {
-      "grade": "A",
-      "note": "YoY +30.9% ↓",
-      "yoy": 30.9
-    },
-    "AMAT": {
-      "grade": "B",
-      "note": "YoY +24.8% ↓",
-      "yoy": 24.8
     },
     "ADI": {
       "grade": "A",
       "note": "YoY +39.6% ↓",
       "yoy": 39.6
     },
-    "ACGL": {
-      "grade": "D",
-      "note": "YoY -10.6% ↓",
-      "yoy": -10.6
+    "AMAT": {
+      "grade": "B",
+      "note": "YoY +24.8% ↓",
+      "yoy": 24.8
     },
     "APTV": {
       "grade": "C",
       "note": "YoY +2.3% ↓",
       "yoy": 2.3
+    },
+    "APP": {
+      "grade": "A",
+      "note": "YoY +55.5% ↓",
+      "yoy": 55.5
+    },
+    "ACGL": {
+      "grade": "D",
+      "note": "YoY -10.6% ↓",
+      "yoy": -10.6
+    },
+    "AJG": {
+      "grade": "B",
+      "note": "YoY +18.2% ↓",
+      "yoy": 18.2
     },
     "ADM": {
       "grade": "C",
@@ -234,6 +239,16 @@
       "note": "YoY -13.5% ↓",
       "yoy": -13.5
     },
+    "AIZ": {
+      "grade": "C",
+      "note": "YoY +9.2% ↓",
+      "yoy": 9.2
+    },
+    "ADSK": {
+      "grade": "B",
+      "note": "YoY +16.1% ↓",
+      "yoy": 16.1
+    },
     "T": {
       "grade": "C",
       "note": "YoY +5.3% ↓",
@@ -244,125 +259,105 @@
       "note": "YoY +8.0% ↓",
       "yoy": 8.0
     },
-    "AJG": {
+    "AXON": {
       "grade": "B",
-      "note": "YoY +18.2% ↓",
-      "yoy": 18.2
-    },
-    "AIZ": {
-      "grade": "C",
-      "note": "YoY +9.2% ↓",
-      "yoy": 9.2
-    },
-    "AZO": {
-      "grade": "C",
-      "note": "YoY +5.6% ↓",
-      "yoy": 5.6
-    },
-    "ADSK": {
-      "grade": "B",
-      "note": "YoY +16.1% ↓",
-      "yoy": 16.1
+      "note": "YoY +27.8% ↓",
+      "yoy": 27.8
     },
     "ADP": {
       "grade": "C",
       "note": "YoY +6.1% ↓",
       "yoy": 6.1
     },
-    "AVY": {
-      "grade": "C",
-      "note": "YoY +5.2% ↓",
-      "yoy": 5.2
-    },
-    "BALL": {
-      "grade": "B",
-      "note": "YoY +23.9% ↓",
-      "yoy": 23.9
-    },
-    "AXON": {
-      "grade": "B",
-      "note": "YoY +27.8% ↓",
-      "yoy": 27.8
-    },
     "BKR": {
       "grade": "C",
       "note": "YoY +14.5% ↓",
       "yoy": 14.5
     },
-    "BAX": {
+    "AZO": {
       "grade": "C",
-      "note": "YoY +5.0% ↓",
-      "yoy": 5.0
+      "note": "YoY +5.6% ↓",
+      "yoy": 5.6
+    },
+    "AVY": {
+      "grade": "C",
+      "note": "YoY +5.2% ↓",
+      "yoy": 5.2
     },
     "BDX": {
       "grade": "C",
       "note": "YoY +5.4% ↓",
       "yoy": 5.4
     },
+    "BALL": {
+      "grade": "B",
+      "note": "YoY +23.9% ↓",
+      "yoy": 23.9
+    },
     "BAC": {
       "grade": "C",
       "note": "YoY +9.2% ↓",
       "yoy": 9.2
     },
-    "BRK-B": {
-      "grade": "B",
-      "note": "YoY +18.9% ↓",
-      "yoy": 18.9
+    "BAX": {
+      "grade": "C",
+      "note": "YoY +5.0% ↓",
+      "yoy": 5.0
     },
     "BBY": {
       "grade": "C",
       "note": "YoY +3.6% ↓",
       "yoy": 3.6
     },
+    "BRK-B": {
+      "grade": "B",
+      "note": "YoY +18.9% ↓",
+      "yoy": 18.9
+    },
     "BIIB": {
       "grade": "C",
       "note": "YoY +10.6% ↓",
       "yoy": 10.6
-    },
-    "TECH": {
-      "grade": "C",
-      "note": "YoY +4.6% ↓",
-      "yoy": 4.6
     },
     "BX": {
       "grade": "C",
       "note": "YoY +6.4% ↓",
       "yoy": 6.4
     },
-    "BE": {
-      "grade": "A",
-      "note": "YoY +138.1% ↓",
-      "yoy": 138.1
-    },
-    "BNY": {
+    "TECH": {
       "grade": "C",
-      "note": "YoY +12.7% ↓",
-      "yoy": 12.7
-    },
-    "BA": {
-      "grade": "C",
-      "note": "YoY +6.3% ↓",
-      "yoy": 6.3
+      "note": "YoY +4.6% ↓",
+      "yoy": 4.6
     },
     "BLK": {
       "grade": "B",
       "note": "YoY +19.1% ↓",
       "yoy": 19.1
     },
+    "BE": {
+      "grade": "A",
+      "note": "YoY +138.1% ↓",
+      "yoy": 138.1
+    },
     "XYZ": {
       "grade": "C",
       "note": "YoY +9.9% ↓",
       "yoy": 9.9
+    },
+    "BA": {
+      "grade": "C",
+      "note": "YoY +6.3% ↓",
+      "yoy": 6.3
     },
     "BKNG": {
       "grade": "D",
       "note": "YoY -1.3% ↓",
       "yoy": -1.3
     },
-    "BSX": {
+    "BNY": {
       "grade": "C",
-      "note": "YoY +1.5% ↓",
-      "yoy": 1.5
+      "note": "YoY +12.7% ↓",
+      "yoy": 12.7
     },
     "BMY": {
       "grade": "C",
@@ -379,75 +374,70 @@
       "note": "YoY +5.0% ↓",
       "yoy": 5.0
     },
-    "BXP": {
+    "BSX": {
       "grade": "C",
-      "note": "YoY +4.6% ↓",
-      "yoy": 4.6
-    },
-    "BF-B": {
-      "grade": "D",
-      "note": "YoY -1.4% ↓",
-      "yoy": -1.4
+      "note": "YoY +1.4% ↓",
+      "yoy": 1.4
     },
     "BRO": {
       "grade": "C",
       "note": "YoY +9.7% ↓",
       "yoy": 9.7
     },
-    "CDNS": {
-      "grade": "B",
-      "note": "YoY +22.0% ↓",
-      "yoy": 22.0
-    },
     "BG": {
       "grade": "C",
       "note": "YoY +7.4% ↓",
       "yoy": 7.4
+    },
+    "BF-B": {
+      "grade": "D",
+      "note": "YoY -1.4% ↓",
+      "yoy": -1.4
+    },
+    "BXP": {
+      "grade": "C",
+      "note": "YoY +4.6% ↓",
+      "yoy": 4.6
     },
     "CHRW": {
       "grade": "B",
       "note": "YoY +29.5% ↓",
       "yoy": 29.5
     },
-    "CPT": {
-      "grade": "D",
-      "note": "YoY -3.9% ↓",
-      "yoy": -3.9
-    },
-    "CAH": {
-      "grade": "C",
-      "note": "YoY +5.5% ↓",
-      "yoy": 5.5
-    },
-    "CCL": {
-      "grade": "C",
-      "note": "YoY +3.5% ↓",
-      "yoy": 3.5
-    },
-    "CARR": {
-      "grade": "C",
-      "note": "YoY +12.3% ↓",
-      "yoy": 12.3
+    "CDNS": {
+      "grade": "B",
+      "note": "YoY +22.0% ↓",
+      "yoy": 22.0
     },
     "COF": {
       "grade": "C",
       "note": "YoY +6.4% ↓",
       "yoy": 6.4
     },
+    "CAH": {
+      "grade": "C",
+      "note": "YoY +5.5% ↓",
+      "yoy": 5.5
+    },
+    "CPT": {
+      "grade": "D",
+      "note": "YoY -3.9% ↓",
+      "yoy": -3.9
+    },
     "CASY": {
       "grade": "B",
       "note": "YoY +24.3% ↓",
       "yoy": 24.3
     },
+    "CCL": {
+      "grade": "C",
+      "note": "YoY +3.5% ↓",
+      "yoy": 3.5
+    },
     "CAT": {
       "grade": "B",
       "note": "YoY +17.3% ↓",
       "yoy": 17.3
-    },
-    "CBRE": {
-      "grade": "C",
-      "note": "YoY +12.7% ↓",
-      "yoy": 12.7
     },
     "CBOE": {
       "grade": "B",
@@ -459,35 +449,40 @@
       "note": "YoY +42.4% ↓",
       "yoy": 42.4
     },
+    "CARR": {
+      "grade": "C",
+      "note": "YoY +12.3% ↓",
+      "yoy": 12.3
+    },
+    "CBRE": {
+      "grade": "C",
+      "note": "YoY +12.7% ↓",
+      "yoy": 12.7
+    },
     "CDW": {
       "grade": "B",
       "note": "YoY +17.7% ↓",
       "yoy": 17.7
-    },
-    "COR": {
-      "grade": "C",
-      "note": "YoY +5.1% ↓",
-      "yoy": 5.1
-    },
-    "CNC": {
-      "grade": "C",
-      "note": "YoY +1.9% ↓",
-      "yoy": 1.9
     },
     "CNP": {
       "grade": "C",
       "note": "YoY +10.2% ↓",
       "yoy": 10.2
     },
-    "SCHW": {
-      "grade": "B",
-      "note": "YoY +16.9% ↓",
-      "yoy": 16.9
+    "CNC": {
+      "grade": "C",
+      "note": "YoY +1.9% ↓",
+      "yoy": 1.9
     },
     "CF": {
       "grade": "C",
       "note": "YoY +12.1% ↓",
       "yoy": 12.1
+    },
+    "COR": {
+      "grade": "C",
+      "note": "YoY +5.1% ↓",
+      "yoy": 5.1
     },
     "CVX": {
       "grade": "A",
@@ -499,30 +494,35 @@
       "note": "YoY -2.2% ↓",
       "yoy": -2.2
     },
-    "CB": {
-      "grade": "D",
-      "note": "YoY -0.1% ↓",
-      "yoy": -0.1
-    },
-    "CMG": {
+    "CHTR": {
       "grade": "C",
-      "note": "YoY +9.6% ↓",
-      "yoy": 9.6
+      "note": "YoY +9.1% ↓",
+      "yoy": 9.1
+    },
+    "SCHW": {
+      "grade": "B",
+      "note": "YoY +16.9% ↓",
+      "yoy": 16.9
     },
     "CHD": {
       "grade": "C",
       "note": "YoY +6.4% ↓",
       "yoy": 6.4
     },
-    "CIEN": {
-      "grade": "A",
-      "note": "YoY +37.0% ↓",
-      "yoy": 37.0
-    },
-    "CHTR": {
+    "CI": {
       "grade": "C",
-      "note": "YoY +9.1% ↓",
-      "yoy": 9.1
+      "note": "YoY +5.6% ↓",
+      "yoy": 5.6
+    },
+    "CMG": {
+      "grade": "C",
+      "note": "YoY +9.6% ↓",
+      "yoy": 9.6
+    },
+    "CB": {
+      "grade": "D",
+      "note": "YoY -0.1% ↓",
+      "yoy": -0.1
     },
     "CTAS": {
       "grade": "C",
@@ -534,60 +534,65 @@
       "note": "YoY -6.2% ↓",
       "yoy": -6.2
     },
-    "CSCO": {
-      "grade": "B",
-      "note": "YoY +24.4% ↓",
-      "yoy": 24.4
-    },
     "C": {
       "grade": "C",
       "note": "YoY +7.9% ↓",
       "yoy": 7.9
+    },
+    "CIEN": {
+      "grade": "A",
+      "note": "YoY +37.0% ↓",
+      "yoy": 37.0
+    },
+    "CSCO": {
+      "grade": "B",
+      "note": "YoY +24.4% ↓",
+      "yoy": 24.4
     },
     "CFG": {
       "grade": "C",
       "note": "YoY +9.6% ↓",
       "yoy": 9.6
     },
-    "CI": {
+    "CMS": {
       "grade": "C",
-      "note": "YoY +5.6% ↓",
-      "yoy": 5.6
-    },
-    "CLX": {
-      "grade": "A",
-      "note": "YoY +33.3% ↓",
-      "yoy": 33.3
-    },
-    "KO": {
-      "grade": "C",
-      "note": "YoY +7.4% ↓",
-      "yoy": 7.4
+      "note": "YoY +8.0% ↓",
+      "yoy": 8.0
     },
     "CME": {
       "grade": "C",
       "note": "YoY +13.0% ↓",
       "yoy": 13.0
     },
-    "COIN": {
-      "grade": "D",
-      "note": "YoY -35.0% ↓",
-      "yoy": -35.0
-    },
     "COHR": {
       "grade": "A",
       "note": "YoY +49.9% ↓",
       "yoy": 49.9
     },
-    "CMS": {
+    "CLX": {
+      "grade": "A",
+      "note": "YoY +33.3% ↓",
+      "yoy": 33.3
+    },
+    "COIN": {
+      "grade": "D",
+      "note": "YoY -35.0% ↓",
+      "yoy": -35.0
+    },
+    "KO": {
       "grade": "C",
-      "note": "YoY +8.0% ↓",
-      "yoy": 8.0
+      "note": "YoY +7.4% ↓",
+      "yoy": 7.4
     },
     "CTSH": {
       "grade": "C",
       "note": "YoY +4.6% ↓",
       "yoy": 4.6
+    },
+    "FIX": {
+      "grade": "A",
+      "note": "YoY +53.7% ↓",
+      "yoy": 53.7
     },
     "CL": {
       "grade": "C",
@@ -599,20 +604,20 @@
       "note": "YoY -6.1% ↓",
       "yoy": -6.1
     },
+    "STZ": {
+      "grade": "C",
+      "note": "YoY +6.1% ↓",
+      "yoy": 6.1
+    },
     "COP": {
       "grade": "B",
       "note": "YoY +29.3% ↓",
       "yoy": 29.3
     },
-    "FIX": {
-      "grade": "A",
-      "note": "YoY +53.7% ↓",
-      "yoy": 53.7
-    },
-    "STZ": {
+    "ED": {
       "grade": "C",
-      "note": "YoY +6.1% ↓",
-      "yoy": 6.1
+      "note": "YoY +8.5% ↓",
+      "yoy": 8.5
     },
     "CEG": {
       "grade": "A",
@@ -624,55 +629,45 @@
       "note": "YoY +2.4% ↓",
       "yoy": 2.4
     },
+    "GLW": {
+      "grade": "B",
+      "note": "YoY +18.4% ↓",
+      "yoy": 18.4
+    },
     "COO": {
       "grade": "C",
       "note": "YoY +0.6% ↓",
       "yoy": 0.6
-    },
-    "ED": {
-      "grade": "C",
-      "note": "YoY +8.5% ↓",
-      "yoy": 8.5
     },
     "CPAY": {
       "grade": "B",
       "note": "YoY +17.9% ↓",
       "yoy": 17.9
     },
-    "GLW": {
+    "CRWD": {
       "grade": "B",
-      "note": "YoY +18.4% ↓",
-      "yoy": 18.4
-    },
-    "COST": {
-      "grade": "C",
-      "note": "YoY +11.1% ↓",
-      "yoy": 11.1
+      "note": "YoY +25.8% ↓",
+      "yoy": 25.8
     },
     "CSGP": {
       "grade": "C",
       "note": "YoY +14.1% ↓",
       "yoy": 14.1
     },
-    "CRWD": {
-      "grade": "B",
-      "note": "YoY +25.8% ↓",
-      "yoy": 25.8
-    },
     "CRH": {
       "grade": "C",
       "note": "YoY +3.0% ↓",
       "yoy": 3.0
     },
+    "COST": {
+      "grade": "C",
+      "note": "YoY +11.1% ↓",
+      "yoy": 11.1
+    },
     "CCI": {
       "grade": "D",
       "note": "YoY -7.2% ↓",
       "yoy": -7.2
-    },
-    "CVS": {
-      "grade": "C",
-      "note": "YoY +5.4% ↓",
-      "yoy": 5.4
     },
     "CSX": {
       "grade": "C",
@@ -681,33 +676,33 @@
     },
     "CMI": {
       "grade": "C",
-      "note": "YoY +9.2% ↓",
-      "yoy": 9.2
+      "note": "YoY +13.5% ↓",
+      "yoy": 13.5
+    },
+    "CVS": {
+      "grade": "C",
+      "note": "YoY +5.4% ↓",
+      "yoy": 5.4
     },
     "DRI": {
       "grade": "C",
       "note": "YoY +5.1% ↓",
       "yoy": 5.1
     },
-    "DVA": {
-      "grade": "C",
-      "note": "YoY +5.9% ↓",
-      "yoy": 5.9
-    },
     "DDOG": {
       "grade": "A",
       "note": "YoY +35.2% ↓",
       "yoy": 35.2
     },
-    "DHR": {
-      "grade": "C",
-      "note": "YoY +8.3% ↓",
-      "yoy": 8.3
-    },
     "DECK": {
       "grade": "C",
       "note": "YoY +3.5% ↓",
       "yoy": 3.5
+    },
+    "DHR": {
+      "grade": "C",
+      "note": "YoY +8.3% ↓",
+      "yoy": 8.3
     },
     "DE": {
       "grade": "C",
@@ -719,10 +714,10 @@
       "note": "YoY +57.7% ↓",
       "yoy": 57.7
     },
-    "DAL": {
-      "grade": "B",
-      "note": "YoY +21.1% ↓",
-      "yoy": 21.1
+    "DVA": {
+      "grade": "C",
+      "note": "YoY +4.6% ↓",
+      "yoy": 4.6
     },
     "DVN": {
       "grade": "A",
@@ -734,6 +729,11 @@
       "note": "YoY +11.2% ↓",
       "yoy": 11.2
     },
+    "DAL": {
+      "grade": "B",
+      "note": "YoY +21.1% ↓",
+      "yoy": 21.1
+    },
     "FANG": {
       "grade": "A",
       "note": "YoY +38.0% ↓",
@@ -744,25 +744,20 @@
       "note": "YoY +27.4% ↓",
       "yoy": 27.4
     },
-    "DG": {
-      "grade": "C",
-      "note": "YoY +5.2% ↓",
-      "yoy": 5.2
-    },
     "DLTR": {
       "grade": "C",
       "note": "YoY +7.0% ↓",
       "yoy": 7.0
     },
-    "D": {
-      "grade": "A",
-      "note": "YoY +47.4% ↓",
-      "yoy": 47.4
-    },
-    "DPZ": {
+    "DG": {
       "grade": "C",
-      "note": "YoY +3.4% ↓",
-      "yoy": 3.4
+      "note": "YoY +5.2% ↓",
+      "yoy": 5.2
+    },
+    "D": {
+      "grade": "B",
+      "note": "YoY +24.1% ↓",
+      "yoy": 24.1
     },
     "DASH": {
       "grade": "A",
@@ -774,6 +769,26 @@
       "note": "YoY -3.2% ↓",
       "yoy": -3.2
     },
+    "DTE": {
+      "grade": "C",
+      "note": "YoY +9.0% ↓",
+      "yoy": 9.0
+    },
+    "DOW": {
+      "grade": "C",
+      "note": "YoY +13.0% ↓",
+      "yoy": 13.0
+    },
+    "DUK": {
+      "grade": "C",
+      "note": "YoY +6.6% ↓",
+      "yoy": 6.6
+    },
+    "DPZ": {
+      "grade": "C",
+      "note": "YoY +3.4% ↓",
+      "yoy": 3.4
+    },
     "DOV": {
       "grade": "C",
       "note": "YoY +7.5% ↓",
@@ -781,43 +796,28 @@
     },
     "DD": {
       "grade": "C",
-      "note": "YoY +6.8% ↓",
-      "yoy": 6.8
-    },
-    "DOW": {
-      "grade": "C",
-      "note": "YoY +13.0% ↓",
-      "yoy": 13.0
-    },
-    "DTE": {
-      "grade": "C",
-      "note": "YoY +9.0% ↓",
-      "yoy": 9.0
-    },
-    "DUK": {
-      "grade": "B",
-      "note": "YoY +21.3% ↓",
-      "yoy": 21.3
-    },
-    "ETN": {
-      "grade": "B",
-      "note": "YoY +27.3% ↓",
-      "yoy": 27.3
-    },
-    "EBAY": {
-      "grade": "C",
-      "note": "YoY +13.7% ↓",
-      "yoy": 13.7
+      "note": "YoY +4.1% ↓",
+      "yoy": 4.1
     },
     "ECHO": {
       "grade": "D",
       "note": "YoY -68.8% ↓",
       "yoy": -68.8
     },
-    "EIX": {
-      "grade": "D",
-      "note": "YoY -15.0% ↓",
-      "yoy": -15.0
+    "ETN": {
+      "grade": "B",
+      "note": "YoY +28.0% ↓",
+      "yoy": 28.0
+    },
+    "EBAY": {
+      "grade": "C",
+      "note": "YoY +13.7% ↓",
+      "yoy": 13.7
+    },
+    "EW": {
+      "grade": "C",
+      "note": "YoY +10.5% ↓",
+      "yoy": 10.5
     },
     "ELV": {
       "grade": "C",
@@ -829,75 +829,65 @@
       "note": "YoY +12.7% ↓",
       "yoy": 12.7
     },
-    "EW": {
-      "grade": "C",
-      "note": "YoY +12.0% ↓",
-      "yoy": 12.0
-    },
     "EME": {
       "grade": "B",
       "note": "YoY +28.8% ↓",
       "yoy": 28.8
     },
-    "EMR": {
-      "grade": "C",
-      "note": "YoY +14.2% ↓",
-      "yoy": 14.2
+    "EOG": {
+      "grade": "A",
+      "note": "YoY +42.7% ↓",
+      "yoy": 42.7
     },
     "ETR": {
       "grade": "A",
       "note": "YoY +31.1% ↓",
       "yoy": 31.1
     },
+    "EMR": {
+      "grade": "C",
+      "note": "YoY +7.1% ↓",
+      "yoy": 7.1
+    },
+    "EIX": {
+      "grade": "D",
+      "note": "YoY -15.0% ↓",
+      "yoy": -15.0
+    },
     "EQT": {
       "grade": "D",
       "note": "YoY -8.4% ↓",
       "yoy": -8.4
-    },
-    "EQIX": {
-      "grade": "C",
-      "note": "YoY +11.0% ↓",
-      "yoy": 11.0
-    },
-    "EOG": {
-      "grade": "A",
-      "note": "YoY +52.8% ↓",
-      "yoy": 52.8
-    },
-    "EFX": {
-      "grade": "C",
-      "note": "YoY +9.6% ↓",
-      "yoy": 9.6
-    },
-    "ESS": {
-      "grade": "C",
-      "note": "YoY +4.1% ↓",
-      "yoy": 4.1
     },
     "ERIE": {
       "grade": "D",
       "note": "YoY -1.3% ↓",
       "yoy": -1.3
     },
+    "EQIX": {
+      "grade": "C",
+      "note": "YoY +11.0% ↓",
+      "yoy": 11.0
+    },
+    "EFX": {
+      "grade": "C",
+      "note": "YoY +9.6% ↓",
+      "yoy": 9.6
+    },
     "EL": {
       "grade": "C",
       "note": "YoY +6.7% ↓",
       "yoy": 6.7
     },
-    "ES": {
-      "grade": "C",
-      "note": "YoY +5.0% ↓",
-      "yoy": 5.0
-    },
-    "EXC": {
-      "grade": "C",
-      "note": "YoY +9.2% ↓",
-      "yoy": 9.2
-    },
     "EG": {
       "grade": "D",
-      "note": "YoY -17.8% ↓",
-      "yoy": -17.8
+      "note": "YoY -14.9% ↓",
+      "yoy": -14.9
+    },
+    "ESS": {
+      "grade": "C",
+      "note": "YoY +4.1% ↓",
+      "yoy": 4.1
     },
     "P": {
       "grade": "A",
@@ -914,69 +904,74 @@
       "note": "YoY +10.3% ↓",
       "yoy": 10.3
     },
-    "EXR": {
+    "ES": {
       "grade": "C",
-      "note": "YoY +5.7% ↓",
-      "yoy": 5.7
-    },
-    "FFIV": {
-      "grade": "C",
-      "note": "YoY +13.3% ↓",
-      "yoy": 13.3
-    },
-    "EXPE": {
-      "grade": "C",
-      "note": "YoY +11.9% ↓",
-      "yoy": 11.9
+      "note": "YoY +5.0% ↓",
+      "yoy": 5.0
     },
     "EXPD": {
       "grade": "A",
       "note": "YoY +41.9% ↓",
       "yoy": 41.9
     },
+    "EXC": {
+      "grade": "C",
+      "note": "YoY +9.2% ↓",
+      "yoy": 9.2
+    },
+    "EXR": {
+      "grade": "C",
+      "note": "YoY +5.7% ↓",
+      "yoy": 5.7
+    },
     "XOM": {
       "grade": "A",
       "note": "YoY +32.6% ↓",
       "yoy": 32.6
     },
-    "FICO": {
-      "grade": "B",
-      "note": "YoY +27.4% ↓",
-      "yoy": 27.4
-    },
-    "FDS": {
+    "EXPE": {
       "grade": "C",
-      "note": "YoY +6.3% ↓",
-      "yoy": 6.3
+      "note": "YoY +11.9% ↓",
+      "yoy": 11.9
     },
-    "FRT": {
+    "FFIV": {
       "grade": "C",
-      "note": "YoY +5.2% ↓",
-      "yoy": 5.2
-    },
-    "FIS": {
-      "grade": "B",
-      "note": "YoY +27.1% ↓",
-      "yoy": 27.1
+      "note": "YoY +13.3% ↓",
+      "yoy": 13.3
     },
     "FAST": {
       "grade": "B",
       "note": "YoY +15.5% ↓",
       "yoy": 15.5
     },
-    "FDXF": {
-      "grade": null,
-      "note": "売上履歴不足"
+    "FICO": {
+      "grade": "B",
+      "note": "YoY +27.4% ↓",
+      "yoy": 27.4
     },
     "FDX": {
       "grade": "C",
       "note": "YoY +2.7% ↓",
       "yoy": 2.7
     },
+    "FDS": {
+      "grade": "C",
+      "note": "YoY +6.3% ↓",
+      "yoy": 6.3
+    },
+    "FDXF": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
     "FSLR": {
       "grade": "D",
       "note": "YoY -22.8% ↓",
       "yoy": -22.8
+    },
+    "FRT": {
+      "grade": "C",
+      "note": "YoY +5.2% ↓",
+      "yoy": 5.2
     },
     "FERG": {
       "grade": "C",
@@ -988,35 +983,20 @@
       "note": "YoY +42.1% ↓",
       "yoy": 42.1
     },
-    "FISV": {
-      "grade": "D",
-      "note": "YoY -1.3% ↓",
-      "yoy": -1.3
-    },
-    "FTNT": {
+    "FIS": {
       "grade": "B",
-      "note": "YoY +20.5% ↓",
-      "yoy": 20.5
-    },
-    "FTV": {
-      "grade": "C",
-      "note": "YoY +7.8% ↓",
-      "yoy": 7.8
+      "note": "YoY +27.1% ↓",
+      "yoy": 27.1
     },
     "FE": {
       "grade": "C",
       "note": "YoY +9.9% ↓",
       "yoy": 9.9
     },
-    "FOX": {
-      "grade": "B",
-      "note": "YoY +22.3% ↓",
-      "yoy": 22.3
-    },
-    "FOXA": {
-      "grade": "B",
-      "note": "YoY +22.3% ↓",
-      "yoy": 22.3
+    "FISV": {
+      "grade": "D",
+      "note": "YoY -1.3% ↓",
+      "yoy": -1.3
     },
     "FLEX": {
       "grade": "B",
@@ -1028,45 +1008,65 @@
       "note": "YoY -2.0% ↓",
       "yoy": -2.0
     },
-    "BEN": {
+    "FTNT": {
       "grade": "B",
-      "note": "YoY +18.0% ↓",
-      "yoy": 18.0
+      "note": "YoY +20.5% ↓",
+      "yoy": 20.5
     },
-    "FCX": {
+    "FOXA": {
+      "grade": "B",
+      "note": "YoY +22.3% ↓",
+      "yoy": 22.3
+    },
+    "BEN": {
       "grade": "C",
-      "note": "YoY +8.2% ↓",
-      "yoy": 8.2
-    },
-    "IT": {
-      "grade": "D",
-      "note": "YoY -10.8% ↓",
-      "yoy": -10.8
+      "note": "YoY +3.9% ↓",
+      "yoy": 3.9
     },
     "GRMN": {
       "grade": "C",
       "note": "YoY +12.2% ↓",
       "yoy": 12.2
     },
-    "GE": {
-      "grade": "B",
-      "note": "YoY +15.9% ↓",
-      "yoy": 15.9
+    "FTV": {
+      "grade": "C",
+      "note": "YoY +7.8% ↓",
+      "yoy": 7.8
     },
-    "GEV": {
+    "FCX": {
+      "grade": "C",
+      "note": "YoY +8.2% ↓",
+      "yoy": 8.2
+    },
+    "FOX": {
       "grade": "B",
-      "note": "YoY +26.8% ↓",
-      "yoy": 26.8
+      "note": "YoY +22.3% ↓",
+      "yoy": 22.3
     },
     "GEHC": {
       "grade": "C",
       "note": "YoY +7.2% ↓",
       "yoy": 7.2
     },
+    "GEV": {
+      "grade": "B",
+      "note": "YoY +26.8% ↓",
+      "yoy": 26.8
+    },
+    "IT": {
+      "grade": "D",
+      "note": "YoY -1.3% ↓",
+      "yoy": -1.3
+    },
     "GNRC": {
       "grade": "B",
       "note": "YoY +16.2% ↓",
       "yoy": 16.2
+    },
+    "GE": {
+      "grade": "B",
+      "note": "YoY +15.9% ↓",
+      "yoy": 15.9
     },
     "GEN": {
       "grade": "C",
@@ -1078,20 +1078,15 @@
       "note": "YoY +2.9% ↓",
       "yoy": 2.9
     },
-    "GD": {
-      "grade": "C",
-      "note": "YoY +12.9% ↓",
-      "yoy": 12.9
-    },
     "GIS": {
       "grade": "D",
       "note": "YoY -2.8% ↓",
       "yoy": -2.8
     },
-    "GPC": {
+    "GD": {
       "grade": "C",
-      "note": "YoY +4.2% ↓",
-      "yoy": 4.2
+      "note": "YoY +12.9% ↓",
+      "yoy": 12.9
     },
     "GILD": {
       "grade": "C",
@@ -1103,289 +1098,294 @@
       "note": "YoY +63.7% ↓",
       "yoy": 63.7
     },
-    "GL": {
+    "GPC": {
       "grade": "C",
-      "note": "YoY +5.5% ↓",
-      "yoy": 5.5
-    },
-    "HIG": {
-      "grade": "C",
-      "note": "YoY +3.0% ↓",
-      "yoy": 3.0
-    },
-    "HCA": {
-      "grade": "C",
-      "note": "YoY +3.6% ↓",
-      "yoy": 3.6
+      "note": "YoY +4.2% ↓",
+      "yoy": 4.2
     },
     "GS": {
       "grade": "B",
-      "note": "YoY +28.1% ↓",
-      "yoy": 28.1
-    },
-    "HAS": {
-      "grade": "C",
-      "note": "YoY +15.0% ↓",
-      "yoy": 15.0
-    },
-    "GDDY": {
-      "grade": "C",
-      "note": "YoY +6.0% ↓",
-      "yoy": 6.0
-    },
-    "DOC": {
-      "grade": "B",
-      "note": "YoY +16.3% ↓",
-      "yoy": 16.3
-    },
-    "HSY": {
-      "grade": "C",
-      "note": "YoY +3.0% ↓",
-      "yoy": 3.0
-    },
-    "HSIC": {
-      "grade": "C",
-      "note": "YoY +4.0% ↓",
-      "yoy": 4.0
-    },
-    "HPE": {
-      "grade": "A",
-      "note": "YoY +33.7% ↓",
-      "yoy": 33.7
-    },
-    "HONA": {
-      "grade": "C",
-      "note": "YoY +2.4% ↓",
-      "yoy": 2.4
-    },
-    "HLT": {
-      "grade": "C",
-      "note": "YoY +6.6% ↓",
-      "yoy": 6.6
-    },
-    "HD": {
-      "grade": "C",
-      "note": "YoY +4.9% ↓",
-      "yoy": 4.9
-    },
-    "HON": {
-      "grade": "C",
-      "note": "YoY +1.3% ↓",
-      "yoy": 1.3
-    },
-    "HST": {
-      "grade": "C",
-      "note": "YoY +1.2% ↓",
-      "yoy": 1.2
-    },
-    "HRL": {
-      "grade": "D",
-      "note": "YoY -2.4% ↓",
-      "yoy": -2.4
-    },
-    "HUBB": {
-      "grade": "B",
-      "note": "YoY +24.6% ↓",
-      "yoy": 24.6
-    },
-    "HWM": {
-      "grade": "B",
-      "note": "YoY +29.4% ↓",
-      "yoy": 29.4
-    },
-    "HPQ": {
-      "grade": "C",
-      "note": "YoY +12.5% ↓",
-      "yoy": 12.5
-    },
-    "IBM": {
-      "grade": "C",
-      "note": "YoY +4.7% ↓",
-      "yoy": 4.7
-    },
-    "HUM": {
-      "grade": "B",
-      "note": "YoY +26.1% ↓",
-      "yoy": 26.1
-    },
-    "HII": {
-      "grade": "C",
-      "note": "YoY +10.8% ↓",
-      "yoy": 10.8
-    },
-    "HBAN": {
-      "grade": "A",
-      "note": "YoY +32.3% ↓",
-      "yoy": 32.3
-    },
-    "IEX": {
-      "grade": "C",
-      "note": "YoY +8.3% ↓",
-      "yoy": 8.3
-    },
-    "ITW": {
-      "grade": "C",
-      "note": "YoY +4.4% ↓",
-      "yoy": 4.4
-    },
-    "ILMN": {
-      "grade": "C",
-      "note": "YoY +6.6% ↓",
-      "yoy": 6.6
-    },
-    "IR": {
-      "grade": "C",
-      "note": "YoY +5.6% ↓",
-      "yoy": 5.6
-    },
-    "IDXX": {
-      "grade": "C",
-      "note": "YoY +9.9% ↓",
-      "yoy": 9.9
-    },
-    "PODD": {
-      "grade": "B",
-      "note": "YoY +19.2% ↓",
-      "yoy": 19.2
-    },
-    "IBKR": {
-      "grade": "B",
-      "note": "YoY +15.5% ↓",
-      "yoy": 15.5
-    },
-    "INCY": {
-      "grade": "C",
-      "note": "YoY +14.0% ↓",
-      "yoy": 14.0
-    },
-    "INTC": {
-      "grade": "B",
-      "note": "YoY +20.9% ↓",
-      "yoy": 20.9
-    },
-    "INTU": {
-      "grade": "C",
-      "note": "YoY +12.1% ↓",
-      "yoy": 12.1
-    },
-    "ICE": {
-      "grade": "B",
-      "note": "YoY +20.7% ↓",
-      "yoy": 20.7
-    },
-    "ISRG": {
-      "grade": "B",
-      "note": "YoY +21.7% ↓",
-      "yoy": 21.7
-    },
-    "IFF": {
-      "grade": "C",
-      "note": "YoY +3.9% ↓",
-      "yoy": 3.9
-    },
-    "IVZ": {
-      "grade": "C",
-      "note": "YoY +14.2% ↓",
-      "yoy": 14.2
-    },
-    "IP": {
-      "grade": "D",
-      "note": "YoY -0.4% ↓",
-      "yoy": -0.4
-    },
-    "INVH": {
-      "grade": "C",
-      "note": "YoY +6.3% ↓",
-      "yoy": 6.3
-    },
-    "IRM": {
-      "grade": "C",
-      "note": "YoY +13.5% ↓",
-      "yoy": 13.5
-    },
-    "JBHT": {
-      "grade": "B",
-      "note": "YoY +20.4% ↓",
-      "yoy": 20.4
-    },
-    "IQV": {
-      "grade": "C",
-      "note": "YoY +8.0% ↓",
-      "yoy": 8.0
-    },
-    "JBL": {
-      "grade": "B",
-      "note": "YoY +28.6% ↓",
-      "yoy": 28.6
-    },
-    "J": {
-      "grade": "A",
-      "note": "YoY +34.5% ↓",
-      "yoy": 34.5
-    },
-    "JNJ": {
-      "grade": "C",
-      "note": "YoY +5.9% ↓",
-      "yoy": 5.9
-    },
-    "JKHY": {
-      "grade": "C",
-      "note": "YoY +8.8% ↓",
-      "yoy": 8.8
+      "note": "YoY +23.0% ↓",
+      "yoy": 23.0
     },
     "HAL": {
       "grade": "C",
       "note": "YoY +1.8% ↓",
       "yoy": 1.8
     },
+    "GDDY": {
+      "grade": "C",
+      "note": "YoY +6.0% ↓",
+      "yoy": 6.0
+    },
+    "HIG": {
+      "grade": "C",
+      "note": "YoY +3.0% ↓",
+      "yoy": 3.0
+    },
+    "GL": {
+      "grade": "C",
+      "note": "YoY +5.5% ↓",
+      "yoy": 5.5
+    },
+    "HCA": {
+      "grade": "C",
+      "note": "YoY +3.6% ↓",
+      "yoy": 3.6
+    },
+    "HAS": {
+      "grade": "C",
+      "note": "YoY +15.0% ↓",
+      "yoy": 15.0
+    },
+    "HSY": {
+      "grade": "C",
+      "note": "YoY +3.0% ↓",
+      "yoy": 3.0
+    },
+    "DOC": {
+      "grade": "B",
+      "note": "YoY +16.3% ↓",
+      "yoy": 16.3
+    },
+    "HSIC": {
+      "grade": "C",
+      "note": "YoY +4.0% ↓",
+      "yoy": 4.0
+    },
+    "HLT": {
+      "grade": "C",
+      "note": "YoY +6.6% ↓",
+      "yoy": 6.6
+    },
+    "HON": {
+      "grade": "C",
+      "note": "YoY +1.3% ↓",
+      "yoy": 1.3
+    },
+    "HONA": {
+      "grade": "C",
+      "note": "YoY +2.4% ↓",
+      "yoy": 2.4
+    },
+    "HD": {
+      "grade": "C",
+      "note": "YoY +4.9% ↓",
+      "yoy": 4.9
+    },
+    "HPE": {
+      "grade": "A",
+      "note": "YoY +33.7% ↓",
+      "yoy": 33.7
+    },
+    "HWM": {
+      "grade": "B",
+      "note": "YoY +29.4% ↓",
+      "yoy": 29.4
+    },
+    "HRL": {
+      "grade": "D",
+      "note": "YoY -2.4% ↓",
+      "yoy": -2.4
+    },
+    "HST": {
+      "grade": "C",
+      "note": "YoY +1.2% ↓",
+      "yoy": 1.2
+    },
+    "HPQ": {
+      "grade": "C",
+      "note": "YoY +12.5% ↓",
+      "yoy": 12.5
+    },
+    "HUBB": {
+      "grade": "B",
+      "note": "YoY +24.6% ↓",
+      "yoy": 24.6
+    },
+    "HBAN": {
+      "grade": "A",
+      "note": "YoY +32.3% ↓",
+      "yoy": 32.3
+    },
+    "HII": {
+      "grade": "C",
+      "note": "YoY +10.8% ↓",
+      "yoy": 10.8
+    },
+    "HUM": {
+      "grade": "B",
+      "note": "YoY +26.1% ↓",
+      "yoy": 26.1
+    },
+    "IBM": {
+      "grade": "C",
+      "note": "YoY +4.7% ↓",
+      "yoy": 4.7
+    },
+    "IEX": {
+      "grade": "C",
+      "note": "YoY +8.3% ↓",
+      "yoy": 8.3
+    },
+    "IDXX": {
+      "grade": "C",
+      "note": "YoY +9.9% ↓",
+      "yoy": 9.9
+    },
+    "ILMN": {
+      "grade": "C",
+      "note": "YoY +6.6% ↓",
+      "yoy": 6.6
+    },
+    "ITW": {
+      "grade": "C",
+      "note": "YoY +4.4% ↓",
+      "yoy": 4.4
+    },
+    "INCY": {
+      "grade": "C",
+      "note": "YoY +14.0% ↓",
+      "yoy": 14.0
+    },
+    "PODD": {
+      "grade": "B",
+      "note": "YoY +19.2% ↓",
+      "yoy": 19.2
+    },
+    "ICE": {
+      "grade": "B",
+      "note": "YoY +20.7% ↓",
+      "yoy": 20.7
+    },
+    "INTC": {
+      "grade": "B",
+      "note": "YoY +20.9% ↓",
+      "yoy": 20.9
+    },
+    "IBKR": {
+      "grade": "B",
+      "note": "YoY +15.5% ↓",
+      "yoy": 15.5
+    },
+    "IFF": {
+      "grade": "C",
+      "note": "YoY +3.9% ↓",
+      "yoy": 3.9
+    },
+    "IR": {
+      "grade": "C",
+      "note": "YoY +5.6% ↓",
+      "yoy": 5.6
+    },
+    "IP": {
+      "grade": "D",
+      "note": "YoY -0.4% ↓",
+      "yoy": -0.4
+    },
+    "IVZ": {
+      "grade": "C",
+      "note": "YoY +14.2% ↓",
+      "yoy": 14.2
+    },
+    "INTU": {
+      "grade": "C",
+      "note": "YoY +12.1% ↓",
+      "yoy": 12.1
+    },
+    "INVH": {
+      "grade": "C",
+      "note": "YoY +6.3% ↓",
+      "yoy": 6.3
+    },
+    "ISRG": {
+      "grade": "B",
+      "note": "YoY +21.7% ↓",
+      "yoy": 21.7
+    },
+    "IRM": {
+      "grade": "C",
+      "note": "YoY +13.5% ↓",
+      "yoy": 13.5
+    },
+    "IQV": {
+      "grade": "C",
+      "note": "YoY +8.0% ↓",
+      "yoy": 8.0
+    },
+    "JBHT": {
+      "grade": "B",
+      "note": "YoY +20.4% ↓",
+      "yoy": 20.4
+    },
+    "JKHY": {
+      "grade": "C",
+      "note": "YoY +8.8% ↓",
+      "yoy": 8.8
+    },
+    "JNJ": {
+      "grade": "C",
+      "note": "YoY +5.9% ↓",
+      "yoy": 5.9
+    },
+    "JBL": {
+      "grade": "B",
+      "note": "YoY +28.6% ↓",
+      "yoy": 28.6
+    },
     "JPM": {
       "grade": "C",
       "note": "YoY +8.1% ↓",
       "yoy": 8.1
+    },
+    "J": {
+      "grade": "A",
+      "note": "YoY +34.5% ↓",
+      "yoy": 34.5
     },
     "JCI": {
       "grade": "C",
       "note": "YoY +10.4% ↓",
       "yoy": 10.4
     },
-    "KDP": {
-      "grade": "A",
-      "note": "YoY +70.6% ↓",
-      "yoy": 70.6
-    },
-    "KEY": {
-      "grade": "C",
-      "note": "YoY +8.5% ↓",
-      "yoy": 8.5
+    "KMB": {
+      "grade": "D",
+      "note": "YoY -0.4% ↓",
+      "yoy": -0.4
     },
     "KEYS": {
       "grade": "A",
       "note": "YoY +36.5% ↓",
       "yoy": 36.5
     },
-    "KMB": {
-      "grade": "D",
-      "note": "YoY -0.4% ↓",
-      "yoy": -0.4
-    },
-    "KIM": {
-      "grade": null,
-      "note": "売上履歴不足"
-    },
-    "KKR": {
-      "grade": "D",
-      "note": "YoY -17.6% ↓",
-      "yoy": -17.6
+    "KEY": {
+      "grade": "C",
+      "note": "YoY +8.5% ↓",
+      "yoy": 8.5
     },
     "KMI": {
       "grade": "C",
       "note": "YoY +9.3% ↓",
       "yoy": 9.3
     },
+    "KDP": {
+      "grade": "A",
+      "note": "YoY +70.6% ↓",
+      "yoy": 70.6
+    },
+    "KIM": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
     "KR": {
       "grade": "C",
       "note": "YoY +2.0% ↓",
       "yoy": 2.0
+    },
+    "KKR": {
+      "grade": "D",
+      "note": "YoY -17.6% ↓",
+      "yoy": -17.6
     },
     "KHC": {
       "grade": "D",
@@ -1397,85 +1397,75 @@
       "note": "YoY +28.9% ↓",
       "yoy": 28.9
     },
-    "LDOS": {
-      "grade": "C",
-      "note": "YoY +3.6% ↓",
-      "yoy": 3.6
-    },
     "LHX": {
       "grade": "C",
       "note": "YoY +7.1% ↓",
       "yoy": 7.1
-    },
-    "LH": {
-      "grade": "C",
-      "note": "YoY +6.9% ↓",
-      "yoy": 6.9
-    },
-    "LEN": {
-      "grade": "D",
-      "note": "YoY -8.7% ↓",
-      "yoy": -8.7
-    },
-    "LII": {
-      "grade": "C",
-      "note": "YoY +10.2% ↓",
-      "yoy": 10.2
-    },
-    "LLY": {
-      "grade": "A",
-      "note": "YoY +38.6% ↓",
-      "yoy": 38.6
-    },
-    "LRCX": {
-      "grade": "A",
-      "note": "YoY +54.4% ↓",
-      "yoy": 54.4
     },
     "LVS": {
       "grade": "D",
       "note": "YoY -3.5% ↓",
       "yoy": -3.5
     },
+    "LDOS": {
+      "grade": "C",
+      "note": "YoY +3.6% ↓",
+      "yoy": 3.6
+    },
+    "LRCX": {
+      "grade": "A",
+      "note": "YoY +54.4% ↓",
+      "yoy": 54.4
+    },
+    "LH": {
+      "grade": "C",
+      "note": "YoY +6.9% ↓",
+      "yoy": 6.9
+    },
+    "LII": {
+      "grade": "C",
+      "note": "YoY +10.2% ↓",
+      "yoy": 10.2
+    },
     "LIN": {
       "grade": "C",
       "note": "YoY +9.2% ↓",
       "yoy": 9.2
     },
-    "LMT": {
-      "grade": "C",
-      "note": "YoY +11.3% ↓",
-      "yoy": 11.3
+    "LEN": {
+      "grade": "D",
+      "note": "YoY -8.7% ↓",
+      "yoy": -8.7
     },
     "LYV": {
       "grade": "B",
       "note": "YoY +18.9% ↓",
       "yoy": 18.9
     },
-    "L": {
-      "grade": "C",
-      "note": "YoY +2.6% ↓",
-      "yoy": 2.6
-    },
-    "LOW": {
-      "grade": "C",
-      "note": "YoY +8.3% ↓",
-      "yoy": 8.3
+    "LLY": {
+      "grade": "A",
+      "note": "YoY +38.6% ↓",
+      "yoy": 38.6
     },
     "LULU": {
       "grade": "D",
       "note": "YoY -4.3% ↓",
       "yoy": -4.3
     },
-    "LYB": {
+    "L": {
       "grade": "C",
-      "note": "YoY +10.0% ↓",
-      "yoy": 10.0
+      "note": "YoY +2.6% ↓",
+      "yoy": 2.6
     },
-    "MTB": {
-      "grade": "D",
-      "note": "YoY -0.3% ↓",
-      "yoy": -0.3
+    "LMT": {
+      "grade": "C",
+      "note": "YoY +11.3% ↓",
+      "yoy": 11.3
+    },
+    "LOW": {
+      "grade": "C",
+      "note": "YoY +8.3% ↓",
+      "yoy": 8.3
     },
     "LITE": {
       "grade": "A",
@@ -1487,6 +1477,21 @@
       "note": "YoY +8.0% ↓",
       "yoy": 8.0
     },
+    "LYB": {
+      "grade": "C",
+      "note": "YoY +10.0% ↓",
+      "yoy": 10.0
+    },
+    "MTB": {
+      "grade": "D",
+      "note": "YoY -0.3% ↓",
+      "yoy": -0.3
+    },
+    "MRSH": {
+      "grade": "C",
+      "note": "YoY +8.1% ↓",
+      "yoy": 8.1
+    },
     "MPC": {
       "grade": "A",
       "note": "YoY +61.0% ↓",
@@ -1497,35 +1502,25 @@
       "note": "YoY +36.5% ↓",
       "yoy": 36.5
     },
-    "MAS": {
-      "grade": "C",
-      "note": "YoY +2.6% ↓",
-      "yoy": 2.6
-    },
-    "MRSH": {
-      "grade": "C",
-      "note": "YoY +8.1% ↓",
-      "yoy": 8.1
-    },
     "MLM": {
       "grade": "B",
       "note": "YoY +28.3% ↓",
       "yoy": 28.3
     },
-    "MA": {
+    "MAS": {
       "grade": "C",
-      "note": "YoY +14.0% ↓",
-      "yoy": 14.0
-    },
-    "MCD": {
-      "grade": "C",
-      "note": "YoY +1.1% ↓",
-      "yoy": 1.1
+      "note": "YoY +2.6% ↓",
+      "yoy": 2.6
     },
     "MCK": {
       "grade": "C",
       "note": "YoY +7.6% ↓",
       "yoy": 7.6
+    },
+    "MA": {
+      "grade": "C",
+      "note": "YoY +14.0% ↓",
+      "yoy": 14.0
     },
     "MKC": {
       "grade": "B",
@@ -1537,130 +1532,130 @@
       "note": "YoY +13.7% ↓",
       "yoy": 13.7
     },
-    "META": {
-      "grade": "B",
-      "note": "YoY +26.1% ↓",
-      "yoy": 26.1
-    },
-    "MTD": {
+    "MCD": {
       "grade": "C",
-      "note": "YoY +6.3% ↓",
-      "yoy": 6.3
-    },
-    "MET": {
-      "grade": "B",
-      "note": "YoY +17.8% ↓",
-      "yoy": 17.8
+      "note": "YoY +1.1% ↓",
+      "yoy": 1.1
     },
     "MRK": {
       "grade": "C",
       "note": "YoY +4.7% ↓",
       "yoy": 4.7
     },
-    "MCHP": {
-      "grade": "A",
-      "note": "YoY +42.2% ↓",
-      "yoy": 42.2
+    "META": {
+      "grade": "B",
+      "note": "YoY +26.1% ↓",
+      "yoy": 26.1
+    },
+    "MET": {
+      "grade": "B",
+      "note": "YoY +17.8% ↓",
+      "yoy": 17.8
+    },
+    "MTD": {
+      "grade": "C",
+      "note": "YoY +6.3% ↓",
+      "yoy": 6.3
     },
     "MGM": {
       "grade": "D",
       "note": "YoY -0.9% ↓",
       "yoy": -0.9
     },
+    "MCHP": {
+      "grade": "A",
+      "note": "YoY +42.2% ↓",
+      "yoy": 42.2
+    },
     "MSFT": {
       "grade": "B",
       "note": "YoY +18.8% ↓",
       "yoy": 18.8
-    },
-    "MU": {
-      "grade": "A",
-      "note": "YoY +379.3% ↓",
-      "yoy": 379.3
-    },
-    "MCO": {
-      "grade": "C",
-      "note": "YoY +0.8% ↓",
-      "yoy": 0.8
-    },
-    "MDLZ": {
-      "grade": "C",
-      "note": "YoY +10.9% ↓",
-      "yoy": 10.9
-    },
-    "MPWR": {
-      "grade": "A",
-      "note": "YoY +63.1% ↓",
-      "yoy": 63.1
-    },
-    "MS": {
-      "grade": "C",
-      "note": "YoY +10.5% ↓",
-      "yoy": 10.5
-    },
-    "MRNA": {
-      "grade": "A",
-      "note": "YoY +30.9% ↓",
-      "yoy": 30.9
     },
     "MAA": {
       "grade": "C",
       "note": "YoY +1.0% ↓",
       "yoy": 1.0
     },
-    "MOS": {
-      "grade": "D",
-      "note": "YoY -10.2% ↓",
-      "yoy": -10.2
+    "MU": {
+      "grade": "A",
+      "note": "YoY +379.3% ↓",
+      "yoy": 379.3
+    },
+    "MDLZ": {
+      "grade": "C",
+      "note": "YoY +10.9% ↓",
+      "yoy": 10.9
     },
     "MNST": {
       "grade": "B",
       "note": "YoY +16.7% ↓",
       "yoy": 16.7
     },
-    "MSI": {
-      "grade": "C",
-      "note": "YoY +12.2% ↓",
-      "yoy": 12.2
+    "MPWR": {
+      "grade": "A",
+      "note": "YoY +63.1% ↓",
+      "yoy": 63.1
     },
-    "NTAP": {
-      "grade": "B",
-      "note": "YoY +29.9% ↓",
-      "yoy": 29.9
+    "MRNA": {
+      "grade": "A",
+      "note": "YoY +30.9% ↓",
+      "yoy": 30.9
     },
-    "NFLX": {
+    "MCO": {
       "grade": "C",
-      "note": "YoY +11.8% ↓",
-      "yoy": 11.8
+      "note": "YoY +0.8% ↓",
+      "yoy": 0.8
+    },
+    "MS": {
+      "grade": "C",
+      "note": "YoY +10.5% ↓",
+      "yoy": 10.5
+    },
+    "MOS": {
+      "grade": "D",
+      "note": "YoY -10.2% ↓",
+      "yoy": -10.2
     },
     "NDAQ": {
       "grade": "B",
       "note": "YoY +20.9% ↓",
       "yoy": 20.9
     },
-    "NWS": {
-      "grade": "C",
-      "note": "YoY +6.4% ↓",
-      "yoy": 6.4
-    },
     "MSCI": {
       "grade": "C",
       "note": "YoY +12.4% ↓",
       "yoy": 12.4
+    },
+    "MSI": {
+      "grade": "C",
+      "note": "YoY +12.2% ↓",
+      "yoy": 12.2
     },
     "NWSA": {
       "grade": "C",
       "note": "YoY +6.4% ↓",
       "yoy": 6.4
     },
-    "NKE": {
-      "grade": "D",
-      "note": "YoY -4.3% ↓",
-      "yoy": -4.3
+    "NFLX": {
+      "grade": "C",
+      "note": "YoY +11.8% ↓",
+      "yoy": 11.8
     },
     "NEE": {
       "grade": "C",
       "note": "YoY +1.6% ↓",
       "yoy": 1.6
+    },
+    "NWS": {
+      "grade": "C",
+      "note": "YoY +6.4% ↓",
+      "yoy": 6.4
+    },
+    "NTAP": {
+      "grade": "B",
+      "note": "YoY +29.9% ↓",
+      "yoy": 29.9
     },
     "NEM": {
       "grade": "B",
@@ -1677,60 +1672,60 @@
       "note": "YoY +10.3% ↓",
       "yoy": 10.3
     },
+    "NKE": {
+      "grade": "D",
+      "note": "YoY -4.3% ↓",
+      "yoy": -4.3
+    },
     "NTRS": {
       "grade": "C",
       "note": "YoY +10.9% ↓",
       "yoy": 10.9
-    },
-    "NOC": {
-      "grade": "C",
-      "note": "YoY +6.7% ↓",
-      "yoy": 6.7
     },
     "NSC": {
       "grade": "C",
       "note": "YoY +13.6% ↓",
       "yoy": 13.6
     },
-    "NCLH": {
-      "grade": "C",
-      "note": "YoY +0.3% ↓",
-      "yoy": 0.3
-    },
     "NUE": {
       "grade": "A",
       "note": "YoY +32.0% ↓",
       "yoy": 32.0
-    },
-    "ORLY": {
-      "grade": "C",
-      "note": "YoY +8.8% ↓",
-      "yoy": 8.8
     },
     "NVDA": {
       "grade": "A",
       "note": "YoY +105.9% ↓",
       "yoy": 105.9
     },
-    "NRG": {
-      "grade": "B",
-      "note": "YoY +24.0% ↓",
-      "yoy": 24.0
+    "NOC": {
+      "grade": "C",
+      "note": "YoY +6.7% ↓",
+      "yoy": 6.7
+    },
+    "NCLH": {
+      "grade": "C",
+      "note": "YoY +0.3% ↓",
+      "yoy": 0.3
     },
     "NVR": {
       "grade": "D",
       "note": "YoY -7.9% ↓",
       "yoy": -7.9
     },
+    "NRG": {
+      "grade": "B",
+      "note": "YoY +24.0% ↓",
+      "yoy": 24.0
+    },
+    "ORLY": {
+      "grade": "C",
+      "note": "YoY +8.8% ↓",
+      "yoy": 8.8
+    },
     "NXPI": {
       "grade": "B",
       "note": "YoY +19.3% ↓",
       "yoy": 19.3
-    },
-    "OXY": {
-      "grade": "B",
-      "note": "YoY +19.0% ↓",
-      "yoy": 19.0
     },
     "OKTA": {
       "grade": "C",
@@ -1742,20 +1737,15 @@
       "note": "YoY +13.1% ↓",
       "yoy": 13.1
     },
-    "OKE": {
-      "grade": "A",
-      "note": "YoY +44.3% ↓",
-      "yoy": 44.3
-    },
     "OMC": {
       "grade": "A",
       "note": "YoY +59.1% ↓",
       "yoy": 59.1
     },
-    "ORCL": {
+    "OXY": {
       "grade": "B",
-      "note": "YoY +29.6% ↓",
-      "yoy": 29.6
+      "note": "YoY +19.0% ↓",
+      "yoy": 19.0
     },
     "ON": {
       "grade": "C",
@@ -1767,6 +1757,21 @@
       "note": "YoY +6.1% ↓",
       "yoy": 6.1
     },
+    "ORCL": {
+      "grade": "B",
+      "note": "YoY +29.6% ↓",
+      "yoy": 29.6
+    },
+    "OKE": {
+      "grade": "A",
+      "note": "YoY +44.3% ↓",
+      "yoy": 44.3
+    },
+    "PKG": {
+      "grade": "C",
+      "note": "YoY +12.5% ↓",
+      "yoy": 12.5
+    },
     "PLTR": {
       "grade": "A",
       "note": "YoY +95.9% ↓",
@@ -1777,20 +1782,10 @@
       "note": "YoY +19.0% ↓",
       "yoy": 19.0
     },
-    "PKG": {
-      "grade": "C",
-      "note": "YoY +12.5% ↓",
-      "yoy": 12.5
-    },
     "PANW": {
       "grade": "A",
       "note": "YoY +39.2% ↓",
       "yoy": 39.2
-    },
-    "PAYX": {
-      "grade": "C",
-      "note": "YoY +5.9% ↓",
-      "yoy": 5.9
     },
     "PYPL": {
       "grade": "C",
@@ -1802,40 +1797,40 @@
       "note": "YoY +17.9% ↓",
       "yoy": 17.9
     },
-    "PNR": {
-      "grade": "D",
-      "note": "YoY -4.5% ↓",
-      "yoy": -4.5
-    },
-    "PCG": {
-      "grade": "D",
-      "note": "YoY -1.0% ↓",
-      "yoy": -1.0
-    },
     "PEP": {
       "grade": "C",
       "note": "YoY +5.6% ↓",
       "yoy": 5.6
+    },
+    "PAYX": {
+      "grade": "C",
+      "note": "YoY +5.9% ↓",
+      "yoy": 5.9
     },
     "PFE": {
       "grade": "D",
       "note": "YoY -0.4% ↓",
       "yoy": -0.4
     },
-    "PM": {
-      "grade": "C",
-      "note": "YoY +5.5% ↓",
-      "yoy": 5.5
-    },
-    "PNW": {
-      "grade": "C",
-      "note": "YoY +8.3% ↓",
-      "yoy": 8.3
+    "PNR": {
+      "grade": "D",
+      "note": "YoY -4.5% ↓",
+      "yoy": -4.5
     },
     "PSX": {
       "grade": "A",
       "note": "YoY +46.4% ↓",
       "yoy": 46.4
+    },
+    "PCG": {
+      "grade": "D",
+      "note": "YoY -1.0% ↓",
+      "yoy": -1.0
+    },
+    "PM": {
+      "grade": "C",
+      "note": "YoY +5.5% ↓",
+      "yoy": 5.5
     },
     "PPG": {
       "grade": "C",
@@ -1847,6 +1842,16 @@
       "note": "YoY +11.1% ↓",
       "yoy": 11.1
     },
+    "PPL": {
+      "grade": "C",
+      "note": "YoY +11.5% ↓",
+      "yoy": 11.5
+    },
+    "PNW": {
+      "grade": "C",
+      "note": "YoY +8.3% ↓",
+      "yoy": 8.3
+    },
     "PG": {
       "grade": "C",
       "note": "YoY +4.0% ↓",
@@ -1856,21 +1861,6 @@
       "grade": "B",
       "note": "YoY +25.4% ↓",
       "yoy": 25.4
-    },
-    "PPL": {
-      "grade": "C",
-      "note": "YoY +11.5% ↓",
-      "yoy": 11.5
-    },
-    "PEG": {
-      "grade": "D",
-      "note": "YoY -6.4% ↓",
-      "yoy": -6.4
-    },
-    "PGR": {
-      "grade": "C",
-      "note": "YoY +3.0% ↓",
-      "yoy": 3.0
     },
     "PLD": {
       "grade": "C",
@@ -1882,32 +1872,62 @@
       "note": "YoY -19.2% ↓",
       "yoy": -19.2
     },
-    "PTC": {
-      "grade": "D",
-      "note": "YoY -24.7% ↓",
-      "yoy": -24.7
+    "PGR": {
+      "grade": "C",
+      "note": "YoY +3.0% ↓",
+      "yoy": 3.0
     },
     "PSA": {
       "grade": "C",
       "note": "YoY +11.6% ↓",
       "yoy": 11.6
     },
+    "PTC": {
+      "grade": "D",
+      "note": "YoY -24.7% ↓",
+      "yoy": -24.7
+    },
+    "PEG": {
+      "grade": "D",
+      "note": "YoY -6.4% ↓",
+      "yoy": -6.4
+    },
     "Q": {
       "grade": "B",
       "note": "YoY +21.9% ↓",
       "yoy": 21.9
-    },
-    "QCOM": {
-      "grade": "D",
-      "note": "YoY -8.4% ↓",
-      "yoy": -8.4
     },
     "PHM": {
       "grade": "D",
       "note": "YoY -9.8% ↓",
       "yoy": -9.8
     },
+    "PWR": {
+      "grade": "A",
+      "note": "YoY +57.4% ↓",
+      "yoy": 57.4
+    },
+    "QCOM": {
+      "grade": "D",
+      "note": "YoY -8.4% ↓",
+      "yoy": -8.4
+    },
     "DGX": {
+      "grade": "C",
+      "note": "YoY +10.0% ↓",
+      "yoy": 10.0
+    },
+    "RDDT": {
+      "grade": "A",
+      "note": "YoY +53.0% ↓",
+      "yoy": 53.0
+    },
+    "RJF": {
+      "grade": "B",
+      "note": "YoY +15.6% ↓",
+      "yoy": 15.6
+    },
+    "REG": {
       "grade": "C",
       "note": "YoY +10.0% ↓",
       "yoy": 10.0
@@ -1917,215 +1937,195 @@
       "note": "YoY +9.1% ↓",
       "yoy": 9.1
     },
-    "PWR": {
-      "grade": "A",
-      "note": "YoY +57.4% ↓",
-      "yoy": 57.4
-    },
-    "RDDT": {
-      "grade": "A",
-      "note": "YoY +53.0% ↓",
-      "yoy": 53.0
+    "RF": {
+      "grade": "C",
+      "note": "YoY +3.0% ↓",
+      "yoy": 3.0
     },
     "O": {
       "grade": "C",
       "note": "YoY +7.0% ↓",
       "yoy": 7.0
     },
-    "REG": {
-      "grade": "C",
-      "note": "YoY +10.0% ↓",
-      "yoy": 10.0
-    },
-    "RJF": {
-      "grade": "B",
-      "note": "YoY +15.6% ↓",
-      "yoy": 15.6
-    },
     "REGN": {
       "grade": "A",
       "note": "YoY +36.3% ↓",
       "yoy": 36.3
-    },
-    "RMD": {
-      "grade": "C",
-      "note": "YoY +5.9% ↓",
-      "yoy": 5.9
-    },
-    "RSG": {
-      "grade": "C",
-      "note": "YoY +8.2% ↓",
-      "yoy": 8.2
-    },
-    "RF": {
-      "grade": "C",
-      "note": "YoY +3.0% ↓",
-      "yoy": 3.0
-    },
-    "HOOD": {
-      "grade": "C",
-      "note": "YoY +11.8% ↓",
-      "yoy": 11.8
-    },
-    "ROK": {
-      "grade": "C",
-      "note": "YoY +0.7% ↓",
-      "yoy": 0.7
     },
     "RVTY": {
       "grade": "C",
       "note": "YoY +4.3% ↓",
       "yoy": 4.3
     },
-    "ROST": {
+    "RMD": {
       "grade": "C",
-      "note": "YoY +13.3% ↓",
-      "yoy": 13.3
+      "note": "YoY +5.9% ↓",
+      "yoy": 5.9
     },
-    "ROL": {
+    "HOOD": {
       "grade": "C",
-      "note": "YoY +6.2% ↓",
-      "yoy": 6.2
+      "note": "YoY +11.8% ↓",
+      "yoy": 11.8
+    },
+    "RSG": {
+      "grade": "C",
+      "note": "YoY +8.2% ↓",
+      "yoy": 8.2
     },
     "ROP": {
       "grade": "C",
       "note": "YoY +7.6% ↓",
       "yoy": 7.6
     },
-    "RCL": {
+    "ROK": {
       "grade": "C",
-      "note": "YoY +8.8% ↓",
-      "yoy": 8.8
+      "note": "YoY +0.7% ↓",
+      "yoy": 0.7
     },
-    "SPGI": {
+    "ROL": {
       "grade": "C",
-      "note": "YoY +6.8% ↓",
-      "yoy": 6.8
+      "note": "YoY +6.2% ↓",
+      "yoy": 6.2
+    },
+    "ROST": {
+      "grade": "C",
+      "note": "YoY +13.3% ↓",
+      "yoy": 13.3
     },
     "RTX": {
       "grade": "C",
       "note": "YoY +11.1% ↓",
       "yoy": 11.1
     },
-    "CRM": {
+    "RCL": {
       "grade": "C",
-      "note": "YoY +10.8% ↓",
-      "yoy": 10.8
+      "note": "YoY +8.8% ↓",
+      "yoy": 8.8
     },
     "SNDK": {
       "grade": "A",
       "note": "YoY +377.9% ↓",
       "yoy": 377.9
     },
-    "STX": {
-      "grade": "A",
-      "note": "YoY +61.0% ↓",
-      "yoy": 61.0
-    },
-    "SBAC": {
-      "grade": "D",
-      "note": "YoY -2.5% ↓",
-      "yoy": -2.5
+    "SPGI": {
+      "grade": "C",
+      "note": "YoY +6.8% ↓",
+      "yoy": 6.8
     },
     "SLB": {
       "grade": "C",
       "note": "YoY +5.8% ↓",
       "yoy": 5.8
     },
+    "SBAC": {
+      "grade": "D",
+      "note": "YoY -2.5% ↓",
+      "yoy": -2.5
+    },
     "SRE": {
       "grade": "C",
       "note": "YoY +1.3% ↓",
       "yoy": 1.3
     },
-    "SHW": {
+    "CRM": {
       "grade": "C",
-      "note": "YoY +7.9% ↓",
-      "yoy": 7.9
+      "note": "YoY +10.8% ↓",
+      "yoy": 10.8
+    },
+    "STX": {
+      "grade": "A",
+      "note": "YoY +61.0% ↓",
+      "yoy": 61.0
     },
     "NOW": {
       "grade": "B",
       "note": "YoY +20.5% ↓",
       "yoy": 20.5
     },
-    "SPG": {
-      "grade": "C",
-      "note": "YoY +13.3% ↓",
-      "yoy": 13.3
-    },
-    "SW": {
-      "grade": "C",
-      "note": "YoY +2.0% ↓",
-      "yoy": 2.0
-    },
-    "SNA": {
-      "grade": "D",
-      "note": "YoY -0.7% ↓",
-      "yoy": -0.7
-    },
     "SKYD": {
       "grade": "D",
       "note": "YoY -2.3% ↓",
       "yoy": -2.3
+    },
+    "SHW": {
+      "grade": "C",
+      "note": "YoY +7.9% ↓",
+      "yoy": 7.9
+    },
+    "SPG": {
+      "grade": "C",
+      "note": "YoY +13.3% ↓",
+      "yoy": 13.3
     },
     "SWKS": {
       "grade": "D",
       "note": "YoY -5.0% ↓",
       "yoy": -5.0
     },
+    "SNA": {
+      "grade": "D",
+      "note": "YoY -0.7% ↓",
+      "yoy": -0.7
+    },
     "SJM": {
       "grade": "C",
       "note": "YoY +5.0% ↓",
       "yoy": 5.0
-    },
-    "SWK": {
-      "grade": "D",
-      "note": "YoY -0.6% ↓",
-      "yoy": -0.6
-    },
-    "SO": {
-      "grade": "C",
-      "note": "YoY +13.0% ↓",
-      "yoy": 13.0
     },
     "SOLV": {
       "grade": "D",
       "note": "YoY -7.0% ↓",
       "yoy": -7.0
     },
-    "STT": {
+    "SO": {
       "grade": "C",
-      "note": "YoY +12.9% ↓",
-      "yoy": 12.9
+      "note": "YoY +13.0% ↓",
+      "yoy": 13.0
     },
-    "STE": {
+    "SW": {
       "grade": "C",
-      "note": "YoY +8.8% ↓",
-      "yoy": 8.8
-    },
-    "STLD": {
-      "grade": "A",
-      "note": "YoY +34.8% ↓",
-      "yoy": 34.8
-    },
-    "LUV": {
-      "grade": "B",
-      "note": "YoY +21.2% ↓",
-      "yoy": 21.2
+      "note": "YoY +2.0% ↓",
+      "yoy": 2.0
     },
     "SBUX": {
       "grade": "D",
       "note": "YoY -4.5% ↓",
       "yoy": -4.5
     },
-    "SMCI": {
+    "SWK": {
+      "grade": "D",
+      "note": "YoY -0.6% ↓",
+      "yoy": -0.6
+    },
+    "LUV": {
+      "grade": "B",
+      "note": "YoY +21.2% ↓",
+      "yoy": 21.2
+    },
+    "STE": {
+      "grade": "C",
+      "note": "YoY +8.8% ↓",
+      "yoy": 8.8
+    },
+    "STT": {
+      "grade": "C",
+      "note": "YoY +12.9% ↓",
+      "yoy": 12.9
+    },
+    "STLD": {
       "grade": "A",
-      "note": "YoY +297.5% ↓",
-      "yoy": 297.5
+      "note": "YoY +34.8% ↓",
+      "yoy": 34.8
     },
     "SYK": {
       "grade": "C",
       "note": "YoY +7.6% ↓",
       "yoy": 7.6
+    },
+    "SMCI": {
+      "grade": "A",
+      "note": "YoY +297.5% ↓",
+      "yoy": 297.5
     },
     "SYF": {
       "grade": "D",
@@ -2142,120 +2142,110 @@
       "note": "YoY -15.6% ↓",
       "yoy": -15.6
     },
-    "TPR": {
-      "grade": "C",
-      "note": "YoY +11.1% ↓",
-      "yoy": 11.1
-    },
     "SYY": {
       "grade": "C",
       "note": "YoY +2.8% ↓",
       "yoy": 2.8
-    },
-    "TROW": {
-      "grade": "C",
-      "note": "YoY +5.9% ↓",
-      "yoy": 5.9
     },
     "TRGP": {
       "grade": "A",
       "note": "YoY +34.9% ↓",
       "yoy": 34.9
     },
-    "TGT": {
-      "grade": "C",
-      "note": "YoY +5.3% ↓",
-      "yoy": 5.3
-    },
     "TMUS": {
       "grade": "C",
       "note": "YoY +7.4% ↓",
       "yoy": 7.4
+    },
+    "TROW": {
+      "grade": "C",
+      "note": "YoY +5.9% ↓",
+      "yoy": 5.9
     },
     "TEL": {
       "grade": "C",
       "note": "YoY +11.9% ↓",
       "yoy": 11.9
     },
+    "TGT": {
+      "grade": "C",
+      "note": "YoY +5.3% ↓",
+      "yoy": 5.3
+    },
+    "TPR": {
+      "grade": "C",
+      "note": "YoY +11.1% ↓",
+      "yoy": 11.1
+    },
     "TDY": {
       "grade": "C",
       "note": "YoY +9.4% ↓",
       "yoy": 9.4
-    },
-    "TER": {
-      "grade": "A",
-      "note": "YoY +103.9% ↓",
-      "yoy": 103.9
     },
     "TSLA": {
       "grade": "D",
       "note": "YoY -0.2% ↓",
       "yoy": -0.2
     },
-    "TXT": {
-      "grade": "C",
-      "note": "YoY +4.1% ↓",
-      "yoy": 4.1
-    },
-    "TPL": {
+    "TER": {
       "grade": "A",
-      "note": "YoY +34.6% ↓",
-      "yoy": 34.6
+      "note": "YoY +103.9% ↓",
+      "yoy": 103.9
     },
     "TXN": {
       "grade": "B",
       "note": "YoY +27.7% ↓",
       "yoy": 27.7
     },
-    "TMO": {
-      "grade": "C",
-      "note": "YoY +9.1% ↓",
-      "yoy": 9.1
-    },
-    "TSCO": {
-      "grade": "C",
-      "note": "YoY +5.1% ↓",
-      "yoy": 5.1
+    "TPL": {
+      "grade": "A",
+      "note": "YoY +34.6% ↓",
+      "yoy": 34.6
     },
     "TKO": {
       "grade": "B",
       "note": "YoY +21.5% ↓",
       "yoy": 21.5
     },
+    "TXT": {
+      "grade": "C",
+      "note": "YoY +4.1% ↓",
+      "yoy": 4.1
+    },
+    "TMO": {
+      "grade": "C",
+      "note": "YoY +9.1% ↓",
+      "yoy": 9.1
+    },
     "TJX": {
       "grade": "C",
       "note": "YoY +5.4% ↓",
       "yoy": 5.4
     },
-    "TDG": {
-      "grade": "B",
-      "note": "YoY +22.6% ↓",
-      "yoy": 22.6
-    },
-    "TRV": {
-      "grade": "D",
-      "note": "YoY -0.5% ↓",
-      "yoy": -0.5
-    },
-    "TFC": {
-      "grade": "D",
-      "note": "YoY -24.9% ↓",
-      "yoy": -24.9
+    "TSCO": {
+      "grade": "C",
+      "note": "YoY +5.1% ↓",
+      "yoy": 5.1
     },
     "TT": {
       "grade": "B",
       "note": "YoY +17.7% ↓",
       "yoy": 17.7
     },
+    "TRV": {
+      "grade": "D",
+      "note": "YoY -0.5% ↓",
+      "yoy": -0.5
+    },
     "TRMB": {
       "grade": "C",
       "note": "YoY +7.3% ↓",
       "yoy": 7.3
     },
-    "TSN": {
-      "grade": "C",
-      "note": "YoY +5.2% ↓",
-      "yoy": 5.2
+    "TFC": {
+      "grade": "D",
+      "note": "YoY -24.9% ↓",
+      "yoy": -24.9
     },
     "TWLO": {
       "grade": "B",
@@ -2267,35 +2257,45 @@
       "note": "YoY +8.7% ↓",
       "yoy": 8.7
     },
-    "UBER": {
+    "TDG": {
+      "grade": "B",
+      "note": "YoY +22.6% ↓",
+      "yoy": 22.6
+    },
+    "TSN": {
       "grade": "C",
-      "note": "YoY +9.6% ↓",
-      "yoy": 9.6
+      "note": "YoY +5.2% ↓",
+      "yoy": 5.2
     },
     "UDR": {
       "grade": "D",
       "note": "YoY -0.9% ↓",
       "yoy": -0.9
     },
-    "USB": {
+    "UBER": {
       "grade": "C",
-      "note": "YoY +8.9% ↓",
-      "yoy": 8.9
-    },
-    "ULTA": {
-      "grade": "C",
-      "note": "YoY +8.9% ↓",
-      "yoy": 8.9
+      "note": "YoY +9.6% ↓",
+      "yoy": 9.6
     },
     "UNP": {
       "grade": "B",
       "note": "YoY +15.3% ↓",
       "yoy": 15.3
     },
+    "ULTA": {
+      "grade": "C",
+      "note": "YoY +8.9% ↓",
+      "yoy": 8.9
+    },
     "UPS": {
       "grade": "C",
       "note": "YoY +6.7% ↓",
       "yoy": 6.7
+    },
+    "USB": {
+      "grade": "C",
+      "note": "YoY +8.9% ↓",
+      "yoy": 8.9
     },
     "UAL": {
       "grade": "B",
@@ -2307,35 +2307,35 @@
       "note": "YoY -0.4% ↓",
       "yoy": -0.4
     },
-    "URI": {
-      "grade": "B",
-      "note": "YoY +15.7% ↓",
-      "yoy": 15.7
-    },
     "UHS": {
       "grade": "C",
       "note": "YoY +5.3% ↓",
       "yoy": 5.3
+    },
+    "URI": {
+      "grade": "B",
+      "note": "YoY +15.7% ↓",
+      "yoy": 15.7
     },
     "VEEV": {
       "grade": "B",
       "note": "YoY +17.6% ↓",
       "yoy": 17.6
     },
+    "VRSN": {
+      "grade": "C",
+      "note": "YoY +5.7% ↓",
+      "yoy": 5.7
+    },
     "VLO": {
       "grade": "A",
       "note": "YoY +43.3% ↓",
       "yoy": 43.3
     },
-    "VTR": {
-      "grade": "B",
-      "note": "YoY +23.0% ↓",
-      "yoy": 23.0
-    },
-    "VRSN": {
+    "VRSK": {
       "grade": "C",
-      "note": "YoY +5.7% ↓",
-      "yoy": 5.7
+      "note": "YoY +5.3% ↓",
+      "yoy": 5.3
     },
     "VLTO": {
       "grade": "C",
@@ -2347,105 +2347,105 @@
       "note": "YoY +1.5% ↓",
       "yoy": 1.5
     },
-    "VRTX": {
-      "grade": "C",
-      "note": "YoY +11.8% ↓",
-      "yoy": 11.8
-    },
-    "VRSK": {
-      "grade": "C",
-      "note": "YoY +5.3% ↓",
-      "yoy": 5.3
+    "VTR": {
+      "grade": "B",
+      "note": "YoY +23.0% ↓",
+      "yoy": 23.0
     },
     "VTRS": {
       "grade": "D",
       "note": "YoY -0.3% ↓",
       "yoy": -0.3
     },
-    "VRT": {
-      "grade": "A",
-      "note": "YoY +61.2% ↓",
-      "yoy": 61.2
-    },
     "VICI": {
       "grade": "C",
       "note": "YoY +5.8% ↓",
       "yoy": 5.8
     },
-    "VST": {
-      "grade": "B",
-      "note": "YoY +27.7% ↓",
-      "yoy": 27.7
-    },
-    "VMC": {
-      "grade": "D",
-      "note": "YoY -4.7% ↓",
-      "yoy": -4.7
-    },
-    "WRB": {
-      "grade": "D",
-      "note": "YoY -1.0% ↓",
-      "yoy": -1.0
-    },
-    "VMRK": {
+    "VRT": {
       "grade": "A",
-      "note": "YoY +55.9% ↓",
-      "yoy": 55.9
-    },
-    "VYLR": {
-      "grade": "D",
-      "note": "YoY -9.2% ↓",
-      "yoy": -9.2
+      "note": "YoY +61.2% ↓",
+      "yoy": 61.2
     },
     "V": {
       "grade": "C",
       "note": "YoY +13.2% ↓",
       "yoy": 13.2
     },
+    "VMRK": {
+      "grade": "A",
+      "note": "YoY +55.9% ↓",
+      "yoy": 55.9
+    },
+    "VRTX": {
+      "grade": "C",
+      "note": "YoY +11.8% ↓",
+      "yoy": 11.8
+    },
+    "VYLR": {
+      "grade": "D",
+      "note": "YoY -9.2% ↓",
+      "yoy": -9.2
+    },
+    "VMC": {
+      "grade": "D",
+      "note": "YoY -4.7% ↓",
+      "yoy": -4.7
+    },
+    "VST": {
+      "grade": "B",
+      "note": "YoY +27.7% ↓",
+      "yoy": 27.7
+    },
     "WAB": {
       "grade": "C",
       "note": "YoY +8.1% ↓",
       "yoy": 8.1
-    },
-    "DIS": {
-      "grade": "B",
-      "note": "YoY +15.5% ↓",
-      "yoy": 15.5
-    },
-    "WM": {
-      "grade": "C",
-      "note": "YoY +6.3% ↓",
-      "yoy": 6.3
-    },
-    "WMT": {
-      "grade": "C",
-      "note": "YoY +5.9% ↓",
-      "yoy": 5.9
-    },
-    "WEC": {
-      "grade": "C",
-      "note": "YoY +8.9% ↓",
-      "yoy": 8.9
     },
     "GWW": {
       "grade": "C",
       "note": "YoY +11.3% ↓",
       "yoy": 11.3
     },
+    "WMT": {
+      "grade": "C",
+      "note": "YoY +5.9% ↓",
+      "yoy": 5.9
+    },
+    "DIS": {
+      "grade": "B",
+      "note": "YoY +15.5% ↓",
+      "yoy": 15.5
+    },
+    "WRB": {
+      "grade": "D",
+      "note": "YoY -1.0% ↓",
+      "yoy": -1.0
+    },
+    "WM": {
+      "grade": "C",
+      "note": "YoY +6.3% ↓",
+      "yoy": 6.3
+    },
     "WAT": {
       "grade": "A",
       "note": "YoY +120.9% ↓",
       "yoy": 120.9
     },
-    "WFC": {
+    "WEC": {
       "grade": "C",
-      "note": "YoY +2.0% ↓",
-      "yoy": 2.0
+      "note": "YoY +8.9% ↓",
+      "yoy": 8.9
     },
     "WELL": {
       "grade": "A",
       "note": "YoY +46.8% ↓",
       "yoy": 46.8
+    },
+    "WFC": {
+      "grade": "C",
+      "note": "YoY +2.0% ↓",
+      "yoy": 2.0
     },
     "WDC": {
       "grade": "A",
@@ -2472,25 +2472,15 @@
       "note": "YoY +10.3% ↓",
       "yoy": 10.3
     },
-    "WYNN": {
-      "grade": "D",
-      "note": "YoY -7.9% ↓",
-      "yoy": -7.9
-    },
     "WTW": {
       "grade": "C",
       "note": "YoY +7.5% ↓",
       "yoy": 7.5
     },
-    "XEL": {
-      "grade": "C",
-      "note": "YoY +6.6% ↓",
-      "yoy": 6.6
-    },
-    "YUM": {
-      "grade": "C",
-      "note": "YoY +3.7% ↓",
-      "yoy": 3.7
+    "WYNN": {
+      "grade": "D",
+      "note": "YoY -7.9% ↓",
+      "yoy": -7.9
     },
     "WDAY": {
       "grade": "C",
@@ -2502,25 +2492,40 @@
       "note": "YoY -3.0% ↓",
       "yoy": -3.0
     },
+    "XEL": {
+      "grade": "C",
+      "note": "YoY +6.6% ↓",
+      "yoy": 6.6
+    },
+    "YUM": {
+      "grade": "C",
+      "note": "YoY +3.7% ↓",
+      "yoy": 3.7
+    },
     "ZBRA": {
       "grade": "B",
       "note": "YoY +22.3% ↓",
       "yoy": 22.3
-    },
-    "RGTI": {
-      "grade": "D",
-      "note": "YoY -27.5% ↓",
-      "yoy": -27.5
     },
     "IONQ": {
       "grade": "A",
       "note": "YoY +336.0% ↓",
       "yoy": 336.0
     },
+    "RGTI": {
+      "grade": "D",
+      "note": "YoY -27.5% ↓",
+      "yoy": -27.5
+    },
     "ZTS": {
       "grade": "D",
       "note": "YoY -1.3% ↓",
       "yoy": -1.3
+    },
+    "QBTS": {
+      "grade": "B",
+      "note": "YoY +20.7% ↓",
+      "yoy": 20.7
     },
     "ARQQ": {
       "grade": null,
@@ -2531,102 +2536,102 @@
       "note": "YoY +3.1% ↓",
       "yoy": 3.1
     },
-    "QBTS": {
-      "grade": "B",
-      "note": "YoY +20.7% ↓",
-      "yoy": 20.7
+    "QUBT": {
+      "grade": "A",
+      "note": "YoY +2374.0% ↓",
+      "yoy": 2374.0
     },
     "RKLB": {
       "grade": "A",
       "note": "YoY +72.7% ↓",
       "yoy": 72.7
     },
-    "QUBT": {
-      "grade": "A",
-      "note": "YoY +2374.0% ↓",
-      "yoy": 2374.0
-    },
     "ASTS": {
       "grade": "A",
       "note": "YoY +187.1% ↓",
       "yoy": 187.1
-    },
-    "PL": {
-      "grade": "A",
-      "note": "YoY +58.1% ↓",
-      "yoy": 58.1
     },
     "LUNR": {
       "grade": "A",
       "note": "YoY +428.1% ↓",
       "yoy": 428.1
     },
-    "RDW": {
-      "grade": "C",
-      "note": "YoY +5.4% ↓",
-      "yoy": 5.4
-    },
-    "SPIR": {
+    "PL": {
       "grade": "A",
-      "note": "YoY +42.1% ↓",
-      "yoy": 42.1
+      "note": "YoY +58.1% ↓",
+      "yoy": 58.1
     },
     "BKSY": {
       "grade": "A",
       "note": "YoY +118.4% ↓",
       "yoy": 118.4
     },
-    "JOBY": {
+    "SPIR": {
       "grade": "A",
-      "note": "YoY +144.0% ↓",
-      "yoy": 144.0
+      "note": "YoY +42.1% ↓",
+      "yoy": 42.1
+    },
+    "RDW": {
+      "grade": "C",
+      "note": "YoY +5.4% ↓",
+      "yoy": 5.4
     },
     "ACHR": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "MVST": {
-      "grade": "D",
-      "note": "YoY -62.8% ↓",
-      "yoy": -62.8
     },
     "KTOS": {
       "grade": "A",
       "note": "YoY +35.7% ↓",
       "yoy": 35.7
     },
-    "AMPX": {
+    "JOBY": {
       "grade": "A",
-      "note": "YoY +82.7% ↓",
-      "yoy": 82.7
-    },
-    "STEM": {
-      "grade": "D",
-      "note": "YoY -4.1% ↓",
-      "yoy": -4.1
+      "note": "YoY +144.0% ↓",
+      "yoy": 144.0
     },
     "QS": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "ENVX": {
-      "grade": "A",
-      "note": "YoY +38.2% ↓",
-      "yoy": 38.2
     },
     "SLDP": {
       "grade": "D",
       "note": "YoY -93.5% ↓",
       "yoy": -93.5
     },
-    "FREY": {
-      "grade": null,
-      "note": "データなし"
+    "MVST": {
+      "grade": "D",
+      "note": "YoY -62.8% ↓",
+      "yoy": -62.8
+    },
+    "ENVX": {
+      "grade": "A",
+      "note": "YoY +38.2% ↓",
+      "yoy": 38.2
+    },
+    "AMPX": {
+      "grade": "A",
+      "note": "YoY +82.7% ↓",
+      "yoy": 82.7
     },
     "POET": {
       "grade": "A",
       "note": "YoY +243.8% ↓",
       "yoy": 243.8
+    },
+    "NVTS": {
+      "grade": "A",
+      "note": "YoY +38.4% ↓",
+      "yoy": 38.4
+    },
+    "FREY": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "STEM": {
+      "grade": "D",
+      "note": "YoY -4.1% ↓",
+      "yoy": -4.1
     },
     "ATOM": {
       "grade": "D",
@@ -2638,30 +2643,10 @@
       "note": "YoY +36.6% ↓",
       "yoy": 36.6
     },
-    "NVTS": {
-      "grade": "A",
-      "note": "YoY +38.4% ↓",
-      "yoy": 38.4
-    },
-    "SMR": {
-      "grade": "D",
-      "note": "YoY -96.6% ↓",
-      "yoy": -96.6
-    },
     "AEHR": {
       "grade": "A",
       "note": "YoY +200.9% ↓",
       "yoy": 200.9
-    },
-    "LWLG": {
-      "grade": "B",
-      "note": "YoY +28.6% ↓",
-      "yoy": 28.6
-    },
-    "LEU": {
-      "grade": "D",
-      "note": "YoY -25.9% ↓",
-      "yoy": -25.9
     },
     "OKLO": {
       "grade": null,
@@ -2672,11 +2657,31 @@
       "note": "YoY +30.9% ↓",
       "yoy": 30.9
     },
-    "NNE": {
+    "LEU": {
+      "grade": "D",
+      "note": "YoY -25.9% ↓",
+      "yoy": -25.9
+    },
+    "LWLG": {
+      "grade": "B",
+      "note": "YoY +28.6% ↓",
+      "yoy": 28.6
+    },
+    "UEC": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "UEC": {
+    "SMR": {
+      "grade": "D",
+      "note": "YoY -96.6% ↓",
+      "yoy": -96.6
+    },
+    "CCJ": {
+      "grade": "C",
+      "note": "YoY +0.7% ↓",
+      "yoy": 0.7
+    },
+    "NNE": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -2685,25 +2690,10 @@
       "note": "YoY +48.5% ↓",
       "yoy": 48.5
     },
-    "CCJ": {
-      "grade": "D",
-      "note": "YoY -29.4% ↓",
-      "yoy": -29.4
-    },
-    "BBAI": {
-      "grade": "A",
-      "note": "YoY +31.5% ↓",
-      "yoy": 31.5
-    },
     "BWXT": {
       "grade": "C",
       "note": "YoY +10.0% ↓",
       "yoy": 10.0
-    },
-    "AI": {
-      "grade": "D",
-      "note": "YoY -25.5% ↓",
-      "yoy": -25.5
     },
     "MP": {
       "grade": "A",
@@ -2714,50 +2704,55 @@
       "grade": null,
       "note": "データなし"
     },
+    "BBAI": {
+      "grade": "A",
+      "note": "YoY +31.5% ↓",
+      "yoy": 31.5
+    },
     "BLDP": {
-      "grade": "B",
-      "note": "YoY +25.9% ↓",
-      "yoy": 25.9
+      "grade": "D",
+      "note": "YoY -30.9% ↓",
+      "yoy": -30.9
     },
     "PLUG": {
       "grade": "C",
       "note": "YoY +13.3% ↓",
       "yoy": 13.3
     },
-    "1332.T": {
-      "grade": "C",
-      "note": "YoY +9.7% ↓",
-      "yoy": 9.7
-    },
-    "1605.T": {
+    "AI": {
       "grade": "D",
-      "note": "YoY -9.1% ↓",
-      "yoy": -9.1
+      "note": "YoY -25.5% ↓",
+      "yoy": -25.5
+    },
+    "1801.T": {
+      "grade": "C",
+      "note": "YoY +5.5% ↓",
+      "yoy": 5.5
     },
     "1721.T": {
       "grade": "C",
       "note": "YoY +9.4% ↓",
       "yoy": 9.4
     },
-    "1803.T": {
-      "grade": "C",
-      "note": "YoY +2.0% ↓",
-      "yoy": 2.0
+    "1605.T": {
+      "grade": "D",
+      "note": "YoY -9.1% ↓",
+      "yoy": -9.1
     },
     "1802.T": {
       "grade": "C",
       "note": "YoY +11.8% ↓",
       "yoy": 11.8
     },
-    "1808.T": {
-      "grade": "D",
-      "note": "YoY -6.3% ↓",
-      "yoy": -6.3
-    },
-    "1801.T": {
+    "1332.T": {
       "grade": "C",
-      "note": "YoY +5.5% ↓",
-      "yoy": 5.5
+      "note": "YoY +9.7% ↓",
+      "yoy": 9.7
+    },
+    "1803.T": {
+      "grade": "C",
+      "note": "YoY +2.0% ↓",
+      "yoy": 2.0
     },
     "1812.T": {
       "grade": "D",
@@ -2774,35 +2769,45 @@
       "note": "YoY +3.8% ↓",
       "yoy": 3.8
     },
-    "1928.T": {
-      "grade": "D",
-      "note": "YoY -5.8% ↓",
-      "yoy": -5.8
+    "2282.T": {
+      "grade": "C",
+      "note": "YoY +4.3% ↓",
+      "yoy": 4.3
     },
-    "1963.T": {
+    "1808.T": {
       "grade": "D",
-      "note": "YoY -4.9% ↓",
-      "yoy": -4.9
+      "note": "YoY -6.3% ↓",
+      "yoy": -6.3
     },
     "2269.T": {
       "grade": "C",
       "note": "YoY +2.5% ↓",
       "yoy": 2.5
     },
-    "2501.T": {
+    "1963.T": {
       "grade": "D",
-      "note": "YoY -4.7% ↓",
-      "yoy": -4.7
+      "note": "YoY -4.9% ↓",
+      "yoy": -4.9
+    },
+    "1928.T": {
+      "grade": "D",
+      "note": "YoY -5.8% ↓",
+      "yoy": -5.8
     },
     "2503.T": {
       "grade": "C",
       "note": "YoY +9.2% ↓",
       "yoy": 9.2
     },
-    "2282.T": {
+    "2501.T": {
+      "grade": "D",
+      "note": "YoY -4.7% ↓",
+      "yoy": -4.7
+    },
+    "2801.T": {
       "grade": "C",
-      "note": "YoY +4.3% ↓",
-      "yoy": 4.3
+      "note": "YoY +11.2% ↓",
+      "yoy": 11.2
     },
     "2502.T": {
       "grade": "C",
@@ -2819,10 +2824,20 @@
       "note": "YoY +11.8% ↓",
       "yoy": 11.8
     },
-    "2801.T": {
+    "3401.T": {
       "grade": "C",
-      "note": "YoY +11.2% ↓",
-      "yoy": 11.2
+      "note": "YoY +4.7% ↓",
+      "yoy": 4.7
+    },
+    "2871.T": {
+      "grade": "C",
+      "note": "YoY +6.4% ↓",
+      "yoy": 6.4
+    },
+    "3405.T": {
+      "grade": "C",
+      "note": "YoY +9.7% ↓",
+      "yoy": 9.7
     },
     "3402.T": {
       "grade": "C",
@@ -2834,16 +2849,6 @@
       "note": "YoY +7.0% ↓",
       "yoy": 7.0
     },
-    "3401.T": {
-      "grade": "C",
-      "note": "YoY +4.7% ↓",
-      "yoy": 4.7
-    },
-    "2871.T": {
-      "grade": "C",
-      "note": "YoY +6.4% ↓",
-      "yoy": 6.4
-    },
     "4004.T": {
       "grade": "C",
       "note": "YoY +14.9% ↓",
@@ -2854,20 +2859,15 @@
       "note": "YoY +15.4% ↓",
       "yoy": 15.4
     },
-    "3405.T": {
+    "4021.T": {
       "grade": "C",
-      "note": "YoY +9.7% ↓",
-      "yoy": 9.7
+      "note": "YoY +10.9% ↓",
+      "yoy": 10.9
     },
     "4005.T": {
       "grade": "C",
       "note": "YoY +4.5% ↓",
       "yoy": 4.5
-    },
-    "4021.T": {
-      "grade": "C",
-      "note": "YoY +10.9% ↓",
-      "yoy": 10.9
     },
     "4042.T": {
       "grade": "B",
@@ -2884,85 +2884,90 @@
       "note": "YoY +30.3% ↓",
       "yoy": 30.3
     },
-    "4063.T": {
-      "grade": "B",
-      "note": "YoY +15.6% ↓",
-      "yoy": 15.6
-    },
     "4188.T": {
       "grade": "C",
       "note": "YoY +12.5% ↓",
       "yoy": 12.5
-    },
-    "4061.T": {
-      "grade": "C",
-      "note": "YoY +8.9% ↓",
-      "yoy": 8.9
-    },
-    "4208.T": {
-      "grade": "C",
-      "note": "YoY +9.4% ↓",
-      "yoy": 9.4
     },
     "4452.T": {
       "grade": "C",
       "note": "YoY +5.8% ↓",
       "yoy": 5.8
     },
-    "6988.T": {
+    "4063.T": {
+      "grade": "B",
+      "note": "YoY +15.6% ↓",
+      "yoy": 15.6
+    },
+    "4061.T": {
       "grade": "C",
-      "note": "YoY +7.2% ↓",
-      "yoy": 7.2
+      "note": "YoY +8.9% ↓",
+      "yoy": 8.9
     },
     "4901.T": {
       "grade": "C",
       "note": "YoY +7.6% ↓",
       "yoy": 7.6
     },
-    "4911.T": {
+    "4208.T": {
       "grade": "C",
-      "note": "YoY +8.1% ↓",
-      "yoy": 8.1
-    },
-    "4502.T": {
-      "grade": "C",
-      "note": "YoY +6.7% ↓",
-      "yoy": 6.7
-    },
-    "4503.T": {
-      "grade": "B",
-      "note": "YoY +20.1% ↓",
-      "yoy": 20.1
-    },
-    "4519.T": {
-      "grade": "B",
-      "note": "YoY +21.5% ↓",
-      "yoy": 21.5
-    },
-    "4507.T": {
-      "grade": "A",
-      "note": "YoY +65.3% ↓",
-      "yoy": 65.3
+      "note": "YoY +9.4% ↓",
+      "yoy": 9.4
     },
     "4151.T": {
       "grade": "B",
       "note": "YoY +15.3% ↓",
       "yoy": 15.3
     },
+    "6988.T": {
+      "grade": "C",
+      "note": "YoY +7.2% ↓",
+      "yoy": 7.2
+    },
+    "4911.T": {
+      "grade": "C",
+      "note": "YoY +8.1% ↓",
+      "yoy": 8.1
+    },
+    "4503.T": {
+      "grade": "B",
+      "note": "YoY +20.1% ↓",
+      "yoy": 20.1
+    },
+    "4502.T": {
+      "grade": "C",
+      "note": "YoY +6.7% ↓",
+      "yoy": 6.7
+    },
     "4506.T": {
       "grade": "A",
       "note": "YoY +112.8% ↓",
       "yoy": 112.8
+    },
+    "4507.T": {
+      "grade": "A",
+      "note": "YoY +65.3% ↓",
+      "yoy": 65.3
+    },
+    "4519.T": {
+      "grade": "B",
+      "note": "YoY +21.5% ↓",
+      "yoy": 21.5
     },
     "4578.T": {
       "grade": "C",
       "note": "YoY +11.3% ↓",
       "yoy": 11.3
     },
-    "4523.T": {
+    "5020.T": {
+      "grade": "B",
+      "note": "YoY +19.2% ↓",
+      "yoy": 19.2
+    },
+    "5101.T": {
       "grade": "C",
-      "note": "YoY +9.1% ↓",
-      "yoy": 9.1
+      "note": "YoY +9.9% ↓",
+      "yoy": 9.9
     },
     "4568.T": {
       "grade": "B",
@@ -2974,120 +2979,120 @@
       "note": "YoY +41.9% ↓",
       "yoy": 41.9
     },
-    "5020.T": {
-      "grade": "B",
-      "note": "YoY +19.2% ↓",
-      "yoy": 19.2
+    "4523.T": {
+      "grade": "C",
+      "note": "YoY +9.1% ↓",
+      "yoy": 9.1
     },
     "5108.T": {
       "grade": "C",
       "note": "YoY +14.2% ↓",
       "yoy": 14.2
     },
-    "5101.T": {
-      "grade": "C",
-      "note": "YoY +9.9% ↓",
-      "yoy": 9.9
-    },
-    "5201.T": {
-      "grade": "C",
-      "note": "YoY +8.8% ↓",
-      "yoy": 8.8
+    "5214.T": {
+      "grade": "D",
+      "note": "YoY -2.9% ↓",
+      "yoy": -2.9
     },
     "5233.T": {
       "grade": "C",
       "note": "YoY +9.0% ↓",
       "yoy": 9.0
     },
-    "5301.T": {
-      "grade": "B",
-      "note": "YoY +26.1% ↓",
-      "yoy": 26.1
-    },
     "5332.T": {
       "grade": "C",
       "note": "YoY +6.8% ↓",
       "yoy": 6.8
     },
-    "5214.T": {
-      "grade": "D",
-      "note": "YoY -2.9% ↓",
-      "yoy": -2.9
+    "5201.T": {
+      "grade": "C",
+      "note": "YoY +8.8% ↓",
+      "yoy": 8.8
     },
-    "5333.T": {
+    "5301.T": {
       "grade": "B",
-      "note": "YoY +17.2% ↓",
-      "yoy": 17.2
+      "note": "YoY +26.1% ↓",
+      "yoy": 26.1
     },
     "5401.T": {
       "grade": "B",
       "note": "YoY +15.1% ↓",
       "yoy": 15.1
     },
+    "5333.T": {
+      "grade": "B",
+      "note": "YoY +17.2% ↓",
+      "yoy": 17.2
+    },
     "5411.T": {
       "grade": "C",
       "note": "YoY +10.9% ↓",
       "yoy": 10.9
-    },
-    "5706.T": {
-      "grade": "B",
-      "note": "YoY +17.5% ↓",
-      "yoy": 17.5
-    },
-    "5406.T": {
-      "grade": "C",
-      "note": "YoY +11.3% ↓",
-      "yoy": 11.3
     },
     "3436.T": {
       "grade": "C",
       "note": "YoY +10.4% ↓",
       "yoy": 10.4
     },
-    "5711.T": {
-      "grade": "B",
-      "note": "YoY +17.0% ↓",
-      "yoy": 17.0
-    },
-    "5713.T": {
-      "grade": "A",
-      "note": "YoY +42.3% ↓",
-      "yoy": 42.3
-    },
-    "5714.T": {
-      "grade": "A",
-      "note": "YoY +53.9% ↓",
-      "yoy": 53.9
+    "5406.T": {
+      "grade": "C",
+      "note": "YoY +11.3% ↓",
+      "yoy": 11.3
     },
     "5016.T": {
       "grade": "A",
       "note": "YoY +32.0% ↓",
       "yoy": 32.0
     },
-    "5801.T": {
+    "5706.T": {
       "grade": "B",
       "note": "YoY +17.5% ↓",
       "yoy": 17.5
+    },
+    "5711.T": {
+      "grade": "B",
+      "note": "YoY +17.0% ↓",
+      "yoy": 17.0
     },
     "5802.T": {
       "grade": "B",
       "note": "YoY +17.1% ↓",
       "yoy": 17.1
     },
+    "5713.T": {
+      "grade": "A",
+      "note": "YoY +42.3% ↓",
+      "yoy": 42.3
+    },
     "5631.T": {
       "grade": "D",
       "note": "YoY -1.4% ↓",
       "yoy": -1.4
+    },
+    "5714.T": {
+      "grade": "A",
+      "note": "YoY +53.9% ↓",
+      "yoy": 53.9
+    },
+    "5803.T": {
+      "grade": "A",
+      "note": "YoY +59.9% ↓",
+      "yoy": 59.9
+    },
+    "5801.T": {
+      "grade": "B",
+      "note": "YoY +17.5% ↓",
+      "yoy": 17.5
     },
     "6113.T": {
       "grade": "B",
       "note": "YoY +21.7% ↓",
       "yoy": 21.7
     },
-    "6301.T": {
-      "grade": "C",
-      "note": "YoY +6.1% ↓",
-      "yoy": 6.1
+    "6273.T": {
+      "grade": "A",
+      "note": "YoY +41.3% ↓",
+      "yoy": 41.3
     },
     "6103.T": {
       "grade": "C",
@@ -3099,20 +3104,20 @@
       "note": "YoY +8.3% ↓",
       "yoy": 8.3
     },
-    "5803.T": {
-      "grade": "A",
-      "note": "YoY +59.9% ↓",
-      "yoy": 59.9
-    },
-    "6273.T": {
-      "grade": "A",
-      "note": "YoY +41.3% ↓",
-      "yoy": 41.3
+    "6301.T": {
+      "grade": "C",
+      "note": "YoY +6.1% ↓",
+      "yoy": 6.1
     },
     "6305.T": {
       "grade": "C",
       "note": "YoY +6.0% ↓",
       "yoy": 6.0
+    },
+    "6367.T": {
+      "grade": "B",
+      "note": "YoY +17.3% ↓",
+      "yoy": 17.3
     },
     "6471.T": {
       "grade": "B",
@@ -3124,45 +3129,30 @@
       "note": "YoY +5.1% ↓",
       "yoy": 5.1
     },
-    "6367.T": {
-      "grade": "B",
-      "note": "YoY +17.3% ↓",
-      "yoy": 17.3
-    },
     "6361.T": {
       "grade": "B",
       "note": "YoY +18.8% ↓",
       "yoy": 18.8
-    },
-    "6472.T": {
-      "grade": "D",
-      "note": "YoY -0.9% ↓",
-      "yoy": -0.9
     },
     "7011.T": {
       "grade": "A",
       "note": "YoY +44.5% ↓",
       "yoy": 44.5
     },
-    "6473.T": {
-      "grade": "C",
-      "note": "YoY +0.7% ↓",
-      "yoy": 0.7
-    },
-    "6479.T": {
-      "grade": "C",
-      "note": "YoY +12.8% ↓",
-      "yoy": 12.8
-    },
     "7013.T": {
       "grade": "C",
       "note": "YoY +7.7% ↓",
       "yoy": 7.7
     },
-    "4062.T": {
-      "grade": "A",
-      "note": "YoY +42.1% ↓",
-      "yoy": 42.1
+    "6473.T": {
+      "grade": "C",
+      "note": "YoY +0.7% ↓",
+      "yoy": 0.7
+    },
+    "6472.T": {
+      "grade": "D",
+      "note": "YoY -0.9% ↓",
+      "yoy": -0.9
     },
     "6501.T": {
       "grade": "C",
@@ -3174,30 +3164,50 @@
       "note": "YoY +14.3% ↓",
       "yoy": 14.3
     },
-    "6526.T": {
-      "grade": "C",
-      "note": "YoY +14.7% ↓",
-      "yoy": 14.7
-    },
-    "6525.T": {
+    "4062.T": {
       "grade": "A",
-      "note": "YoY +35.5% ↓",
-      "yoy": 35.5
+      "note": "YoY +42.1% ↓",
+      "yoy": 42.1
     },
-    "6504.T": {
+    "6479.T": {
       "grade": "C",
-      "note": "YoY +8.4% ↓",
-      "yoy": 8.4
+      "note": "YoY +12.8% ↓",
+      "yoy": 12.8
     },
     "6506.T": {
       "grade": "C",
       "note": "YoY +9.0% ↓",
       "yoy": 9.0
     },
+    "6526.T": {
+      "grade": "C",
+      "note": "YoY +14.7% ↓",
+      "yoy": 14.7
+    },
+    "6504.T": {
+      "grade": "C",
+      "note": "YoY +8.4% ↓",
+      "yoy": 8.4
+    },
+    "6723.T": {
+      "grade": "B",
+      "note": "YoY +30.0% ↓",
+      "yoy": 30.0
+    },
+    "6525.T": {
+      "grade": "A",
+      "note": "YoY +35.5% ↓",
+      "yoy": 35.5
+    },
     "6701.T": {
       "grade": "C",
       "note": "YoY +9.4% ↓",
       "yoy": 9.4
+    },
+    "6724.T": {
+      "grade": "C",
+      "note": "YoY +7.9% ↓",
+      "yoy": 7.9
     },
     "6702.T": {
       "grade": "C",
@@ -3209,110 +3219,95 @@
       "note": "YoY +5.6% ↓",
       "yoy": 5.6
     },
+    "6758.T": {
+      "grade": "C",
+      "note": "YoY +10.3% ↓",
+      "yoy": 10.3
+    },
     "6753.T": {
       "grade": "D",
       "note": "YoY -6.2% ↓",
       "yoy": -6.2
-    },
-    "6724.T": {
-      "grade": "C",
-      "note": "YoY +7.9% ↓",
-      "yoy": 7.9
-    },
-    "6723.T": {
-      "grade": "B",
-      "note": "YoY +30.0% ↓",
-      "yoy": 30.0
     },
     "6752.T": {
       "grade": "C",
       "note": "YoY +7.8% ↓",
       "yoy": 7.8
     },
-    "6758.T": {
-      "grade": "C",
-      "note": "YoY +10.3% ↓",
-      "yoy": 10.3
-    },
-    "6762.T": {
-      "grade": "B",
-      "note": "YoY +26.6% ↓",
-      "yoy": 26.6
-    },
     "6770.T": {
       "grade": "C",
       "note": "YoY +14.3% ↓",
       "yoy": 14.3
-    },
-    "6857.T": {
-      "grade": "A",
-      "note": "YoY +81.7% ↓",
-      "yoy": 81.7
-    },
-    "6841.T": {
-      "grade": "C",
-      "note": "YoY +11.1% ↓",
-      "yoy": 11.1
-    },
-    "6861.T": {
-      "grade": "A",
-      "note": "YoY +36.8% ↓",
-      "yoy": 36.8
     },
     "6902.T": {
       "grade": "C",
       "note": "YoY +5.1% ↓",
       "yoy": 5.1
     },
+    "6762.T": {
+      "grade": "B",
+      "note": "YoY +26.6% ↓",
+      "yoy": 26.6
+    },
+    "6841.T": {
+      "grade": "C",
+      "note": "YoY +11.1% ↓",
+      "yoy": 11.1
+    },
     "6920.T": {
       "grade": "D",
       "note": "YoY -25.5% ↓",
       "yoy": -25.5
     },
-    "6963.T": {
-      "grade": "C",
-      "note": "YoY +12.3% ↓",
-      "yoy": 12.3
+    "6857.T": {
+      "grade": "A",
+      "note": "YoY +81.7% ↓",
+      "yoy": 81.7
     },
     "6954.T": {
       "grade": "C",
       "note": "YoY +14.9% ↓",
       "yoy": 14.9
     },
-    "6971.T": {
-      "grade": "C",
-      "note": "YoY +7.7% ↓",
-      "yoy": 7.7
+    "6861.T": {
+      "grade": "A",
+      "note": "YoY +36.8% ↓",
+      "yoy": 36.8
     },
-    "7751.T": {
+    "6963.T": {
       "grade": "C",
-      "note": "YoY +3.6% ↓",
-      "yoy": 3.6
+      "note": "YoY +12.3% ↓",
+      "yoy": 12.3
     },
     "6981.T": {
       "grade": "B",
       "note": "YoY +20.9% ↓",
       "yoy": 20.9
     },
-    "7735.T": {
-      "grade": "A",
-      "note": "YoY +34.8% ↓",
-      "yoy": 34.8
+    "6971.T": {
+      "grade": "C",
+      "note": "YoY +7.7% ↓",
+      "yoy": 7.7
+    },
+    "7012.T": {
+      "grade": "C",
+      "note": "YoY +6.5% ↓",
+      "yoy": 6.5
     },
     "6976.T": {
       "grade": "B",
       "note": "YoY +20.8% ↓",
       "yoy": 20.8
     },
-    "8035.T": {
-      "grade": "A",
-      "note": "YoY +48.4% ↓",
-      "yoy": 48.4
-    },
-    "7012.T": {
+    "7751.T": {
       "grade": "C",
-      "note": "YoY +6.5% ↓",
-      "yoy": 6.5
+      "note": "YoY +3.6% ↓",
+      "yoy": 3.6
+    },
+    "7735.T": {
+      "grade": "A",
+      "note": "YoY +34.8% ↓",
+      "yoy": 34.8
     },
     "7752.T": {
       "grade": "C",
@@ -3324,65 +3319,85 @@
       "note": "YoY +4.7% ↓",
       "yoy": 4.7
     },
-    "7201.T": {
-      "grade": "C",
-      "note": "YoY +8.2% ↓",
-      "yoy": 8.2
-    },
-    "7203.T": {
-      "grade": "C",
-      "note": "YoY +8.6% ↓",
-      "yoy": 8.6
+    "8035.T": {
+      "grade": "A",
+      "note": "YoY +48.4% ↓",
+      "yoy": 48.4
     },
     "7211.T": {
       "grade": "C",
       "note": "YoY +5.6% ↓",
       "yoy": 5.6
     },
-    "7267.T": {
+    "7201.T": {
       "grade": "C",
-      "note": "YoY +12.9% ↓",
-      "yoy": 12.9
-    },
-    "7272.T": {
-      "grade": "C",
-      "note": "YoY +13.4% ↓",
-      "yoy": 13.4
-    },
-    "7270.T": {
-      "grade": "C",
-      "note": "YoY +7.8% ↓",
-      "yoy": 7.8
+      "note": "YoY +8.2% ↓",
+      "yoy": 8.2
     },
     "7261.T": {
       "grade": "C",
       "note": "YoY +6.6% ↓",
       "yoy": 6.6
     },
+    "7270.T": {
+      "grade": "C",
+      "note": "YoY +7.8% ↓",
+      "yoy": 7.8
+    },
+    "7203.T": {
+      "grade": "C",
+      "note": "YoY +8.6% ↓",
+      "yoy": 8.6
+    },
+    "7267.T": {
+      "grade": "C",
+      "note": "YoY +12.9% ↓",
+      "yoy": 12.9
+    },
     "7269.T": {
       "grade": "B",
       "note": "YoY +16.8% ↓",
       "yoy": 16.8
-    },
-    "4543.T": {
-      "grade": "C",
-      "note": "YoY +13.7% ↓",
-      "yoy": 13.7
     },
     "6146.T": {
       "grade": "A",
       "note": "YoY +36.4% ↓",
       "yoy": 36.4
     },
+    "7272.T": {
+      "grade": "C",
+      "note": "YoY +13.4% ↓",
+      "yoy": 13.4
+    },
+    "7733.T": {
+      "grade": "C",
+      "note": "YoY +8.5% ↓",
+      "yoy": 8.5
+    },
     "7731.T": {
       "grade": "C",
       "note": "YoY +10.1% ↓",
       "yoy": 10.1
     },
+    "4543.T": {
+      "grade": "C",
+      "note": "YoY +13.7% ↓",
+      "yoy": 13.7
+    },
     "7741.T": {
       "grade": "C",
       "note": "YoY +10.0% ↓",
       "yoy": 10.0
+    },
+    "7911.T": {
+      "grade": "C",
+      "note": "YoY +5.0% ↓",
+      "yoy": 5.0
+    },
+    "2768.T": {
+      "grade": "A",
+      "note": "YoY +30.6% ↓",
+      "yoy": 30.6
     },
     "7832.T": {
       "grade": "B",
@@ -3394,30 +3409,10 @@
       "note": "YoY +4.6% ↓",
       "yoy": 4.6
     },
-    "7733.T": {
-      "grade": "C",
-      "note": "YoY +8.5% ↓",
-      "yoy": 8.5
-    },
-    "7911.T": {
-      "grade": "C",
-      "note": "YoY +5.0% ↓",
-      "yoy": 5.0
-    },
     "7951.T": {
       "grade": "C",
       "note": "YoY +8.1% ↓",
       "yoy": 8.1
-    },
-    "2768.T": {
-      "grade": "A",
-      "note": "YoY +30.6% ↓",
-      "yoy": 30.6
-    },
-    "8002.T": {
-      "grade": "B",
-      "note": "YoY +26.0% ↓",
-      "yoy": 26.0
     },
     "8001.T": {
       "grade": "C",
@@ -3429,55 +3424,55 @@
       "note": "YoY +28.0% ↓",
       "yoy": 28.0
     },
-    "8053.T": {
-      "grade": "C",
-      "note": "YoY +12.6% ↓",
-      "yoy": 12.6
-    },
     "8031.T": {
       "grade": "C",
       "note": "YoY +14.9% ↓",
       "yoy": 14.9
+    },
+    "8002.T": {
+      "grade": "B",
+      "note": "YoY +26.0% ↓",
+      "yoy": 26.0
+    },
+    "8053.T": {
+      "grade": "C",
+      "note": "YoY +12.6% ↓",
+      "yoy": 12.6
     },
     "8058.T": {
       "grade": "B",
       "note": "YoY +18.3% ↓",
       "yoy": 18.3
     },
+    "3092.T": {
+      "grade": "C",
+      "note": "YoY +6.4% ↓",
+      "yoy": 6.4
+    },
     "3099.T": {
       "grade": "C",
       "note": "YoY +3.6% ↓",
       "yoy": 3.6
-    },
-    "8233.T": {
-      "grade": "C",
-      "note": "YoY +1.3% ↓",
-      "yoy": 1.3
     },
     "3086.T": {
       "grade": "D",
       "note": "YoY -1.6% ↓",
       "yoy": -1.6
     },
+    "8233.T": {
+      "grade": "C",
+      "note": "YoY +1.3% ↓",
+      "yoy": 1.3
+    },
     "3382.T": {
       "grade": "C",
       "note": "YoY +8.5% ↓",
       "yoy": 8.5
     },
-    "3092.T": {
-      "grade": "C",
-      "note": "YoY +6.4% ↓",
-      "yoy": 6.4
-    },
     "7453.T": {
       "grade": "B",
       "note": "YoY +20.3% ↓",
       "yoy": 20.3
-    },
-    "8267.T": {
-      "grade": "C",
-      "note": "YoY +12.9% ↓",
-      "yoy": 12.9
     },
     "8252.T": {
       "grade": "C",
@@ -3489,40 +3484,35 @@
       "note": "YoY +13.3% ↓",
       "yoy": 13.3
     },
-    "9843.T": {
+    "8267.T": {
       "grade": "C",
-      "note": "YoY +4.4% ↓",
-      "yoy": 4.4
-    },
-    "7186.T": {
-      "grade": "B",
-      "note": "YoY +17.9% ↓",
-      "yoy": 17.9
+      "note": "YoY +12.9% ↓",
+      "yoy": 12.9
     },
     "9983.T": {
       "grade": "B",
       "note": "YoY +22.2% ↓",
       "yoy": 22.2
     },
-    "8304.T": {
-      "grade": "B",
-      "note": "YoY +20.2% ↓",
-      "yoy": 20.2
-    },
     "5831.T": {
       "grade": "A",
       "note": "YoY +64.6% ↓",
       "yoy": 64.6
     },
-    "8306.T": {
-      "grade": "B",
-      "note": "YoY +24.5% ↓",
-      "yoy": 24.5
+    "9843.T": {
+      "grade": "C",
+      "note": "YoY +4.4% ↓",
+      "yoy": 4.4
     },
     "8308.T": {
       "grade": "B",
       "note": "YoY +22.6% ↓",
       "yoy": 22.6
+    },
+    "7186.T": {
+      "grade": "B",
+      "note": "YoY +17.9% ↓",
+      "yoy": 17.9
     },
     "8316.T": {
       "grade": "C",
@@ -3534,70 +3524,75 @@
       "note": "YoY +13.2% ↓",
       "yoy": 13.2
     },
+    "8304.T": {
+      "grade": "B",
+      "note": "YoY +20.2% ↓",
+      "yoy": 20.2
+    },
     "8309.T": {
       "grade": "B",
       "note": "YoY +18.7% ↓",
       "yoy": 18.7
     },
-    "8354.T": {
-      "grade": "C",
-      "note": "YoY +13.5% ↓",
-      "yoy": 13.5
+    "8306.T": {
+      "grade": "B",
+      "note": "YoY +24.5% ↓",
+      "yoy": 24.5
     },
     "8601.T": {
       "grade": "B",
       "note": "YoY +21.8% ↓",
       "yoy": 21.8
     },
-    "8411.T": {
-      "grade": "B",
-      "note": "YoY +21.4% ↓",
-      "yoy": 21.4
-    },
-    "8604.T": {
+    "8354.T": {
       "grade": "C",
-      "note": "YoY +14.7% ↓",
-      "yoy": 14.7
+      "note": "YoY +13.5% ↓",
+      "yoy": 13.5
     },
     "8630.T": {
       "grade": "B",
       "note": "YoY +26.8% ↓",
       "yoy": 26.8
     },
+    "8411.T": {
+      "grade": "B",
+      "note": "YoY +21.4% ↓",
+      "yoy": 21.4
+    },
     "8750.T": {
       "grade": "D",
       "note": "YoY -5.5% ↓",
       "yoy": -5.5
-    },
-    "8591.T": {
-      "grade": "D",
-      "note": "YoY -0.4% ↓",
-      "yoy": -0.4
-    },
-    "8795.T": {
-      "grade": "D",
-      "note": "YoY -12.2% ↓",
-      "yoy": -12.2
     },
     "8725.T": {
       "grade": "A",
       "note": "YoY +32.0% ↓",
       "yoy": 32.0
     },
+    "8604.T": {
+      "grade": "C",
+      "note": "YoY +14.7% ↓",
+      "yoy": 14.7
+    },
     "8766.T": {
       "grade": "C",
       "note": "YoY +8.9% ↓",
       "yoy": 8.9
+    },
+    "8795.T": {
+      "grade": "D",
+      "note": "YoY -12.2% ↓",
+      "yoy": -12.2
     },
     "8253.T": {
       "grade": "D",
       "note": "YoY -2.9% ↓",
       "yoy": -2.9
     },
-    "3289.T": {
+    "8591.T": {
       "grade": "D",
-      "note": "YoY -15.3% ↓",
-      "yoy": -15.3
+      "note": "YoY -0.4% ↓",
+      "yoy": -0.4
     },
     "8801.T": {
       "grade": "C",
@@ -3609,10 +3604,10 @@
       "note": "YoY +91.4% ↓",
       "yoy": 91.4
     },
-    "8802.T": {
+    "3289.T": {
       "grade": "D",
-      "note": "YoY -0.9% ↓",
-      "yoy": -0.9
+      "note": "YoY -15.3% ↓",
+      "yoy": -15.3
     },
     "8804.T": {
       "grade": "B",
@@ -3624,15 +3619,20 @@
       "note": "YoY +20.4% ↓",
       "yoy": 20.4
     },
-    "9007.T": {
-      "grade": "C",
-      "note": "YoY +3.8% ↓",
-      "yoy": 3.8
-    },
     "9001.T": {
       "grade": "D",
       "note": "YoY -0.4% ↓",
       "yoy": -0.4
+    },
+    "8802.T": {
+      "grade": "D",
+      "note": "YoY -0.9% ↓",
+      "yoy": -0.9
+    },
+    "9007.T": {
+      "grade": "C",
+      "note": "YoY +3.8% ↓",
+      "yoy": 3.8
     },
     "9005.T": {
       "grade": "C",
@@ -3644,6 +3644,11 @@
       "note": "YoY +8.3% ↓",
       "yoy": 8.3
     },
+    "9022.T": {
+      "grade": "C",
+      "note": "YoY +3.2% ↓",
+      "yoy": 3.2
+    },
     "9009.T": {
       "grade": "C",
       "note": "YoY +7.4% ↓",
@@ -3654,15 +3659,10 @@
       "note": "YoY +8.7% ↓",
       "yoy": 8.7
     },
-    "9022.T": {
-      "grade": "C",
-      "note": "YoY +3.2% ↓",
-      "yoy": 3.2
-    },
-    "9147.T": {
-      "grade": "C",
-      "note": "YoY +11.8% ↓",
-      "yoy": 11.8
+    "9101.T": {
+      "grade": "A",
+      "note": "YoY +33.8% ↓",
+      "yoy": 33.8
     },
     "9021.T": {
       "grade": "C",
@@ -3674,40 +3674,45 @@
       "note": "YoY -1.3% ↓",
       "yoy": -1.3
     },
-    "9101.T": {
-      "grade": "A",
-      "note": "YoY +33.8% ↓",
-      "yoy": 33.8
+    "9147.T": {
+      "grade": "C",
+      "note": "YoY +11.8% ↓",
+      "yoy": 11.8
     },
     "9104.T": {
       "grade": "B",
       "note": "YoY +24.5% ↓",
       "yoy": 24.5
     },
-    "9107.T": {
-      "grade": "B",
-      "note": "YoY +23.3% ↓",
-      "yoy": 23.3
-    },
     "9201.T": {
       "grade": "C",
       "note": "YoY +12.2% ↓",
       "yoy": 12.2
     },
-    "2432.T": {
-      "grade": "D",
-      "note": "YoY -29.7% ↓",
-      "yoy": -29.7
+    "9107.T": {
+      "grade": "B",
+      "note": "YoY +23.3% ↓",
+      "yoy": 23.3
     },
     "9202.T": {
       "grade": "C",
       "note": "YoY +13.1% ↓",
       "yoy": 13.1
     },
+    "2432.T": {
+      "grade": "D",
+      "note": "YoY -29.7% ↓",
+      "yoy": -29.7
+    },
     "3659.T": {
       "grade": "B",
       "note": "YoY +16.6% ↓",
       "yoy": 16.6
+    },
+    "3697.T": {
+      "grade": "B",
+      "note": "YoY +29.9% ↓",
+      "yoy": 29.9
     },
     "4307.T": {
       "grade": "C",
@@ -3718,16 +3723,6 @@
       "grade": "B",
       "note": "YoY +27.5% ↓",
       "yoy": 27.5
-    },
-    "3697.T": {
-      "grade": "B",
-      "note": "YoY +29.9% ↓",
-      "yoy": 29.9
-    },
-    "9432.T": {
-      "grade": "C",
-      "note": "YoY +6.7% ↓",
-      "yoy": 6.7
     },
     "7974.T": {
       "grade": "D",
@@ -3744,50 +3739,65 @@
       "note": "YoY +9.4% ↓",
       "yoy": 9.4
     },
-    "9697.T": {
-      "grade": "A",
-      "note": "YoY +41.6% ↓",
-      "yoy": 41.6
-    },
-    "9602.T": {
-      "grade": "D",
-      "note": "YoY -9.7% ↓",
-      "yoy": -9.7
-    },
     "9433.T": {
       "grade": "C",
       "note": "YoY +6.4% ↓",
       "yoy": 6.4
-    },
-    "9501.T": {
-      "grade": "C",
-      "note": "YoY +3.8% ↓",
-      "yoy": 3.8
     },
     "9434.T": {
       "grade": "C",
       "note": "YoY +13.9% ↓",
       "yoy": 13.9
     },
+    "9697.T": {
+      "grade": "A",
+      "note": "YoY +41.6% ↓",
+      "yoy": 41.6
+    },
+    "9432.T": {
+      "grade": "C",
+      "note": "YoY +6.7% ↓",
+      "yoy": 6.7
+    },
+    "9602.T": {
+      "grade": "D",
+      "note": "YoY -9.7% ↓",
+      "yoy": -9.7
+    },
     "9502.T": {
       "grade": "B",
       "note": "YoY +18.1% ↓",
       "yoy": 18.1
+    },
+    "9501.T": {
+      "grade": "C",
+      "note": "YoY +3.8% ↓",
+      "yoy": 3.8
     },
     "9766.T": {
       "grade": "A",
       "note": "YoY +39.6% ↓",
       "yoy": 39.6
     },
+    "9984.T": {
+      "grade": "B",
+      "note": "YoY +15.6% ↓",
+      "yoy": 15.6
+    },
     "9503.T": {
       "grade": "C",
       "note": "YoY +12.5% ↓",
       "yoy": 12.5
     },
-    "9984.T": {
-      "grade": "B",
-      "note": "YoY +15.6% ↓",
-      "yoy": 15.6
+    "4661.T": {
+      "grade": "C",
+      "note": "YoY +10.2% ↓",
+      "yoy": 10.2
+    },
+    "2413.T": {
+      "grade": "C",
+      "note": "YoY +8.3% ↓",
+      "yoy": 8.3
     },
     "9532.T": {
       "grade": "D",
@@ -3799,71 +3809,56 @@
       "note": "YoY +0.3% ↓",
       "yoy": 0.3
     },
-    "2413.T": {
+    "4755.T": {
       "grade": "C",
-      "note": "YoY +8.3% ↓",
-      "yoy": 8.3
-    },
-    "4661.T": {
-      "grade": "C",
-      "note": "YoY +10.2% ↓",
-      "yoy": 10.2
-    },
-    "6178.T": {
-      "grade": "C",
-      "note": "YoY +1.6% ↓",
-      "yoy": 1.6
-    },
-    "4324.T": {
-      "grade": "C",
-      "note": "YoY +6.0% ↓",
-      "yoy": 6.0
-    },
-    "6098.T": {
-      "grade": "B",
-      "note": "YoY +19.7% ↓",
-      "yoy": 19.7
+      "note": "YoY +10.9% ↓",
+      "yoy": 10.9
     },
     "4751.T": {
       "grade": "C",
       "note": "YoY +9.4% ↓",
       "yoy": 9.4
     },
-    "4755.T": {
-      "grade": "C",
-      "note": "YoY +10.9% ↓",
-      "yoy": 10.9
+    "6098.T": {
+      "grade": "B",
+      "note": "YoY +19.7% ↓",
+      "yoy": 19.7
     },
-    "6890.T": {
-      "grade": "A",
-      "note": "YoY +56.0% ↓",
-      "yoy": 56.0
+    "4324.T": {
+      "grade": "C",
+      "note": "YoY +6.0% ↓",
+      "yoy": 6.0
     },
     "9735.T": {
       "grade": "C",
       "note": "YoY +6.0% ↓",
       "yoy": 6.0
     },
-    "8036.T": {
-      "grade": null,
-      "note": "データなし"
+    "6890.T": {
+      "grade": "A",
+      "note": "YoY +56.0% ↓",
+      "yoy": 56.0
     },
     "6532.T": {
       "grade": "A",
       "note": "YoY +41.5% ↓",
       "yoy": 41.5
     },
+    "6178.T": {
+      "grade": "C",
+      "note": "YoY +1.6% ↓",
+      "yoy": 1.6
+    },
+    "4185.T": {
+      "grade": null,
+      "note": "データなし"
+    },
     "6324.T": {
       "grade": "C",
       "note": "YoY +13.7% ↓",
       "yoy": 13.7
     },
-    "6707.T": {
-      "grade": "D",
-      "note": "YoY -0.9% ↓",
-      "yoy": -0.9
-    },
-    "4185.T": {
+    "8036.T": {
       "grade": null,
       "note": "データなし"
     },
@@ -3872,10 +3867,15 @@
       "note": "YoY +27.3% ↓",
       "yoy": 27.3
     },
-    "1662.T": {
+    "6707.T": {
+      "grade": "D",
+      "note": "YoY -0.9% ↓",
+      "yoy": -0.9
+    },
+    "6674.T": {
       "grade": "C",
-      "note": "YoY +2.6% ↓",
-      "yoy": 2.6
+      "note": "YoY +13.0% ↓",
+      "yoy": 13.0
     },
     "9301.T": {
       "grade": "C",
@@ -3886,40 +3886,35 @@
       "grade": null,
       "note": "データなし"
     },
-    "6674.T": {
+    "9504.T": {
       "grade": "C",
-      "note": "YoY +13.0% ↓",
-      "yoy": 13.0
+      "note": "YoY +12.9% ↓",
+      "yoy": 12.9
     },
     "4204.T": {
       "grade": "C",
       "note": "YoY +13.6% ↓",
       "yoy": 13.6
     },
-    "9513.T": {
-      "grade": "B",
-      "note": "YoY +28.0% ↓",
-      "yoy": 28.0
-    },
-    "9504.T": {
+    "1662.T": {
       "grade": "C",
-      "note": "YoY +12.9% ↓",
-      "yoy": 12.9
+      "note": "YoY +2.6% ↓",
+      "yoy": 2.6
     },
     "9505.T": {
       "grade": "C",
       "note": "YoY +3.9% ↓",
       "yoy": 3.9
     },
-    "9509.T": {
-      "grade": "C",
-      "note": "YoY +8.3% ↓",
-      "yoy": 8.3
+    "9513.T": {
+      "grade": "B",
+      "note": "YoY +28.0% ↓",
+      "yoy": 28.0
     },
-    "9511.T": {
+    "9507.T": {
       "grade": "C",
-      "note": "YoY +5.1% ↓",
-      "yoy": 5.1
+      "note": "YoY +13.2% ↓",
+      "yoy": 13.2
     },
     "9506.T": {
       "grade": "A",
@@ -3931,52 +3926,57 @@
       "note": "YoY +3.1% ↓",
       "yoy": 3.1
     },
+    "9511.T": {
+      "grade": "C",
+      "note": "YoY +5.1% ↓",
+      "yoy": 5.1
+    },
     "6521.T": {
       "grade": "B",
       "note": "YoY +16.0% ↓",
       "yoy": 16.0
     },
-    "5595.T": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "9507.T": {
+    "9509.T": {
       "grade": "C",
-      "note": "YoY +13.2% ↓",
-      "yoy": 13.2
-    },
-    "4393.T": {
-      "grade": "C",
-      "note": "YoY +2.6% ↓",
-      "yoy": 2.6
-    },
-    "9348.T": {
-      "grade": "D",
-      "note": "YoY -85.5% ↓",
-      "yoy": -85.5
+      "note": "YoY +8.3% ↓",
+      "yoy": 8.3
     },
     "186A.T": {
       "grade": "D",
       "note": "YoY -4.4% ↓",
       "yoy": -4.4
     },
+    "4393.T": {
+      "grade": "C",
+      "note": "YoY +2.6% ↓",
+      "yoy": 2.6
+    },
+    "5595.T": {
+      "grade": null,
+      "note": "データなし"
+    },
     "4598.T": {
       "grade": null,
       "note": "データなし"
+    },
+    "9348.T": {
+      "grade": "D",
+      "note": "YoY -85.5% ↓",
+      "yoy": -85.5
+    },
+    "4395.T": {
+      "grade": null,
+      "note": "売上履歴不足"
     },
     "4880.T": {
       "grade": "D",
       "note": "YoY -21.6% ↓",
       "yoy": -21.6
     },
-    "4395.T": {
-      "grade": null,
-      "note": "売上履歴不足"
-    },
-    "1407.T": {
-      "grade": "A",
-      "note": "YoY +98.5% ↓",
-      "yoy": 98.5
+    "9519.T": {
+      "grade": "B",
+      "note": "YoY +28.8% ↓",
+      "yoy": 28.8
     },
     "1377.T": {
       "grade": "C",
@@ -3988,15 +3988,10 @@
       "note": "YoY +5.3% ↓",
       "yoy": 5.3
     },
-    "9514.T": {
+    "1407.T": {
       "grade": "A",
-      "note": "YoY +30.1% ↓",
-      "yoy": 30.1
-    },
-    "9519.T": {
-      "grade": "B",
-      "note": "YoY +28.8% ↓",
-      "yoy": 28.8
+      "note": "YoY +98.5% ↓",
+      "yoy": 98.5
     },
     "7240.T": {
       "grade": null,
@@ -4007,80 +4002,85 @@
       "note": "YoY +81.0% ↓",
       "yoy": 81.0
     },
-    "4382.T": {
-      "grade": null,
-      "note": "売上履歴不足"
-    },
-    "ABAT": {
+    "9514.T": {
       "grade": "A",
-      "note": "YoY +82.7% ↓",
-      "yoy": 82.7
-    },
-    "1719.T": {
-      "grade": "C",
-      "note": "YoY +14.4% ↓",
-      "yoy": 14.4
-    },
-    "ACFN": {
-      "grade": "C",
-      "note": "YoY +4.6% ↓",
-      "yoy": 4.6
+      "note": "YoY +30.1% ↓",
+      "yoy": 30.1
     },
     "4475.T": {
       "grade": "B",
       "note": "YoY +16.0% ↓",
       "yoy": 16.0
     },
-    "ADAG": {
+    "4382.T": {
       "grade": null,
-      "note": "データなし"
+      "note": "売上履歴不足"
     },
     "ACLS": {
       "grade": "C",
       "note": "YoY +11.3% ↓",
       "yoy": 11.3
     },
+    "ADAG": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "1719.T": {
+      "grade": "C",
+      "note": "YoY +14.4% ↓",
+      "yoy": 14.4
+    },
+    "ABAT": {
+      "grade": "A",
+      "note": "YoY +82.7% ↓",
+      "yoy": 82.7
+    },
     "ADSE": {
       "grade": null,
       "note": "データなし"
     },
-    "ADPT": {
-      "grade": "D",
-      "note": "YoY -10.7% ↓",
-      "yoy": -10.7
+    "ACFN": {
+      "grade": "C",
+      "note": "YoY +4.6% ↓",
+      "yoy": 4.6
     },
     "ADUR": {
       "grade": "D",
       "note": "YoY -100.0% ↓",
       "yoy": -100.0
     },
-    "AEC": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "ADPT": {
+      "grade": "D",
+      "note": "YoY -10.7% ↓",
+      "yoy": -10.7
     },
     "AEIS": {
       "grade": "A",
       "note": "YoY +57.7% ↓",
       "yoy": 57.7
     },
-    "AEVA": {
-      "grade": "A",
-      "note": "YoY +86.3% ↓",
-      "yoy": 86.3
+    "AEC": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "AETR": {
       "grade": "A",
       "note": "YoY +60.2% ↓",
       "yoy": 60.2
     },
-    "AFJK": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "AERT": {
       "grade": "C",
       "note": "YoY +4.5% ↓",
       "yoy": 4.5
+    },
+    "AEVA": {
+      "grade": "A",
+      "note": "YoY +86.3% ↓",
+      "yoy": 86.3
+    },
+    "AFJK": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "AGLT": {
       "grade": null,
@@ -4095,55 +4095,51 @@
       "note": "YoY -47.2% ↓",
       "yoy": -47.2
     },
+    "AIOK": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
     "AIFC": {
       "grade": "D",
       "note": "YoY -72.8% ↓",
       "yoy": -72.8
     },
-    "AIOK": {
+    "AIRJ": {
       "grade": null,
-      "note": "売上履歴不足"
+      "note": "前年Q売上ゼロ"
+    },
+    "AIOS": {
+      "grade": null,
+      "note": "データなし"
     },
     "AIRS": {
       "grade": "D",
       "note": "YoY -8.7% ↓",
       "yoy": -8.7
     },
-    "AIIO": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "AIRJ": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "AIRE": {
       "grade": "C",
       "note": "YoY +11.0% ↓",
       "yoy": 11.0
     },
-    "AIOS": {
+    "AIIO": {
       "grade": null,
       "note": "データなし"
-    },
-    "AISP": {
-      "grade": "A",
-      "note": "YoY +429.2% ↓",
-      "yoy": 429.2
     },
     "ALKT": {
       "grade": "B",
       "note": "YoY +19.4% ↓",
       "yoy": 19.4
     },
-    "ALLO": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "ALVO": {
       "grade": "D",
       "note": "YoY -2.1% ↓",
       "yoy": -2.1
+    },
+    "AISP": {
+      "grade": "A",
+      "note": "YoY +429.2% ↓",
+      "yoy": 429.2
     },
     "AMKR": {
       "grade": "C",
@@ -4155,26 +4151,30 @@
       "note": "YoY +8.0% ↓",
       "yoy": 8.0
     },
-    "AMCI": {
-      "grade": "D",
-      "note": "YoY -35.5% ↓",
-      "yoy": -35.5
+    "ALLO": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "AOSL": {
       "grade": "D",
       "note": "YoY -2.6% ↓",
       "yoy": -2.6
     },
-    "AQMS": {
+    "AQB": {
       "grade": null,
       "note": "前年Q売上ゼロ"
+    },
+    "AMCI": {
+      "grade": "D",
+      "note": "YoY -35.5% ↓",
+      "yoy": -35.5
     },
     "ARAI": {
       "grade": "A",
       "note": "YoY +432.9% ↓",
       "yoy": 432.9
     },
-    "AQB": {
+    "AQMS": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -4183,29 +4183,28 @@
       "note": "YoY +196.1% ↓",
       "yoy": 196.1
     },
+    "ASTC": {
+      "grade": "D",
+      "note": "YoY -7.7% ↓",
+      "yoy": -7.7
+    },
     "ARRY": {
       "grade": "D",
       "note": "YoY -16.1% ↓",
       "yoy": -16.1
+    },
+    "ARCI": {
+      "grade": null,
+      "note": "売上履歴不足"
     },
     "ASTI": {
       "grade": "A",
       "note": "YoY +514.3% ↓",
       "yoy": 514.3
     },
-    "ASTC": {
-      "grade": "D",
-      "note": "YoY -7.7% ↓",
-      "yoy": -7.7
-    },
-    "ASYS": {
-      "grade": "C",
-      "note": "YoY +14.5% ↓",
-      "yoy": 14.5
-    },
-    "ARCI": {
+    "ATTT": {
       "grade": null,
-      "note": "売上履歴不足"
+      "note": "データなし"
     },
     "ATLX": {
       "grade": null,
@@ -4215,30 +4214,54 @@
       "grade": null,
       "note": "データなし"
     },
+    "ASYS": {
+      "grade": "C",
+      "note": "YoY +14.5% ↓",
+      "yoy": 14.5
+    },
+    "AXNX": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "AZI": {
+      "grade": null,
+      "note": "データなし"
+    },
     "AVR": {
       "grade": "B",
       "note": "YoY +21.0% ↓",
       "yoy": 21.0
     },
-    "ATTT": {
+    "BCTX": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
+    },
+    "AZIO": {
+      "grade": "A",
+      "note": "YoY +154.3% ↓",
+      "yoy": 154.3
     },
     "AVX": {
       "grade": "A",
       "note": "YoY +364.8% ↓",
       "yoy": 364.8
     },
-    "AZI": {
-      "grade": null,
-      "note": "データなし"
+    "BFRG": {
+      "grade": "D",
+      "note": "YoY -23.8% ↓",
+      "yoy": -23.8
+    },
+    "BGDE": {
+      "grade": "D",
+      "note": "YoY -34.3% ↓",
+      "yoy": -34.3
     },
     "BAER": {
       "grade": "C",
       "note": "YoY +12.6% ↓",
       "yoy": 12.6
     },
-    "AXNX": {
+    "BGIN": {
       "grade": null,
       "note": "データなし"
     },
@@ -4246,30 +4269,7 @@
       "grade": null,
       "note": "データなし"
     },
-    "BCTX": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "BFRG": {
-      "grade": "D",
-      "note": "YoY -23.8% ↓",
-      "yoy": -23.8
-    },
-    "AZIO": {
-      "grade": "A",
-      "note": "YoY +154.3% ↓",
-      "yoy": 154.3
-    },
-    "BGDE": {
-      "grade": "D",
-      "note": "YoY -34.3% ↓",
-      "yoy": -34.3
-    },
-    "BGIN": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "BIOT": {
+    "BIB": {
       "grade": null,
       "note": "データなし"
     },
@@ -4278,30 +4278,18 @@
       "note": "YoY -96.6% ↓",
       "yoy": -96.6
     },
-    "BIS": {
-      "grade": null,
-      "note": "データなし"
-    },
     "BIAF": {
       "grade": "D",
       "note": "YoY -26.0% ↓",
       "yoy": -26.0
     },
-    "BIB": {
+    "BIOT": {
       "grade": null,
       "note": "データなし"
     },
-    "BMMX": {
+    "BIS": {
       "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "BSEM": {
-      "grade": null,
-      "note": "売上履歴不足"
-    },
-    "BRTM": {
-      "grade": null,
-      "note": "売上履歴不足"
+      "note": "データなし"
     },
     "BMEA": {
       "grade": null,
@@ -4311,63 +4299,83 @@
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "BTQ": {
+    "BMMX": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "BTDR": {
-      "grade": "A",
-      "note": "YoY +89.0% ↓",
-      "yoy": 89.0
+    "BRTM": {
+      "grade": null,
+      "note": "売上履歴不足"
     },
     "BWEN": {
       "grade": "A",
       "note": "YoY +47.9% ↓",
       "yoy": 47.9
     },
-    "CAAS": {
+    "BSEM": {
       "grade": null,
       "note": "売上履歴不足"
     },
-    "BYRN": {
-      "grade": "D",
-      "note": "YoY -45.7% ↓",
-      "yoy": -45.7
+    "BTDR": {
+      "grade": "A",
+      "note": "YoY +89.0% ↓",
+      "yoy": 89.0
     },
-    "BYAH": {
+    "BTQ": {
       "grade": null,
-      "note": "データなし"
-    },
-    "CATY": {
-      "grade": "B",
-      "note": "YoY +20.9% ↓",
-      "yoy": 20.9
+      "note": "前年Q売上ゼロ"
     },
     "CBAT": {
       "grade": "A",
       "note": "YoY +99.3% ↓",
       "yoy": 99.3
     },
-    "CCLD": {
-      "grade": "C",
-      "note": "YoY +8.6% ↓",
-      "yoy": 8.6
+    "CATY": {
+      "grade": "B",
+      "note": "YoY +20.9% ↓",
+      "yoy": 20.9
+    },
+    "BYAH": {
+      "grade": null,
+      "note": "データなし"
     },
     "CCEC": {
       "grade": "A",
       "note": "YoY +38.8% ↓",
       "yoy": 38.8
     },
-    "CCSI": {
+    "BYRN": {
+      "grade": "D",
+      "note": "YoY -45.7% ↓",
+      "yoy": -45.7
+    },
+    "CAAS": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
+    "CCLD": {
       "grade": "C",
-      "note": "YoY +3.7% ↓",
-      "yoy": 3.7
+      "note": "YoY +8.6% ↓",
+      "yoy": 8.6
+    },
+    "CDTG": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "CCTG": {
+      "grade": null,
+      "note": "データなし"
     },
     "CELZ": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "CCTG": {
+    "CCSI": {
+      "grade": "C",
+      "note": "YoY +3.7% ↓",
+      "yoy": 3.7
+    },
+    "CGTL": {
       "grade": null,
       "note": "データなし"
     },
@@ -4376,23 +4384,15 @@
       "note": "YoY -21.0% ↓",
       "yoy": -21.0
     },
-    "CDTG": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "CGTL": {
-      "grade": null,
-      "note": "データなし"
-    },
     "CETY": {
       "grade": "A",
       "note": "YoY +57.4% ↓",
       "yoy": 57.4
     },
-    "CLIR": {
+    "CHKP": {
       "grade": "D",
-      "note": "YoY -30.8% ↓",
-      "yoy": -30.8
+      "note": "YoY -1.1% ↓",
+      "yoy": -1.1
     },
     "CHAI": {
       "grade": "A",
@@ -4403,25 +4403,10 @@
       "grade": null,
       "note": "データなし"
     },
-    "CLNE": {
-      "grade": "C",
-      "note": "YoY +5.7% ↓",
-      "yoy": 5.7
-    },
-    "CHKP": {
-      "grade": "D",
-      "note": "YoY -1.1% ↓",
-      "yoy": -1.1
-    },
     "CHRD": {
       "grade": "A",
       "note": "YoY +30.0% ↓",
       "yoy": 30.0
-    },
-    "CNET": {
-      "grade": "D",
-      "note": "YoY -78.5% ↓",
-      "yoy": -78.5
     },
     "CMTL": {
       "grade": "D",
@@ -4432,38 +4417,43 @@
       "grade": null,
       "note": "データなし"
     },
-    "CNL": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "CLNE": {
+      "grade": "C",
+      "note": "YoY +5.7% ↓",
+      "yoy": 5.7
     },
-    "CRML": {
-      "grade": null,
-      "note": "データなし"
+    "CLIR": {
+      "grade": "D",
+      "note": "YoY -30.8% ↓",
+      "yoy": -30.8
     },
     "CRDO": {
       "grade": "A",
       "note": "YoY +114.7% ↓",
       "yoy": 114.7
     },
-    "CSAI": {
-      "grade": "C",
-      "note": "YoY +6.1% ↓",
-      "yoy": 6.1
+    "CRML": {
+      "grade": null,
+      "note": "データなし"
     },
     "CPSH": {
       "grade": "C",
       "note": "YoY +1.1% ↓",
       "yoy": 1.1
     },
+    "CNET": {
+      "grade": "D",
+      "note": "YoY -78.5% ↓",
+      "yoy": -78.5
+    },
     "CSIQ": {
       "grade": "D",
       "note": "YoY -28.7% ↓",
       "yoy": -28.7
     },
-    "DEFT": {
-      "grade": "D",
-      "note": "YoY -20.7% ↓",
-      "yoy": -20.7
+    "CNL": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "DCX": {
       "grade": null,
@@ -4473,71 +4463,90 @@
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "DETX": {
-      "grade": "A",
-      "note": "YoY +158.3% ↓",
-      "yoy": 158.3
+    "CSAI": {
+      "grade": "C",
+      "note": "YoY +6.1% ↓",
+      "yoy": 6.1
     },
-    "DFLI": {
+    "DEFT": {
       "grade": "D",
-      "note": "YoY -23.8% ↓",
-      "yoy": -23.8
-    },
-    "DJT": {
-      "grade": "A",
-      "note": "YoY +205.0% ↓",
-      "yoy": 205.0
-    },
-    "DRK": {
-      "grade": "B",
-      "note": "YoY +15.6% ↓",
-      "yoy": 15.6
-    },
-    "DSP": {
-      "grade": "B",
-      "note": "YoY +29.0% ↓",
-      "yoy": 29.0
-    },
-    "DFNS": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+      "note": "YoY -20.7% ↓",
+      "yoy": -20.7
     },
     "DFSC": {
       "grade": "A",
       "note": "YoY +92.0% ↓",
       "yoy": 92.0
     },
-    "DUKR": {
-      "grade": "C",
-      "note": "YoY +4.2% ↓",
-      "yoy": 4.2
+    "DETX": {
+      "grade": "A",
+      "note": "YoY +158.3% ↓",
+      "yoy": 158.3
     },
-    "DTSS": {
+    "DFNS": {
       "grade": null,
-      "note": "売上履歴不足"
+      "note": "前年Q売上ゼロ"
+    },
+    "DJT": {
+      "grade": "A",
+      "note": "YoY +205.0% ↓",
+      "yoy": 205.0
+    },
+    "DFLI": {
+      "grade": "D",
+      "note": "YoY -23.8% ↓",
+      "yoy": -23.8
+    },
+    "DRK": {
+      "grade": "B",
+      "note": "YoY +15.6% ↓",
+      "yoy": 15.6
     },
     "DSY": {
       "grade": null,
       "note": "データなし"
+    },
+    "DSP": {
+      "grade": "B",
+      "note": "YoY +29.0% ↓",
+      "yoy": 29.0
+    },
+    "DUKR": {
+      "grade": "C",
+      "note": "YoY +4.2% ↓",
+      "yoy": 4.2
     },
     "DUOT": {
       "grade": "A",
       "note": "YoY +102.6% ↓",
       "yoy": 102.6
     },
+    "EDTK": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "DTSS": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
     "EDSA": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "EDTK": {
+    "EFOI": {
+      "grade": "A",
+      "note": "YoY +481.2% ↓",
+      "yoy": 481.2
+    },
+    "ELBM": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
     },
     "ELVR": {
       "grade": null,
       "note": "データなし"
     },
-    "ELBM": {
+    "EMAT": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -4549,44 +4558,25 @@
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "ENLT": {
-      "grade": "A",
-      "note": "YoY +34.8% ↓",
-      "yoy": 34.8
-    },
-    "EFOI": {
-      "grade": "A",
-      "note": "YoY +481.2% ↓",
-      "yoy": 481.2
-    },
-    "EMAT": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "ENPH": {
-      "grade": "D",
-      "note": "YoY -28.5% ↓",
-      "yoy": -28.5
-    },
     "EOSE": {
       "grade": "A",
       "note": "YoY +171.1% ↓",
       "yoy": 171.1
     },
-    "EPSN": {
+    "ENLT": {
       "grade": "A",
-      "note": "YoY +57.1% ↓",
-      "yoy": 57.1
+      "note": "YoY +34.8% ↓",
+      "yoy": 34.8
     },
     "ERII": {
       "grade": "D",
       "note": "YoY -65.0% ↓",
       "yoy": -65.0
     },
-    "EVGN": {
+    "ENPH": {
       "grade": "D",
-      "note": "YoY -35.0% ↓",
-      "yoy": -35.0
+      "note": "YoY -28.5% ↓",
+      "yoy": -28.5
     },
     "ESOA": {
       "grade": "B",
@@ -4598,9 +4588,15 @@
       "note": "YoY +10.5% ↓",
       "yoy": 10.5
     },
-    "EZGO": {
-      "grade": null,
-      "note": "データなし"
+    "EVGN": {
+      "grade": "D",
+      "note": "YoY -35.0% ↓",
+      "yoy": -35.0
+    },
+    "EPSN": {
+      "grade": "A",
+      "note": "YoY +57.1% ↓",
+      "yoy": 57.1
     },
     "EXYN": {
       "grade": null,
@@ -4609,6 +4605,10 @@
     "FAC": {
       "grade": null,
       "note": "前年Q売上ゼロ"
+    },
+    "EZGO": {
+      "grade": null,
+      "note": "データなし"
     },
     "FABC": {
       "grade": null,
@@ -4623,24 +4623,19 @@
       "note": "YoY +87.6% ↓",
       "yoy": 87.6
     },
-    "FCEL": {
-      "grade": "D",
-      "note": "YoY -29.4% ↓",
-      "yoy": -29.4
+    "FFR": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "FBIO": {
       "grade": "C",
       "note": "YoY +8.7% ↓",
       "yoy": 8.7
     },
-    "FFR": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "FLNC": {
-      "grade": "C",
-      "note": "YoY +7.9% ↓",
-      "yoy": 7.9
+    "FCEL": {
+      "grade": "D",
+      "note": "YoY -29.4% ↓",
+      "yoy": -29.4
     },
     "FLGT": {
       "grade": "C",
@@ -4657,45 +4652,46 @@
       "note": "YoY +259.6% ↓",
       "yoy": 259.6
     },
+    "FLNC": {
+      "grade": "C",
+      "note": "YoY +7.9% ↓",
+      "yoy": 7.9
+    },
     "FMST": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "FRGT": {
-      "grade": null,
-      "note": "売上履歴不足"
     },
     "FNUC": {
       "grade": null,
       "note": "データなし"
     },
-    "FOFO": {
+    "FRGT": {
       "grade": null,
-      "note": "データなし"
-    },
-    "FRVO": {
-      "grade": "A",
-      "note": "YoY +110.9% ↓",
-      "yoy": 110.9
+      "note": "売上履歴不足"
     },
     "FRTT": {
       "grade": "A",
       "note": "YoY +76.3% ↓",
       "yoy": 76.3
     },
-    "GCGR": {
-      "grade": null,
-      "note": "売上履歴不足"
-    },
     "FTAI": {
       "grade": "A",
       "note": "YoY +46.6% ↓",
       "yoy": 46.6
     },
+    "FOFO": {
+      "grade": null,
+      "note": "データなし"
+    },
     "FTCI": {
       "grade": "B",
       "note": "YoY +26.1% ↓",
       "yoy": 26.1
+    },
+    "FRVO": {
+      "grade": "A",
+      "note": "YoY +110.9% ↓",
+      "yoy": 110.9
     },
     "FTFT": {
       "grade": "D",
@@ -4707,6 +4703,10 @@
       "note": "YoY +15.8% ↓",
       "yoy": 15.8
     },
+    "GCGR": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
     "GCT": {
       "grade": "B",
       "note": "YoY +27.3% ↓",
@@ -4716,10 +4716,9 @@
       "grade": null,
       "note": "売上履歴不足"
     },
-    "GENB": {
-      "grade": "D",
-      "note": "YoY -56.2% ↓",
-      "yoy": -56.2
+    "GFAI": {
+      "grade": null,
+      "note": "データなし"
     },
     "GEOS": {
       "grade": "D",
@@ -4735,14 +4734,20 @@
       "grade": null,
       "note": "売上履歴不足"
     },
-    "GFAI": {
-      "grade": null,
-      "note": "データなし"
-    },
     "GILT": {
       "grade": "D",
       "note": "YoY -1.2% ↓",
       "yoy": -1.2
+    },
+    "GENB": {
+      "grade": "D",
+      "note": "YoY -56.2% ↓",
+      "yoy": -56.2
+    },
+    "GLNG": {
+      "grade": "D",
+      "note": "YoY -39.1% ↓",
+      "yoy": -39.1
     },
     "GLND": {
       "grade": null,
@@ -4753,26 +4758,16 @@
       "note": "YoY -25.1% ↓",
       "yoy": -25.1
     },
+    "GMEX": {
+      "grade": null,
+      "note": "データなし"
+    },
     "GITS": {
       "grade": "A",
       "note": "YoY +334.5% ↓",
       "yoy": 334.5
     },
-    "GLNG": {
-      "grade": "D",
-      "note": "YoY -39.1% ↓",
-      "yoy": -39.1
-    },
     "GNLX": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "GRRR": {
-      "grade": "A",
-      "note": "YoY +162.6% ↓",
-      "yoy": 162.6
-    },
-    "GRDX": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -4780,9 +4775,14 @@
       "grade": null,
       "note": "データなし"
     },
-    "GMEX": {
+    "GRDX": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
+    },
+    "GRRR": {
+      "grade": "A",
+      "note": "YoY +162.6% ↓",
+      "yoy": 162.6
     },
     "GRWG": {
       "grade": "D",
@@ -4794,76 +4794,80 @@
       "note": "YoY -6.6% ↓",
       "yoy": -6.6
     },
-    "GTM": {
-      "grade": "D",
-      "note": "YoY -2.9% ↓",
-      "yoy": -2.9
+    "GWAV": {
+      "grade": "B",
+      "note": "YoY +22.8% ↓",
+      "yoy": 22.8
+    },
+    "GSUN": {
+      "grade": null,
+      "note": "データなし"
     },
     "GTEC": {
       "grade": "C",
       "note": "YoY +6.2% ↓",
       "yoy": 6.2
     },
-    "GSUN": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "HAO": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "GWAV": {
-      "grade": "B",
-      "note": "YoY +22.8% ↓",
-      "yoy": 22.8
-    },
-    "HCAI": {
-      "grade": null,
-      "note": "データなし"
-    },
     "GXAI": {
       "grade": "A",
       "note": "YoY +464.9% ↓",
       "yoy": 464.9
     },
-    "HDSN": {
+    "GTM": {
       "grade": "D",
-      "note": "YoY -19.7% ↓",
-      "yoy": -19.7
+      "note": "YoY -2.9% ↓",
+      "yoy": -2.9
     },
-    "HIVE": {
-      "grade": "D",
-      "note": "YoY -2.7% ↓",
-      "yoy": -2.7
+    "HAO": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "HCAI": {
+      "grade": null,
+      "note": "データなし"
     },
     "HIT": {
       "grade": "D",
       "note": "YoY -22.4% ↓",
       "yoy": -22.4
     },
-    "HKPD": {
+    "HIVE": {
+      "grade": "D",
+      "note": "YoY -2.7% ↓",
+      "yoy": -2.7
+    },
+    "HDSN": {
+      "grade": "D",
+      "note": "YoY -19.7% ↓",
+      "yoy": -19.7
+    },
+    "HDRN": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
     },
     "HNRG": {
       "grade": "D",
       "note": "YoY -11.1% ↓",
       "yoy": -11.1
     },
-    "HTOO": {
-      "grade": null,
-      "note": "データなし"
-    },
     "HPAI": {
       "grade": null,
       "note": "データなし"
     },
-    "HRZN": {
-      "grade": "D",
-      "note": "YoY -181.0% ↓",
-      "yoy": -181.0
-    },
     "HOLO": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "HKPD": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "HQ": {
+      "grade": "D",
+      "note": "YoY -100.0% ↓",
+      "yoy": -100.0
+    },
+    "HTOO": {
       "grade": null,
       "note": "データなし"
     },
@@ -4872,106 +4876,97 @@
       "note": "YoY +23.0% ↓",
       "yoy": 23.0
     },
-    "HQ": {
+    "HRZN": {
       "grade": "D",
-      "note": "YoY -100.0% ↓",
-      "yoy": -100.0
-    },
-    "HYMC": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "IGIC": {
-      "grade": "C",
-      "note": "YoY +14.0% ↓",
-      "yoy": 14.0
-    },
-    "ICON": {
-      "grade": "A",
-      "note": "YoY +107.0% ↓",
-      "yoy": 107.0
+      "note": "YoY -181.0% ↓",
+      "yoy": -181.0
     },
     "ICCC": {
       "grade": "A",
       "note": "YoY +46.0% ↓",
       "yoy": 46.0
     },
+    "ICON": {
+      "grade": "A",
+      "note": "YoY +107.0% ↓",
+      "yoy": 107.0
+    },
+    "IGIC": {
+      "grade": "C",
+      "note": "YoY +14.0% ↓",
+      "yoy": 14.0
+    },
     "IMA": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "IMTE": {
+    "HYMC": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
     },
     "IMSR": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "INVE": {
-      "grade": "D",
-      "note": "YoY -38.4% ↓",
-      "yoy": -38.4
-    },
-    "IPGP": {
-      "grade": "C",
-      "note": "YoY +14.6% ↓",
-      "yoy": 14.6
     },
     "INVZ": {
       "grade": "D",
       "note": "YoY -20.8% ↓",
       "yoy": -20.8
     },
+    "INVE": {
+      "grade": "D",
+      "note": "YoY -38.4% ↓",
+      "yoy": -38.4
+    },
+    "IMTE": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "IPGP": {
+      "grade": "C",
+      "note": "YoY +14.6% ↓",
+      "yoy": 14.6
+    },
     "ISPR": {
       "grade": "D",
       "note": "YoY -9.3% ↓",
       "yoy": -9.3
-    },
-    "HDRN": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "IRD": {
-      "grade": "D",
-      "note": "YoY -63.1% ↓",
-      "yoy": -63.1
-    },
-    "KGEI": {
-      "grade": "B",
-      "note": "YoY +22.1% ↓",
-      "yoy": 22.1
-    },
-    "JCSE": {
-      "grade": null,
-      "note": "データなし"
     },
     "JTAI": {
       "grade": "B",
       "note": "YoY +23.6% ↓",
       "yoy": 23.6
     },
-    "KIDZ": {
+    "JCSE": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "KGEI": {
+      "grade": "B",
+      "note": "YoY +22.1% ↓",
+      "yoy": 22.1
+    },
+    "IRD": {
       "grade": "D",
-      "note": "YoY -47.6% ↓",
-      "yoy": -47.6
+      "note": "YoY -63.1% ↓",
+      "yoy": -63.1
     },
     "KLXE": {
       "grade": "C",
       "note": "YoY +11.3% ↓",
       "yoy": 11.3
     },
-    "KMTS": {
-      "grade": "A",
-      "note": "YoY +59.9% ↓",
-      "yoy": 59.9
+    "KIDZ": {
+      "grade": "D",
+      "note": "YoY -47.6% ↓",
+      "yoy": -47.6
     },
     "KITT": {
       "grade": "C",
       "note": "YoY +13.8% ↓",
       "yoy": 13.8
     },
-    "KSMH": {
+    "KMRK": {
       "grade": null,
       "note": "データなし"
     },
@@ -4979,25 +4974,26 @@
       "grade": null,
       "note": "売上履歴不足"
     },
-    "KMRK": {
-      "grade": null,
-      "note": "データなし"
-    },
     "KRYS": {
       "grade": "A",
       "note": "YoY +30.2% ↓",
       "yoy": 30.2
     },
-    "LAWR": {
-      "grade": null,
-      "note": "データなし"
+    "KMTS": {
+      "grade": "A",
+      "note": "YoY +59.9% ↓",
+      "yoy": 59.9
     },
     "LIFE": {
       "grade": "A",
       "note": "YoY +150.8% ↓",
       "yoy": 150.8
     },
-    "LOBO": {
+    "KSMH": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "LAWR": {
       "grade": null,
       "note": "データなし"
     },
@@ -5006,10 +5002,9 @@
       "note": "YoY +15.5% ↓",
       "yoy": 15.5
     },
-    "LOGI": {
-      "grade": "C",
-      "note": "YoY +2.8% ↓",
-      "yoy": 2.8
+    "LOBO": {
+      "grade": null,
+      "note": "データなし"
     },
     "LNZA": {
       "grade": "C",
@@ -5025,56 +5020,52 @@
       "grade": null,
       "note": "データなし"
     },
-    "LUMN": {
-      "grade": "D",
-      "note": "YoY -12.1% ↓",
-      "yoy": -12.1
-    },
-    "LZMH": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "LSCC": {
-      "grade": "A",
-      "note": "YoY +118.3% ↓",
-      "yoy": 118.3
+    "LOGI": {
+      "grade": "C",
+      "note": "YoY +2.8% ↓",
+      "yoy": 2.8
     },
     "LSAK": {
       "grade": "C",
       "note": "YoY +7.7% ↓",
       "yoy": 7.7
     },
-    "MASK": {
+    "LSCC": {
+      "grade": "A",
+      "note": "YoY +118.3% ↓",
+      "yoy": 118.3
+    },
+    "LZMH": {
       "grade": null,
       "note": "データなし"
+    },
+    "MATH": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "LUMN": {
+      "grade": "D",
+      "note": "YoY -12.1% ↓",
+      "yoy": -12.1
     },
     "MAKO": {
       "grade": "A",
       "note": "YoY +84.0% ↓",
       "yoy": 84.0
     },
-    "MATH": {
+    "MASK": {
       "grade": null,
       "note": "データなし"
     },
-    "MBRX": {
+    "MBOT": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "MENS": {
-      "grade": null,
-      "note": "データなし"
     },
     "MBAI": {
       "grade": null,
       "note": "データなし"
     },
-    "MIND": {
-      "grade": "D",
-      "note": "YoY -58.5% ↓",
-      "yoy": -58.5
-    },
-    "MBOT": {
+    "MBRX": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -5083,77 +5074,87 @@
       "note": "YoY +8.4% ↓",
       "yoy": 8.4
     },
-    "MRAM": {
-      "grade": "A",
-      "note": "YoY +46.9% ↓",
-      "yoy": 46.9
+    "MRVI": {
+      "grade": "C",
+      "note": "YoY +10.1% ↓",
+      "yoy": 10.1
+    },
+    "MENS": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "MIND": {
+      "grade": "D",
+      "note": "YoY -58.5% ↓",
+      "yoy": -58.5
     },
     "MNTK": {
       "grade": "C",
       "note": "YoY +10.9% ↓",
       "yoy": 10.9
     },
+    "MSAI": {
+      "grade": "D",
+      "note": "YoY -4.4% ↓",
+      "yoy": -4.4
+    },
     "MTEK": {
       "grade": null,
       "note": "データなし"
     },
-    "MRVI": {
-      "grade": "C",
-      "note": "YoY +10.1% ↓",
-      "yoy": 10.1
+    "MRAM": {
+      "grade": "A",
+      "note": "YoY +46.9% ↓",
+      "yoy": 46.9
     },
     "MTEX": {
       "grade": "D",
       "note": "YoY -14.7% ↓",
       "yoy": -14.7
     },
-    "MSAI": {
-      "grade": "D",
-      "note": "YoY -4.4% ↓",
-      "yoy": -4.4
+    "MTSI": {
+      "grade": "A",
+      "note": "YoY +62.7% ↓",
+      "yoy": 62.7
     },
     "MWH": {
       "grade": "A",
       "note": "YoY +64.9% ↓",
       "yoy": 64.9
     },
-    "NESR": {
-      "grade": "A",
-      "note": "YoY +70.9% ↓",
-      "yoy": 70.9
+    "MYGN": {
+      "grade": "D",
+      "note": "YoY -1.5% ↓",
+      "yoy": -1.5
     },
-    "MTSI": {
-      "grade": "A",
-      "note": "YoY +62.7% ↓",
-      "yoy": 62.7
+    "NEXR": {
+      "grade": null,
+      "note": "データなし"
     },
     "NAUT": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "NEXM": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "NESR": {
+      "grade": "A",
+      "note": "YoY +70.9% ↓",
+      "yoy": 70.9
+    },
+    "NMTC": {
+      "grade": "B",
+      "note": "YoY +16.3% ↓",
+      "yoy": 16.3
     },
     "NFE": {
       "grade": "A",
       "note": "YoY +41.1% ↓",
       "yoy": 41.1
     },
-    "NEXR": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "MYGN": {
-      "grade": "D",
-      "note": "YoY -4.9% ↓",
-      "yoy": -4.9
-    },
     "NNNN": {
       "grade": null,
       "note": "データなし"
     },
-    "NGNE": {
+    "NEXM": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -5161,24 +5162,9 @@
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "NMTC": {
-      "grade": "B",
-      "note": "YoY +16.3% ↓",
-      "yoy": 16.3
-    },
-    "NSYS": {
-      "grade": "C",
-      "note": "YoY +8.4% ↓",
-      "yoy": 8.4
-    },
-    "NTHI": {
+    "NGNE": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "NTWK": {
-      "grade": "C",
-      "note": "YoY +9.3% ↓",
-      "yoy": 9.3
     },
     "NSSC": {
       "grade": "C",
@@ -5189,80 +5175,68 @@
       "grade": null,
       "note": "データなし"
     },
-    "NUAI": {
-      "grade": "D",
-      "note": "YoY -7.4% ↓",
-      "yoy": -7.4
+    "NSYS": {
+      "grade": "C",
+      "note": "YoY +8.4% ↓",
+      "yoy": 8.4
     },
     "NTIC": {
       "grade": "B",
       "note": "YoY +18.6% ↓",
       "yoy": 18.6
     },
-    "NXAT": {
+    "NTHI": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
+    },
+    "NTWK": {
+      "grade": "C",
+      "note": "YoY +9.3% ↓",
+      "yoy": 9.3
     },
     "NUCL": {
       "grade": null,
       "note": "前年Q売上ゼロ"
+    },
+    "NXAT": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "NXTS": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "NUAI": {
+      "grade": "D",
+      "note": "YoY -7.4% ↓",
+      "yoy": -7.4
     },
     "NXL": {
       "grade": "A",
       "note": "YoY +331.4% ↓",
       "yoy": 331.4
     },
-    "NXTT": {
-      "grade": "A",
-      "note": "YoY +384.2% ↓",
-      "yoy": 384.2
-    },
-    "NXTS": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "ODD": {
       "grade": "D",
       "note": "YoY -2.0% ↓",
       "yoy": -2.0
     },
-    "OMSE": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "ODYS": {
+    "NXTT": {
       "grade": "A",
-      "note": "YoY +184.6% ↓",
-      "yoy": 184.6
+      "note": "YoY +384.2% ↓",
+      "yoy": 384.2
     },
     "OESX": {
       "grade": "C",
       "note": "YoY +8.9% ↓",
       "yoy": 8.9
     },
-    "ONCY": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "ODYS": {
+      "grade": "A",
+      "note": "YoY +184.6% ↓",
+      "yoy": 184.6
     },
-    "ONEN": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "OPEN": {
-      "grade": "C",
-      "note": "YoY +11.7% ↓",
-      "yoy": 11.7
-    },
-    "OSUR": {
-      "grade": "C",
-      "note": "YoY +14.1% ↓",
-      "yoy": 14.1
-    },
-    "OST": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "PAVS": {
+    "OMSE": {
       "grade": null,
       "note": "データなし"
     },
@@ -5271,37 +5245,53 @@
       "note": "YoY -69.8% ↓",
       "yoy": -69.8
     },
+    "ONEN": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
+    "OPEN": {
+      "grade": "C",
+      "note": "YoY +11.7% ↓",
+      "yoy": 11.7
+    },
     "ORKT": {
       "grade": null,
       "note": "データなし"
     },
-    "PCT": {
-      "grade": "D",
-      "note": "YoY -3.3% ↓",
-      "yoy": -3.3
-    },
-    "PDSB": {
+    "ONCY": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "PBYI": {
+    "OST": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "OSUR": {
       "grade": "C",
-      "note": "YoY +1.1% ↓",
-      "yoy": 1.1
+      "note": "YoY +14.1% ↓",
+      "yoy": 14.1
     },
     "PARA": {
       "grade": "A",
       "note": "YoY +64.7% ↓",
       "yoy": 64.7
     },
-    "PMA": {
+    "PDSB": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "PAVS": {
       "grade": null,
       "note": "データなし"
     },
-    "PDYN": {
-      "grade": "A",
-      "note": "YoY +895.0% ↓",
-      "yoy": 895.0
+    "PBYI": {
+      "grade": "C",
+      "note": "YoY +1.1% ↓",
+      "yoy": 1.1
+    },
+    "PMCB": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "PGY": {
       "grade": "C",
@@ -5312,11 +5302,17 @@
       "grade": null,
       "note": "データなし"
     },
-    "PMCB": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "PDYN": {
+      "grade": "A",
+      "note": "YoY +895.0% ↓",
+      "yoy": 895.0
     },
-    "PRFX": {
+    "PCT": {
+      "grade": "D",
+      "note": "YoY -3.3% ↓",
+      "yoy": -3.3
+    },
+    "PMA": {
       "grade": null,
       "note": "データなし"
     },
@@ -5330,22 +5326,12 @@
       "note": "YoY +18.0% ↓",
       "yoy": 18.0
     },
-    "PTEN": {
-      "grade": "C",
-      "note": "YoY +14.1% ↓",
-      "yoy": 14.1
-    },
     "PRTH": {
       "grade": "C",
       "note": "YoY +11.3% ↓",
       "yoy": 11.3
     },
-    "PTN": {
-      "grade": "D",
-      "note": "YoY -95.9% ↓",
-      "yoy": -95.9
-    },
-    "PRZO": {
+    "PRFX": {
       "grade": null,
       "note": "データなし"
     },
@@ -5353,32 +5339,46 @@
       "grade": null,
       "note": "売上履歴不足"
     },
-    "QMCO": {
-      "grade": "A",
-      "note": "YoY +42.9% ↓",
-      "yoy": 42.9
+    "PTEN": {
+      "grade": "C",
+      "note": "YoY +14.1% ↓",
+      "yoy": 14.1
+    },
+    "PRZO": {
+      "grade": null,
+      "note": "データなし"
     },
     "QCLS": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "QNME": {
+    "PTN": {
+      "grade": "D",
+      "note": "YoY -95.9% ↓",
+      "yoy": -95.9
+    },
+    "QMCO": {
       "grade": "A",
-      "note": "YoY +53.1% ↓",
-      "yoy": 53.1
+      "note": "YoY +42.9% ↓",
+      "yoy": 42.9
     },
     "QSI": {
       "grade": "D",
       "note": "YoY -61.6% ↓",
       "yoy": -61.6
     },
-    "QUCY": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "QNME": {
+      "grade": "A",
+      "note": "YoY +53.1% ↓",
+      "yoy": 53.1
     },
     "QTEX": {
       "grade": null,
       "note": "データなし"
+    },
+    "QUCY": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "QNTM": {
       "grade": null,
@@ -5393,33 +5393,29 @@
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "RCKT": {
+    "RBNE": {
+      "grade": "A",
+      "note": "YoY +63.8% ↓",
+      "yoy": 63.8
+    },
+    "RCON": {
       "grade": null,
-      "note": "前年Q売上ゼロ"
+      "note": "データなし"
     },
     "RCMT": {
       "grade": "C",
       "note": "YoY +4.4% ↓",
       "yoy": 4.4
     },
-    "RCT": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "RBNE": {
-      "grade": "A",
-      "note": "YoY +63.8% ↓",
-      "yoy": 63.8
-    },
-    "RGC": {
-      "grade": null,
-      "note": "データなし"
-    },
     "RDGT": {
       "grade": null,
       "note": "データなし"
     },
-    "RCON": {
+    "RCKT": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "RGC": {
       "grade": null,
       "note": "データなし"
     },
@@ -5428,143 +5424,156 @@
       "note": "YoY +38.3% ↓",
       "yoy": 38.3
     },
-    "RZAI": {
+    "RCT": {
       "grade": null,
       "note": "データなし"
-    },
-    "RYET": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "SAIQ": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "RXT": {
-      "grade": "D",
-      "note": "YoY -9.3% ↓",
-      "yoy": -9.3
-    },
-    "RKTO": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
     },
     "RR": {
       "grade": "B",
       "note": "YoY +16.7% ↓",
       "yoy": 16.7
     },
+    "RXT": {
+      "grade": "D",
+      "note": "YoY -9.3% ↓",
+      "yoy": -9.3
+    },
     "RZLV": {
       "grade": null,
       "note": "データなし"
     },
-    "SCZM": {
-      "grade": "A",
-      "note": "YoY +91.6% ↓",
-      "yoy": 91.6
+    "RKTO": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "SAIQ": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "SANA": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "RYET": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "RZAI": {
+      "grade": null,
+      "note": "データなし"
     },
     "SANG": {
       "grade": "D",
       "note": "YoY -0.5% ↓",
       "yoy": -0.5
     },
-    "SANA": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "SEED": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "SERV": {
+    "SCZM": {
       "grade": "A",
-      "note": "YoY +312.7% ↓",
-      "yoy": 312.7
-    },
-    "SGML": {
-      "grade": "D",
-      "note": "YoY -52.6% ↓",
-      "yoy": -52.6
-    },
-    "SDA": {
-      "grade": "A",
-      "note": "YoY +41.7% ↓",
-      "yoy": 41.7
+      "note": "YoY +91.6% ↓",
+      "yoy": 91.6
     },
     "SEDG": {
       "grade": "D",
       "note": "YoY -4.1% ↓",
       "yoy": -4.1
     },
-    "SIFY": {
+    "SDA": {
       "grade": "A",
-      "note": "YoY +31.0% ↓",
-      "yoy": 31.0
-    },
-    "SHLS": {
-      "grade": "A",
-      "note": "YoY +43.8% ↓",
-      "yoy": 43.8
-    },
-    "SIGA": {
-      "grade": "D",
-      "note": "YoY -49.7% ↓",
-      "yoy": -49.7
-    },
-    "SINT": {
-      "grade": "A",
-      "note": "YoY +1293.3% ↓",
-      "yoy": 1293.3
+      "note": "YoY +41.7% ↓",
+      "yoy": 41.7
     },
     "SHAZ": {
       "grade": "A",
       "note": "YoY +1859.7% ↓",
       "yoy": 1859.7
     },
-    "SMTI": {
-      "grade": "C",
-      "note": "YoY +8.0% ↓",
-      "yoy": 8.0
-    },
-    "SMTC": {
+    "SERV": {
       "grade": "A",
-      "note": "YoY +32.7% ↓",
-      "yoy": 32.7
+      "note": "YoY +312.7% ↓",
+      "yoy": 312.7
+    },
+    "SEED": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "SGML": {
+      "grade": "D",
+      "note": "YoY -52.6% ↓",
+      "yoy": -52.6
+    },
+    "SHLS": {
+      "grade": "A",
+      "note": "YoY +43.8% ↓",
+      "yoy": 43.8
+    },
+    "SINT": {
+      "grade": "A",
+      "note": "YoY +1293.3% ↓",
+      "yoy": 1293.3
+    },
+    "SIGA": {
+      "grade": "D",
+      "note": "YoY -49.7% ↓",
+      "yoy": -49.7
     },
     "SLGL": {
       "grade": "D",
       "note": "YoY -89.8% ↓",
       "yoy": -89.8
     },
-    "SNT": {
+    "SMTC": {
       "grade": "A",
-      "note": "YoY +37.5% ↓",
-      "yoy": 37.5
+      "note": "YoY +32.7% ↓",
+      "yoy": 32.7
     },
-    "SOFI": {
+    "SIFY": {
       "grade": "A",
-      "note": "YoY +44.0% ↓",
-      "yoy": 44.0
-    },
-    "SNES": {
-      "grade": "A",
-      "note": "YoY +59.0% ↓",
-      "yoy": 59.0
+      "note": "YoY +31.0% ↓",
+      "yoy": 31.0
     },
     "SMXT": {
       "grade": "D",
       "note": "YoY -78.2% ↓",
       "yoy": -78.2
     },
+    "SMTI": {
+      "grade": "C",
+      "note": "YoY +8.0% ↓",
+      "yoy": 8.0
+    },
+    "SNES": {
+      "grade": "A",
+      "note": "YoY +59.0% ↓",
+      "yoy": 59.0
+    },
+    "SOFI": {
+      "grade": "A",
+      "note": "YoY +44.0% ↓",
+      "yoy": 44.0
+    },
     "SOLS": {
       "grade": "C",
       "note": "YoY +7.9% ↓",
       "yoy": 7.9
     },
+    "SOXX": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "SNT": {
+      "grade": "A",
+      "note": "YoY +37.5% ↓",
+      "yoy": 37.5
+    },
     "SOPH": {
       "grade": "B",
       "note": "YoY +24.7% ↓",
       "yoy": 24.7
+    },
+    "SSRM": {
+      "grade": "B",
+      "note": "YoY +16.0% ↓",
+      "yoy": 16.0
     },
     "SSNC": {
       "grade": "C",
@@ -5576,14 +5585,9 @@
       "note": "YoY +161.4% ↓",
       "yoy": 161.4
     },
-    "SUPX": {
+    "SVA": {
       "grade": null,
       "note": "データなし"
-    },
-    "SSRM": {
-      "grade": "B",
-      "note": "YoY +16.0% ↓",
-      "yoy": 16.0
     },
     "SUNE": {
       "grade": "D",
@@ -5595,20 +5599,16 @@
       "note": "YoY +345.3% ↓",
       "yoy": 345.3
     },
-    "SVA": {
-      "grade": null,
-      "note": "データなし"
-    },
     "TACT": {
       "grade": "C",
       "note": "YoY +9.6% ↓",
       "yoy": 9.6
     },
-    "TANH": {
+    "SUPX": {
       "grade": null,
       "note": "データなし"
     },
-    "SOXX": {
+    "TDTH": {
       "grade": null,
       "note": "データなし"
     },
@@ -5617,12 +5617,7 @@
       "note": "YoY +7.1% ↓",
       "yoy": 7.1
     },
-    "TATT": {
-      "grade": "B",
-      "note": "YoY +20.2% ↓",
-      "yoy": 20.2
-    },
-    "TDTH": {
+    "TANH": {
       "grade": null,
       "note": "データなし"
     },
@@ -5631,69 +5626,60 @@
       "note": "YoY +96.1% ↓",
       "yoy": 96.1
     },
-    "TNMG": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "TMC": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "TATT": {
+      "grade": "B",
+      "note": "YoY +20.2% ↓",
+      "yoy": 20.2
     },
     "TMCR": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "TRT": {
-      "grade": "B",
-      "note": "YoY +28.6% ↓",
-      "yoy": 28.6
+    "TMC": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
-    "TRSG": {
+    "TNMG": {
       "grade": null,
       "note": "データなし"
-    },
-    "TTEK": {
-      "grade": "C",
-      "note": "YoY +0.5% ↓",
-      "yoy": 0.5
     },
     "TPCS": {
       "grade": "B",
       "note": "YoY +23.3% ↓",
       "yoy": 23.3
     },
-    "TTGT": {
-      "grade": "D",
-      "note": "YoY -2.5% ↓",
-      "yoy": -2.5
-    },
-    "TSHA": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "TSEM": {
       "grade": "C",
       "note": "YoY +14.4% ↓",
       "yoy": 14.4
+    },
+    "TRT": {
+      "grade": "B",
+      "note": "YoY +28.6% ↓",
+      "yoy": 28.6
+    },
+    "TTEK": {
+      "grade": "C",
+      "note": "YoY +0.5% ↓",
+      "yoy": 0.5
     },
     "TTMI": {
       "grade": "A",
       "note": "YoY +59.9% ↓",
       "yoy": 59.9
     },
-    "UCFI": {
-      "grade": "D",
-      "note": "YoY -68.9% ↓",
-      "yoy": -68.9
+    "TRSG": {
+      "grade": null,
+      "note": "データなし"
     },
-    "UFPT": {
-      "grade": "C",
-      "note": "YoY +11.6% ↓",
-      "yoy": 11.6
-    },
-    "USAR": {
+    "TSHA": {
       "grade": null,
       "note": "前年Q売上ゼロ"
+    },
+    "TTGT": {
+      "grade": "D",
+      "note": "YoY -2.5% ↓",
+      "yoy": -2.5
     },
     "TYGO": {
       "grade": "D",
@@ -5705,41 +5691,47 @@
       "note": "YoY +96.7% ↓",
       "yoy": 96.7
     },
-    "VAI": {
+    "UCFI": {
       "grade": "D",
-      "note": "YoY -15.9% ↓",
-      "yoy": -15.9
+      "note": "YoY -68.9% ↓",
+      "yoy": -68.9
+    },
+    "USAR": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "USGO": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "UROY": {
-      "grade": "A",
-      "note": "YoY +112.9% ↓",
-      "yoy": 112.9
-    },
     "VIR": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "VMAR": {
-      "grade": "A",
-      "note": "YoY +8618.8% ↓",
-      "yoy": 8618.8
+    "VAI": {
+      "grade": "D",
+      "note": "YoY -15.9% ↓",
+      "yoy": -15.9
     },
-    "WCLD": {
-      "grade": null,
-      "note": "データなし"
+    "UFPT": {
+      "grade": "C",
+      "note": "YoY +11.6% ↓",
+      "yoy": 11.6
     },
     "VNOM": {
       "grade": "A",
       "note": "YoY +57.9% ↓",
       "yoy": 57.9
     },
-    "WDGF": {
-      "grade": null,
-      "note": "データなし"
+    "VMAR": {
+      "grade": "A",
+      "note": "YoY +8618.8% ↓",
+      "yoy": 8618.8
+    },
+    "UROY": {
+      "grade": "A",
+      "note": "YoY +112.9% ↓",
+      "yoy": 112.9
     },
     "VRXA": {
       "grade": null,
@@ -5749,20 +5741,7 @@
       "grade": null,
       "note": "データなし"
     },
-    "WIMI": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "WGS": {
-      "grade": "C",
-      "note": "YoY +5.4% ↓",
-      "yoy": 5.4
-    },
-    "WETO": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "WWB": {
+    "WCLD": {
       "grade": null,
       "note": "データなし"
     },
@@ -5771,14 +5750,18 @@
       "note": "YoY +8.7% ↓",
       "yoy": 8.7
     },
-    "WRAP": {
-      "grade": "C",
-      "note": "YoY +1.3% ↓",
-      "yoy": 1.3
-    },
-    "XBIT": {
+    "WDGF": {
       "grade": null,
-      "note": "前年Q売上ゼロ"
+      "note": "データなし"
+    },
+    "WETO": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "WGS": {
+      "grade": "C",
+      "note": "YoY +5.4% ↓",
+      "yoy": 5.4
     },
     "WSPC": {
       "grade": null,
@@ -5788,14 +5771,36 @@
       "grade": null,
       "note": "データなし"
     },
+    "WIMI": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "WRAP": {
+      "grade": "C",
+      "note": "YoY +1.3% ↓",
+      "yoy": 1.3
+    },
+    "WWB": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "XBIT": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "XPON": {
+      "grade": "D",
+      "note": "YoY -10.4% ↓",
+      "yoy": -10.4
+    },
+    "YDDL": {
+      "grade": null,
+      "note": "データなし"
+    },
     "XE": {
       "grade": "A",
       "note": "YoY +95.3% ↓",
       "yoy": 95.3
-    },
-    "XTIA": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
     },
     "XELLL": {
       "grade": null,
@@ -5805,12 +5810,15 @@
       "grade": null,
       "note": "データなし"
     },
-    "XPON": {
-      "grade": "D",
-      "note": "YoY -10.4% ↓",
-      "yoy": -10.4
+    "YSXT": {
+      "grade": null,
+      "note": "データなし"
     },
-    "ZDAI": {
+    "XTIA": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "ZYBT": {
       "grade": null,
       "note": "データなし"
     },
@@ -5818,41 +5826,24 @@
       "grade": null,
       "note": "データなし"
     },
-    "YDDL": {
-      "grade": null,
-      "note": "データなし"
+    "ZENA": {
+      "grade": "A",
+      "note": "YoY +316.3% ↓",
+      "yoy": 316.3
     },
-    "YSXT": {
-      "grade": null,
-      "note": "データなし"
+    "AADX": {
+      "grade": "A",
+      "note": "YoY +48.6% ↓",
+      "yoy": 48.6
     },
     "ZEO": {
       "grade": "C",
       "note": "YoY +10.4% ↓",
       "yoy": 10.4
     },
-    "AESI": {
-      "grade": "C",
-      "note": "YoY +3.1% ↓",
-      "yoy": 3.1
-    },
-    "ZENA": {
-      "grade": "A",
-      "note": "YoY +316.3% ↓",
-      "yoy": 316.3
-    },
-    "AIQD": {
+    "ZDAI": {
       "grade": null,
       "note": "データなし"
-    },
-    "ZYBT": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "AADX": {
-      "grade": "A",
-      "note": "YoY +48.6% ↓",
-      "yoy": 48.6
     },
     "ABG": {
       "grade": "C",
@@ -5864,142 +5855,150 @@
       "note": "YoY -15.4% ↓",
       "yoy": -15.4
     },
+    "AESI": {
+      "grade": "C",
+      "note": "YoY +3.1% ↓",
+      "yoy": 3.1
+    },
+    "AIQD": {
+      "grade": null,
+      "note": "データなし"
+    },
     "AIT": {
       "grade": "C",
       "note": "YoY +7.6% ↓",
       "yoy": 7.6
+    },
+    "AIVI": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "AIVL": {
+      "grade": null,
+      "note": "データなし"
     },
     "AMPY": {
       "grade": "D",
       "note": "YoY -22.5% ↓",
       "yoy": -22.5
     },
-    "AIVI": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "AMBP": {
-      "grade": "B",
-      "note": "YoY +18.6% ↓",
-      "yoy": 18.6
-    },
-    "AIVL": {
-      "grade": null,
-      "note": "データなし"
-    },
     "AMR": {
       "grade": "C",
       "note": "YoY +6.7% ↓",
       "yoy": 6.7
-    },
-    "ASA": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "APT": {
-      "grade": "C",
-      "note": "YoY +12.3% ↓",
-      "yoy": 12.3
     },
     "ARIS": {
       "grade": "C",
       "note": "YoY +14.5% ↓",
       "yoy": 14.5
     },
+    "APT": {
+      "grade": "C",
+      "note": "YoY +12.3% ↓",
+      "yoy": 12.3
+    },
+    "AMBP": {
+      "grade": "B",
+      "note": "YoY +18.6% ↓",
+      "yoy": 18.6
+    },
     "AUXX": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "BCHT": {
-      "grade": "D",
-      "note": "YoY -25.2% ↓",
-      "yoy": -25.2
-    },
-    "B": {
-      "grade": "B",
-      "note": "YoY +22.3% ↓",
-      "yoy": 22.3
     },
     "ARLO": {
       "grade": "C",
       "note": "YoY +6.9% ↓",
       "yoy": 6.9
     },
-    "BEP": {
-      "grade": "C",
-      "note": "YoY +11.5% ↓",
-      "yoy": 11.5
-    },
-    "BETA": {
-      "grade": "A",
-      "note": "YoY +98.2% ↓",
-      "yoy": 98.2
-    },
-    "BESS": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "BGR": {
+    "ASA": {
       "grade": null,
       "note": "データなし"
+    },
+    "B": {
+      "grade": "B",
+      "note": "YoY +22.3% ↓",
+      "yoy": 22.3
+    },
+    "BCHT": {
+      "grade": "D",
+      "note": "YoY -25.2% ↓",
+      "yoy": -25.2
     },
     "BEPC": {
       "grade": "B",
       "note": "YoY +22.8% ↓",
       "yoy": 22.8
     },
-    "BTE": {
-      "grade": "A",
-      "note": "YoY +38.4% ↓",
-      "yoy": 38.4
-    },
-    "BMNR": {
-      "grade": "A",
-      "note": "YoY +4801.7% ↓",
-      "yoy": 4801.7
-    },
-    "BUD": {
-      "grade": "C",
-      "note": "YoY +9.1% ↓",
-      "yoy": 9.1
-    },
-    "CCEL": {
+    "BESS": {
       "grade": null,
-      "note": "売上履歴不足"
-    },
-    "BMNP": {
-      "grade": "A",
-      "note": "YoY +4801.7% ↓",
-      "yoy": 4801.7
-    },
-    "BVN": {
-      "grade": "B",
-      "note": "YoY +26.5% ↓",
-      "yoy": 26.5
-    },
-    "CDE": {
-      "grade": "A",
-      "note": "YoY +77.4% ↓",
-      "yoy": 77.4
-    },
-    "CDP": {
-      "grade": "C",
-      "note": "YoY +11.1% ↓",
-      "yoy": 11.1
+      "note": "前年Q売上ゼロ"
     },
     "BKTI": {
       "grade": "C",
       "note": "YoY +3.6% ↓",
       "yoy": 3.6
     },
+    "BETA": {
+      "grade": "A",
+      "note": "YoY +98.2% ↓",
+      "yoy": 98.2
+    },
+    "BEP": {
+      "grade": "C",
+      "note": "YoY +11.5% ↓",
+      "yoy": 11.5
+    },
+    "BMNR": {
+      "grade": "A",
+      "note": "YoY +4801.7% ↓",
+      "yoy": 4801.7
+    },
+    "BMNP": {
+      "grade": "A",
+      "note": "YoY +4801.7% ↓",
+      "yoy": 4801.7
+    },
+    "BGR": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "BTE": {
+      "grade": "A",
+      "note": "YoY +38.4% ↓",
+      "yoy": 38.4
+    },
+    "CDE": {
+      "grade": "A",
+      "note": "YoY +77.4% ↓",
+      "yoy": 77.4
+    },
+    "BVN": {
+      "grade": "B",
+      "note": "YoY +26.5% ↓",
+      "yoy": 26.5
+    },
+    "CCEL": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
+    "BUD": {
+      "grade": "C",
+      "note": "YoY +9.1% ↓",
+      "yoy": 9.1
+    },
+    "CDP": {
+      "grade": "C",
+      "note": "YoY +9.9% ↓",
+      "yoy": 9.9
+    },
     "CITR": {
       "grade": null,
       "note": "売上履歴不足"
     },
-    "CMCL": {
-      "grade": "C",
-      "note": "YoY +10.5% ↓",
-      "yoy": 10.5
+    "CMSA": {
+      "grade": null,
+      "note": "データなし"
     },
     "CMBT": {
       "grade": "A",
@@ -6011,52 +6010,53 @@
       "note": "YoY +25.7% ↓",
       "yoy": 25.7
     },
-    "CMSA": {
+    "CMSD": {
       "grade": null,
       "note": "データなし"
     },
-    "CQP": {
+    "CMCL": {
       "grade": "C",
-      "note": "YoY +7.1% ↓",
-      "yoy": 7.1
+      "note": "YoY +10.5% ↓",
+      "yoy": 10.5
     },
     "CMSC": {
       "grade": null,
       "note": "データなし"
     },
     "CMT": {
-      "grade": "C",
-      "note": "YoY +13.9% ↓",
-      "yoy": 13.9
+      "grade": "A",
+      "note": "YoY +54.4% ↓",
+      "yoy": 54.4
     },
-    "CRS": {
+    "CQP": {
       "grade": "C",
-      "note": "YoY +8.8% ↓",
-      "yoy": 8.8
-    },
-    "CMSD": {
-      "grade": null,
-      "note": "データなし"
+      "note": "YoY +7.1% ↓",
+      "yoy": 7.1
     },
     "CSR": {
       "grade": "D",
       "note": "YoY -16.6% ↓",
       "yoy": -16.6
     },
-    "CRGY": {
-      "grade": "A",
-      "note": "YoY +55.9% ↓",
-      "yoy": 55.9
-    },
     "CVE": {
       "grade": "B",
       "note": "YoY +21.1% ↓",
       "yoy": 21.1
     },
-    "CVI": {
+    "CWEN": {
+      "grade": "B",
+      "note": "YoY +21.7% ↓",
+      "yoy": 21.7
+    },
+    "CRS": {
+      "grade": "C",
+      "note": "YoY +8.8% ↓",
+      "yoy": 8.8
+    },
+    "CRGY": {
       "grade": "A",
-      "note": "YoY +68.8% ↓",
-      "yoy": 68.8
+      "note": "YoY +55.9% ↓",
+      "yoy": 55.9
     },
     "CTEV": {
       "grade": "C",
@@ -6067,12 +6067,12 @@
       "grade": null,
       "note": "データなし"
     },
-    "CWEN": {
-      "grade": "B",
-      "note": "YoY +21.7% ↓",
-      "yoy": 21.7
+    "CVI": {
+      "grade": "A",
+      "note": "YoY +68.8% ↓",
+      "yoy": 68.8
     },
-    "DBE": {
+    "DBB": {
       "grade": null,
       "note": "データなし"
     },
@@ -6085,15 +6085,19 @@
       "note": "YoY +25.3% ↓",
       "yoy": 25.3
     },
-    "DBB": {
-      "grade": null,
-      "note": "データなし"
-    },
     "DTB": {
       "grade": null,
       "note": "データなし"
     },
+    "DBE": {
+      "grade": null,
+      "note": "データなし"
+    },
     "DIG": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "DTG": {
       "grade": null,
       "note": "データなし"
     },
@@ -6102,7 +6106,11 @@
       "note": "YoY -201.9% ↓",
       "yoy": -201.9
     },
-    "DTG": {
+    "DUG": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "DXYZ": {
       "grade": null,
       "note": "データなし"
     },
@@ -6110,7 +6118,7 @@
       "grade": null,
       "note": "データなし"
     },
-    "DXYZ": {
+    "DUKB": {
       "grade": null,
       "note": "データなし"
     },
@@ -6119,33 +6127,25 @@
       "note": "YoY -2.7% ↓",
       "yoy": -2.7
     },
-    "DUKB": {
-      "grade": null,
-      "note": "データなし"
+    "EE": {
+      "grade": "D",
+      "note": "YoY -24.0% ↓",
+      "yoy": -24.0
     },
     "DXC": {
       "grade": "D",
       "note": "YoY -4.0% ↓",
       "yoy": -4.0
     },
-    "EGY": {
-      "grade": "A",
-      "note": "YoY +140.9% ↓",
-      "yoy": 140.9
-    },
-    "EE": {
-      "grade": "D",
-      "note": "YoY -24.0% ↓",
-      "yoy": -24.0
-    },
     "EMN": {
       "grade": "C",
       "note": "YoY +4.3% ↓",
       "yoy": 4.3
     },
-    "DUG": {
-      "grade": null,
-      "note": "データなし"
+    "EGY": {
+      "grade": "A",
+      "note": "YoY +140.9% ↓",
+      "yoy": 140.9
     },
     "ESE": {
       "grade": "C",
@@ -6161,19 +6161,29 @@
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
-    "EVTL": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "FLNG": {
       "grade": "C",
       "note": "YoY +13.7% ↓",
       "yoy": 13.7
     },
+    "EVTL": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "FET": {
+      "grade": "B",
+      "note": "YoY +20.7% ↓",
+      "yoy": 20.7
+    },
     "EXP": {
       "grade": "C",
       "note": "YoY +2.2% ↓",
       "yoy": 2.2
+    },
+    "FTI": {
+      "grade": "C",
+      "note": "YoY +9.4% ↓",
+      "yoy": 9.4
     },
     "FN": {
       "grade": "A",
@@ -6189,15 +6199,9 @@
       "grade": null,
       "note": "売上履歴不足"
     },
-    "FTI": {
-      "grade": "C",
-      "note": "YoY +9.4% ↓",
-      "yoy": 9.4
-    },
-    "FET": {
-      "grade": "B",
-      "note": "YoY +20.7% ↓",
-      "yoy": 20.7
+    "GAM": {
+      "grade": null,
+      "note": "データなし"
     },
     "GBR": {
       "grade": "D",
@@ -6209,18 +6213,10 @@
       "note": "YoY -3.0% ↓",
       "yoy": -3.0
     },
-    "GAM": {
-      "grade": null,
-      "note": "データなし"
-    },
     "GCTS": {
       "grade": "A",
       "note": "YoY +148.6% ↓",
       "yoy": 148.6
-    },
-    "GLDG": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
     },
     "GEL": {
       "grade": "C",
@@ -6231,67 +6227,67 @@
       "grade": null,
       "note": "データなし"
     },
-    "GPOR": {
-      "grade": "C",
-      "note": "YoY +3.5% ↓",
-      "yoy": 3.5
-    },
     "GNE": {
       "grade": "D",
       "note": "YoY -8.0% ↓",
       "yoy": -8.0
-    },
-    "GTE": {
-      "grade": "C",
-      "note": "YoY +12.8% ↓",
-      "yoy": 12.8
     },
     "GORO": {
       "grade": "A",
       "note": "YoY +1439.3% ↓",
       "yoy": 1439.3
     },
-    "HL": {
-      "grade": "A",
-      "note": "YoY +80.3% ↓",
-      "yoy": 80.3
-    },
     "GPI": {
       "grade": "D",
       "note": "YoY -6.7% ↓",
       "yoy": -6.7
     },
-    "HMY": {
+    "GTE": {
+      "grade": "C",
+      "note": "YoY +12.8% ↓",
+      "yoy": 12.8
+    },
+    "GLDG": {
       "grade": null,
-      "note": "データなし"
+      "note": "前年Q売上ゼロ"
+    },
+    "GPOR": {
+      "grade": "C",
+      "note": "YoY +3.5% ↓",
+      "yoy": 3.5
     },
     "HLIO": {
       "grade": "C",
       "note": "YoY +4.3% ↓",
       "yoy": 4.3
     },
-    "IMC": {
+    "HTFC": {
       "grade": null,
       "note": "データなし"
     },
-    "ITP": {
+    "HMY": {
       "grade": null,
-      "note": "売上履歴不足"
+      "note": "データなし"
+    },
+    "HL": {
+      "grade": "B",
+      "note": "YoY +24.9% ↓",
+      "yoy": 24.9
     },
     "HZN": {
       "grade": "C",
       "note": "YoY +8.3% ↓",
       "yoy": 8.3
     },
+    "ITP": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
     "INDO": {
       "grade": null,
       "note": "データなし"
     },
-    "IVAI": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "KTH": {
+    "IMC": {
       "grade": null,
       "note": "データなし"
     },
@@ -6300,7 +6296,16 @@
       "note": "YoY +54.3% ↓",
       "yoy": 54.3
     },
-    "HTFC": {
+    "KTH": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "KOS": {
+      "grade": "A",
+      "note": "YoY +31.9% ↓",
+      "yoy": 31.9
+    },
+    "IVAI": {
       "grade": null,
       "note": "データなし"
     },
@@ -6308,28 +6313,28 @@
       "grade": null,
       "note": "売上履歴不足"
     },
+    "LAR": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "LAC": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
     "KULR": {
       "grade": "A",
       "note": "YoY +197.3% ↓",
       "yoy": 197.3
-    },
-    "KOS": {
-      "grade": "A",
-      "note": "YoY +31.9% ↓",
-      "yoy": 31.9
     },
     "LBRT": {
       "grade": "B",
       "note": "YoY +26.3% ↓",
       "yoy": 26.3
     },
-    "LAC": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "LAR": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "LCTX": {
+      "grade": "D",
+      "note": "YoY -61.0% ↓",
+      "yoy": -61.0
     },
     "LNG": {
       "grade": "A",
@@ -6340,12 +6345,15 @@
       "grade": null,
       "note": "データなし"
     },
-    "LCTX": {
-      "grade": "D",
-      "note": "YoY -61.0% ↓",
-      "yoy": -61.0
+    "MAIA": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "LZM": {
+      "grade": null,
+      "note": "売上履歴不足"
+    },
+    "MDRN": {
       "grade": null,
       "note": "売上履歴不足"
     },
@@ -6354,18 +6362,9 @@
       "note": "YoY -12.8% ↓",
       "yoy": -12.8
     },
-    "MAIA": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
     "MCRP": {
       "grade": null,
       "note": "データなし"
-    },
-    "MITQ": {
-      "grade": "C",
-      "note": "YoY +9.2% ↓",
-      "yoy": 9.2
     },
     "MHH": {
       "grade": "D",
@@ -6377,48 +6376,44 @@
       "note": "YoY +21.5% ↓",
       "yoy": 21.5
     },
+    "MITQ": {
+      "grade": "C",
+      "note": "YoY +9.2% ↓",
+      "yoy": 9.2
+    },
     "MIR": {
       "grade": "B",
       "note": "YoY +24.5% ↓",
       "yoy": 24.5
-    },
-    "MDRN": {
-      "grade": null,
-      "note": "売上履歴不足"
     },
     "MRT": {
       "grade": "A",
       "note": "YoY +197.8% ↓",
       "yoy": 197.8
     },
+    "MX": {
+      "grade": "D",
+      "note": "YoY -4.3% ↓",
+      "yoy": -4.3
+    },
     "MTA": {
       "grade": "B",
       "note": "YoY +23.5% ↓",
       "yoy": 23.5
-    },
-    "MTX": {
-      "grade": "C",
-      "note": "YoY +4.2% ↓",
-      "yoy": 4.2
     },
     "MTUS": {
       "grade": "C",
       "note": "YoY +10.2% ↓",
       "yoy": 10.2
     },
-    "MX": {
-      "grade": "D",
-      "note": "YoY -4.3% ↓",
-      "yoy": -4.3
-    },
-    "NET": {
-      "grade": "A",
-      "note": "YoY +39.2% ↓",
-      "yoy": 39.2
-    },
     "NEWP": {
       "grade": null,
       "note": "前年Q売上ゼロ"
+    },
+    "MTX": {
+      "grade": "C",
+      "note": "YoY +4.2% ↓",
+      "yoy": 4.2
     },
     "MXC": {
       "grade": "A",
@@ -6430,82 +6425,92 @@
       "note": "YoY +46.2% ↓",
       "yoy": 46.2
     },
-    "NINE": {
-      "grade": "D",
-      "note": "YoY -3.6% ↓",
-      "yoy": -3.6
+    "NET": {
+      "grade": "A",
+      "note": "YoY +39.2% ↓",
+      "yoy": 39.2
     },
     "NRGV": {
       "grade": "D",
       "note": "YoY -60.8% ↓",
       "yoy": -60.8
     },
-    "OGE": {
-      "grade": "C",
-      "note": "YoY +13.2% ↓",
-      "yoy": 13.2
-    },
     "NSTR": {
       "grade": "D",
       "note": "YoY -100.0% ↓",
       "yoy": -100.0
     },
-    "NXE": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
-    },
-    "NTIP": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "NINE": {
+      "grade": "D",
+      "note": "YoY -3.6% ↓",
+      "yoy": -3.6
     },
     "OBE": {
       "grade": "A",
       "note": "YoY +37.2% ↓",
       "yoy": 37.2
     },
+    "NTIP": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
     "OPTT": {
       "grade": "A",
       "note": "YoY +44.1% ↓",
       "yoy": 44.1
     },
-    "OTF": {
-      "grade": "C",
-      "note": "YoY +10.1% ↓",
-      "yoy": 10.1
+    "NXE": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "ORA": {
       "grade": "C",
       "note": "YoY +10.2% ↓",
       "yoy": 10.2
     },
+    "OTF": {
+      "grade": "C",
+      "note": "YoY +10.1% ↓",
+      "yoy": 10.1
+    },
+    "OGE": {
+      "grade": "C",
+      "note": "YoY +13.2% ↓",
+      "yoy": 13.2
+    },
     "PAG": {
       "grade": "C",
       "note": "YoY +6.0% ↓",
       "yoy": 6.0
-    },
-    "PAR": {
-      "grade": "B",
-      "note": "YoY +15.0% ↓",
-      "yoy": 15.0
-    },
-    "PCOR": {
-      "grade": "B",
-      "note": "YoY +18.7% ↓",
-      "yoy": 18.7
     },
     "PBF": {
       "grade": "A",
       "note": "YoY +58.6% ↓",
       "yoy": 58.6
     },
+    "PAR": {
+      "grade": "B",
+      "note": "YoY +15.0% ↓",
+      "yoy": 15.0
+    },
     "PKE": {
       "grade": "B",
       "note": "YoY +26.9% ↓",
       "yoy": 26.9
     },
+    "PCOR": {
+      "grade": "B",
+      "note": "YoY +18.7% ↓",
+      "yoy": 18.7
+    },
     "POAS": {
       "grade": null,
       "note": "データなし"
+    },
+    "POR": {
+      "grade": "C",
+      "note": "YoY +2.0% ↓",
+      "yoy": 2.0
     },
     "QNC": {
       "grade": null,
@@ -6515,12 +6520,15 @@
       "grade": null,
       "note": "データなし"
     },
-    "POR": {
-      "grade": "C",
-      "note": "YoY +2.0% ↓",
-      "yoy": 2.0
+    "QSPC": {
+      "grade": null,
+      "note": "データなし"
     },
     "PLG": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
+    },
+    "REA": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -6529,30 +6537,26 @@
       "note": "YoY +30.2% ↓",
       "yoy": 30.2
     },
-    "QSPC": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "REA": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
+    "ROLR": {
+      "grade": "D",
+      "note": "YoY -50.7% ↓",
+      "yoy": -50.7
     },
     "REZI": {
       "grade": "C",
       "note": "YoY +3.4% ↓",
       "yoy": 3.4
     },
+    "RGNT": {
+      "grade": null,
+      "note": "データなし"
+    },
     "RNGR": {
       "grade": "B",
       "note": "YoY +26.3% ↓",
       "yoy": 26.3
     },
-    "ROLR": {
-      "grade": "D",
-      "note": "YoY -50.7% ↓",
-      "yoy": -50.7
-    },
-    "RGNT": {
+    "ROM": {
       "grade": null,
       "note": "データなし"
     },
@@ -6560,10 +6564,6 @@
       "grade": "A",
       "note": "YoY +100.3% ↓",
       "yoy": 100.3
-    },
-    "ROM": {
-      "grade": null,
-      "note": "データなし"
     },
     "RYAM": {
       "grade": "C",
@@ -6575,6 +6575,11 @@
       "note": "YoY +40.1% ↓",
       "yoy": 40.1
     },
+    "SD": {
+      "grade": "A",
+      "note": "YoY +36.6% ↓",
+      "yoy": 36.6
+    },
     "SAH": {
       "grade": "C",
       "note": "YoY +0.4% ↓",
@@ -6585,7 +6590,7 @@
       "note": "YoY +104.4% ↓",
       "yoy": 104.4
     },
-    "SLI": {
+    "SLSR": {
       "grade": null,
       "note": "前年Q売上ゼロ"
     },
@@ -6598,25 +6603,20 @@
       "note": "YoY -6.7% ↓",
       "yoy": -6.7
     },
-    "SLSR": {
+    "SLI": {
       "grade": null,
       "note": "前年Q売上ゼロ"
-    },
-    "SD": {
-      "grade": "A",
-      "note": "YoY +36.6% ↓",
-      "yoy": 36.6
     },
     "SM": {
       "grade": "A",
       "note": "YoY +166.3% ↓",
       "yoy": 166.3
     },
-    "SMN": {
+    "SMHD": {
       "grade": null,
       "note": "データなし"
     },
-    "SMHD": {
+    "SMN": {
       "grade": null,
       "note": "データなし"
     },
@@ -6630,30 +6630,6 @@
       "note": "YoY +20.5% ↓",
       "yoy": 20.5
     },
-    "SSG": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "SXC": {
-      "grade": "D",
-      "note": "YoY -0.2% ↓",
-      "yoy": -0.2
-    },
-    "SXT": {
-      "grade": "C",
-      "note": "YoY +10.6% ↓",
-      "yoy": 10.6
-    },
-    "SVM": {
-      "grade": "D",
-      "note": "YoY -13.5% ↓",
-      "yoy": -13.5
-    },
-    "ST": {
-      "grade": "C",
-      "note": "YoY +7.7% ↓",
-      "yoy": 7.7
-    },
     "SSMR": {
       "grade": "D",
       "note": "YoY -100.0% ↓",
@@ -6664,104 +6640,137 @@
       "note": "YoY +581.4% ↓",
       "yoy": 581.4
     },
-    "TE": {
+    "SSG": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "ST": {
+      "grade": "C",
+      "note": "YoY +7.7% ↓",
+      "yoy": 7.7
+    },
+    "SVM": {
       "grade": "D",
-      "note": "YoY -6.6% ↓",
-      "yoy": -6.6
+      "note": "YoY -13.5% ↓",
+      "yoy": -13.5
+    },
+    "SXT": {
+      "grade": "C",
+      "note": "YoY +10.6% ↓",
+      "yoy": 10.6
+    },
+    "SXC": {
+      "grade": "D",
+      "note": "YoY -0.2% ↓",
+      "yoy": -0.2
     },
     "TALO": {
       "grade": "A",
       "note": "YoY +32.4% ↓",
       "yoy": 32.4
     },
-    "TGB": {
-      "grade": "A",
-      "note": "YoY +96.8% ↓",
-      "yoy": 96.8
-    },
     "TFPM": {
       "grade": "C",
       "note": "YoY +14.2% ↓",
       "yoy": 14.2
-    },
-    "TGE": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "TEN": {
-      "grade": "A",
-      "note": "YoY +60.9% ↓",
-      "yoy": 60.9
-    },
-    "TMDE": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "TII": {
-      "grade": "A",
-      "note": "YoY +38.5% ↓",
-      "yoy": 38.5
-    },
-    "TMQ": {
-      "grade": null,
-      "note": "前年Q売上ゼロ"
     },
     "TKC": {
       "grade": "B",
       "note": "YoY +17.1% ↓",
       "yoy": 17.1
     },
-    "TSM": {
-      "grade": "A",
-      "note": "YoY +50.9% ↓",
-      "yoy": 50.9
+    "TE": {
+      "grade": "D",
+      "note": "YoY -6.6% ↓",
+      "yoy": -6.6
     },
-    "TYG": {
+    "TEN": {
+      "grade": "A",
+      "note": "YoY +60.9% ↓",
+      "yoy": 60.9
+    },
+    "TII": {
+      "grade": "A",
+      "note": "YoY +38.5% ↓",
+      "yoy": 38.5
+    },
+    "TGE": {
       "grade": null,
       "note": "データなし"
     },
-    "TTI": {
-      "grade": "C",
-      "note": "YoY +9.6% ↓",
-      "yoy": 9.6
-    },
-    "URG": {
+    "TGB": {
       "grade": "A",
-      "note": "YoY +96.6% ↓",
-      "yoy": 96.6
+      "note": "YoY +96.8% ↓",
+      "yoy": 96.8
     },
-    "USD": {
+    "TMDE": {
       "grade": null,
       "note": "データなし"
+    },
+    "TMQ": {
+      "grade": null,
+      "note": "前年Q売上ゼロ"
     },
     "TRP": {
       "grade": "C",
       "note": "YoY +8.8% ↓",
       "yoy": 8.8
     },
-    "TXNM": {
-      "grade": "C",
-      "note": "YoY +13.3% ↓",
-      "yoy": 13.3
+    "TSM": {
+      "grade": "A",
+      "note": "YoY +50.9% ↓",
+      "yoy": 50.9
     },
-    "UYM": {
+    "USD": {
       "grade": null,
       "note": "データなし"
     },
-    "VET": {
-      "grade": "A",
-      "note": "YoY +31.2% ↓",
-      "yoy": 31.2
+    "TYG": {
+      "grade": null,
+      "note": "データなし"
     },
     "UTI": {
       "grade": "C",
       "note": "YoY +7.2% ↓",
       "yoy": 7.2
     },
+    "TTI": {
+      "grade": "C",
+      "note": "YoY +9.6% ↓",
+      "yoy": 9.6
+    },
+    "UYM": {
+      "grade": null,
+      "note": "データなし"
+    },
+    "TXNM": {
+      "grade": "C",
+      "note": "YoY +13.3% ↓",
+      "yoy": 13.3
+    },
+    "URG": {
+      "grade": "A",
+      "note": "YoY +96.6% ↓",
+      "yoy": 96.6
+    },
+    "VET": {
+      "grade": "A",
+      "note": "YoY +31.2% ↓",
+      "yoy": 31.2
+    },
+    "VLN": {
+      "grade": "B",
+      "note": "YoY +26.4% ↓",
+      "yoy": 26.4
+    },
     "VOYG": {
       "grade": "A",
       "note": "YoY +124.1% ↓",
       "yoy": 124.1
+    },
+    "WDEF": {
+      "grade": null,
+      "note": "データなし"
     },
     "VSH": {
       "grade": "B",
@@ -6773,14 +6782,13 @@
       "note": "YoY +23.0% ↓",
       "yoy": 23.0
     },
-    "WDEF": {
+    "WDRN": {
       "grade": null,
       "note": "データなし"
     },
-    "VLN": {
-      "grade": "B",
-      "note": "YoY +26.4% ↓",
-      "yoy": 26.4
+    "WTAI": {
+      "grade": null,
+      "note": "データなし"
     },
     "WDIG": {
       "grade": null,
@@ -6791,19 +6799,7 @@
       "note": "YoY +1.8% ↓",
       "yoy": 1.8
     },
-    "WDRN": {
-      "grade": null,
-      "note": "データなし"
-    },
     "WTID": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "WQTM": {
-      "grade": null,
-      "note": "データなし"
-    },
-    "WTAI": {
       "grade": null,
       "note": "データなし"
     },
@@ -6812,20 +6808,24 @@
       "note": "YoY +62.0% ↓",
       "yoy": 62.0
     },
+    "WQTM": {
+      "grade": null,
+      "note": "データなし"
+    },
     "WTS": {
       "grade": "B",
       "note": "YoY +19.0% ↓",
       "yoy": 19.0
     },
-    "YSS": {
-      "grade": "D",
-      "note": "YoY -7.3% ↓",
-      "yoy": -7.3
-    },
     "XTND": {
       "grade": "A",
       "note": "YoY +766.4% ↓",
       "yoy": 766.4
+    },
+    "YSS": {
+      "grade": "D",
+      "note": "YoY -7.3% ↓",
+      "yoy": -7.3
     }
   }
 }
