@@ -1,1822 +1,3063 @@
 {
-  "generated_at": "2026-12-30T02:25:13.230421+00:00",
-  "generated_jst": "2026-12-30 11:25 JST",
+  "generated_at": "2026-12-31T02:10:45.357604+00:00",
+  "generated_jst": "2026-12-31 11:10 JST",
   "source": "yfinance recommendationKey + targetMeanPrice + EPS surprise",
   "metric": "アナリスト推奨×目標株価×EPSサプライズの合議",
   "seiryu": {
-    "ABT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ABBV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AMD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
     "MMM": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ACN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ADBE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AOS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+3% / EPS差+nan% (n=17)",
+      "upside": 2.9,
+      "rec_mean": 2.31579,
+      "n_analysts": 17
     },
     "AFL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.2 / 上昇余地+3% / EPS差+nan% (n=15)",
+      "upside": 3.3,
+      "rec_mean": 3.2,
+      "n_analysts": 15
+    },
+    "AMD": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+36% / EPS差+nan% (n=49)",
+      "upside": 36.0,
+      "rec_mean": 1.35185,
+      "n_analysts": 49
+    },
+    "AOS": {
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+10% / EPS差+nan% (n=10)",
+      "upside": 9.8,
+      "rec_mean": 2.84615,
+      "n_analysts": 10
+    },
+    "ACN": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+6% / EPS差+nan% (n=25)",
+      "upside": 5.8,
+      "rec_mean": 2.18519,
+      "n_analysts": 25
+    },
+    "ABT": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+7% / EPS差+nan% (n=27)",
+      "upside": 7.1,
+      "rec_mean": 1.55172,
+      "n_analysts": 27
+    },
+    "ABBV": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+9% / EPS差+nan% (n=28)",
+      "upside": 9.1,
+      "rec_mean": 1.7,
+      "n_analysts": 28
+    },
+    "ADBE": {
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+15% / EPS差+nan% (n=33)",
+      "upside": 15.2,
+      "rec_mean": 2.95,
+      "n_analysts": 33
     },
     "A": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ALB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "LNT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ALLE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ALGN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AKAM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+10% / EPS差+nan% (n=21)",
+      "upside": 9.7,
+      "rec_mean": 1.73913,
+      "n_analysts": 21
     },
     "ABNB": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.8 / 上昇余地+15% / EPS差+nan% (n=40)",
+      "upside": 14.6,
+      "rec_mean": 1.81818,
+      "n_analysts": 40
+    },
+    "ALB": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+56% / EPS差+nan% (n=21)",
+      "upside": 55.7,
+      "rec_mean": 1.81818,
+      "n_analysts": 21
     },
     "APD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+17% / EPS差+nan% (n=22)",
+      "upside": 17.5,
+      "rec_mean": 1.875,
+      "n_analysts": 22
+    },
+    "ALLE": {
+      "grade": "C",
+      "note": "上昇余地+10% / EPS差+nan% (n=11)",
+      "upside": 9.7,
+      "rec_mean": null,
+      "n_analysts": 11
+    },
+    "ALGN": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+29% / EPS差+nan% (n=14)",
+      "upside": 29.0,
+      "rec_mean": 2.25,
+      "n_analysts": 14
+    },
+    "AKAM": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+4% / EPS差+nan% (n=22)",
+      "upside": 4.0,
+      "rec_mean": 2.16,
+      "n_analysts": 22
+    },
+    "LNT": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+10% / EPS差+nan% (n=13)",
+      "upside": 10.0,
+      "rec_mean": 2.14286,
+      "n_analysts": 13
     },
     "ALL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AMZN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GOOG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AMCR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AEP": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AEE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+6% / EPS差+nan% (n=22)",
+      "upside": 5.8,
+      "rec_mean": 2.44,
+      "n_analysts": 22
     },
     "GOOGL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+39% / EPS差+nan% (n=56)",
+      "upside": 39.5,
+      "rec_mean": 1.40984,
+      "n_analysts": 56
+    },
+    "GOOG": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+40% / EPS差+nan% (n=15)",
+      "upside": 40.0,
+      "rec_mean": 1.43548,
+      "n_analysts": 15
+    },
+    "MO": {
+      "grade": "D",
+      "note": "推奨2.6 / 上昇余地-2% / EPS差+nan% (n=7)",
+      "upside": -2.4,
+      "rec_mean": 2.6,
+      "n_analysts": 7
+    },
+    "AEE": {
+      "grade": "C",
+      "note": "推奨1.8 / 上昇余地+11% / EPS差+nan% (n=18)",
+      "upside": 11.1,
+      "rec_mean": 1.84211,
+      "n_analysts": 18
+    },
+    "AMCR": {
+      "grade": "C",
+      "note": "上昇余地+21% / EPS差+nan% (n=12)",
+      "upside": 20.9,
+      "rec_mean": null,
+      "n_analysts": 12
     },
     "AXP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+21% / EPS差+nan% (n=24)",
+      "upside": 20.8,
+      "rec_mean": 2.13793,
+      "n_analysts": 24
+    },
+    "AEP": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+13% / EPS差+nan% (n=21)",
+      "upside": 13.5,
+      "rec_mean": 1.90909,
+      "n_analysts": 21
+    },
+    "AMZN": {
+      "grade": "B",
+      "note": "推奨1.3 / 上昇余地+20% / EPS差+nan% (n=61)",
+      "upside": 20.4,
+      "rec_mean": 1.31746,
+      "n_analysts": 61
     },
     "AIG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+14% / EPS差+nan% (n=21)",
+      "upside": 14.1,
+      "rec_mean": 2.31818,
+      "n_analysts": 21
     },
     "AMT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "APH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+11% / EPS差+nan% (n=24)",
+      "upside": 10.7,
+      "rec_mean": 1.5,
+      "n_analysts": 24
     },
     "AWK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨2.8 / 上昇余地-6% / EPS差+nan% (n=10)",
+      "upside": -6.1,
+      "rec_mean": 2.83333,
+      "n_analysts": 10
     },
     "AMP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+13% / EPS差+nan% (n=11)",
+      "upside": 13.2,
+      "rec_mean": 2.64286,
+      "n_analysts": 11
     },
     "AMGN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AME": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨2.6 / 上昇余地-6% / EPS差+nan% (n=30)",
+      "upside": -5.7,
+      "rec_mean": 2.6,
+      "n_analysts": 30
     },
     "ADI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+25% / EPS差+nan% (n=32)",
+      "upside": 24.6,
+      "rec_mean": 1.37143,
+      "n_analysts": 32
     },
-    "APA": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "APH": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+41% / EPS差+nan% (n=19)",
+      "upside": 41.1,
+      "rec_mean": 1.42105,
+      "n_analysts": 19
+    },
+    "AME": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+19% / EPS差+nan% (n=20)",
+      "upside": 19.2,
+      "rec_mean": 1.72727,
+      "n_analysts": 20
     },
     "AON": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+13% / EPS差+nan% (n=19)",
+      "upside": 12.9,
+      "rec_mean": 2.14286,
+      "n_analysts": 19
     },
-    "APP": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AAPL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "APA": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+16% / EPS差+nan% (n=27)",
+      "upside": 15.6,
+      "rec_mean": 2.58621,
+      "n_analysts": 27
     },
     "APO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+27% / EPS差+nan% (n=21)",
+      "upside": 27.3,
+      "rec_mean": 1.86957,
+      "n_analysts": 21
+    },
+    "AAPL": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+3% / EPS差+nan% (n=38)",
+      "upside": 3.0,
+      "rec_mean": 2.15909,
+      "n_analysts": 38
     },
     "AMAT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+85% / EPS差+nan% (n=35)",
+      "upside": 85.4,
+      "rec_mean": 1.45,
+      "n_analysts": 35
+    },
+    "APP": {
+      "grade": "C",
+      "note": "推奨1.5 / 上昇余地-1% / EPS差+nan% (n=34)",
+      "upside": -0.8,
+      "rec_mean": 1.5,
+      "n_analysts": 34
     },
     "APTV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ADM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "上昇余地+52% / EPS差+nan% (n=19)",
+      "upside": 51.6,
+      "rec_mean": null,
+      "n_analysts": 19
     },
     "ACGL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+11% / EPS差+nan% (n=19)",
+      "upside": 10.8,
+      "rec_mean": 2.2381,
+      "n_analysts": 19
     },
-    "ARES": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ATO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AIZ": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "ADM": {
+      "grade": "C",
+      "note": "上昇余地+23% / EPS差+nan% (n=10)",
+      "upside": 22.9,
+      "rec_mean": null,
+      "n_analysts": 10
     },
     "ANET": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.3 / 上昇余地+7% / EPS差+nan% (n=29)",
+      "upside": 7.0,
+      "rec_mean": 1.3,
+      "n_analysts": 29
     },
-    "T": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "ARES": {
+      "grade": "C",
+      "note": "上昇余地+17% / EPS差+nan% (n=21)",
+      "upside": 17.2,
+      "rec_mean": null,
+      "n_analysts": 21
     },
     "AJG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+7% / EPS差+nan% (n=19)",
+      "upside": 6.7,
+      "rec_mean": 2.20833,
+      "n_analysts": 19
     },
-    "ADP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "AIZ": {
+      "grade": "C",
+      "note": "上昇余地+17% / EPS差+nan% (n=6)",
+      "upside": 17.0,
+      "rec_mean": null,
+      "n_analysts": 6
     },
-    "AZO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "T": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+14% / EPS差+nan% (n=22)",
+      "upside": 13.6,
+      "rec_mean": 2.08696,
+      "n_analysts": 22
     },
-    "BKR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AXON": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "ATO": {
+      "grade": "C",
+      "note": "推奨2.7 / 上昇余地+11% / EPS差+nan% (n=11)",
+      "upside": 11.3,
+      "rec_mean": 2.71429,
+      "n_analysts": 11
     },
     "ADSK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+42% / EPS差+nan% (n=34)",
+      "upside": 42.0,
+      "rec_mean": 1.47222,
+      "n_analysts": 34
+    },
+    "AZO": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+19% / EPS差+nan% (n=25)",
+      "upside": 19.0,
+      "rec_mean": 1.51724,
+      "n_analysts": 25
+    },
+    "ADP": {
+      "grade": "D",
+      "note": "推奨2.5 / 上昇余地-2% / EPS差+nan% (n=17)",
+      "upside": -2.3,
+      "rec_mean": 2.55,
+      "n_analysts": 17
     },
     "AVY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+16% / EPS差+nan% (n=10)",
+      "upside": 15.8,
+      "rec_mean": 1.72727,
+      "n_analysts": 10
+    },
+    "AXON": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+20% / EPS差+nan% (n=20)",
+      "upside": 20.3,
+      "rec_mean": 1.72727,
+      "n_analysts": 20
+    },
+    "BKR": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+41% / EPS差+nan% (n=23)",
+      "upside": 40.7,
+      "rec_mean": 1.5,
+      "n_analysts": 23
     },
     "BALL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+14% / EPS差+nan% (n=13)",
+      "upside": 14.4,
+      "rec_mean": 1.71429,
+      "n_analysts": 13
     },
     "BAC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+31% / EPS差+nan% (n=23)",
+      "upside": 31.0,
+      "rec_mean": 1.57692,
+      "n_analysts": 23
     },
     "BAX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "BX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "XYZ": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+7% / EPS差+nan% (n=13)",
+      "upside": 6.7,
+      "rec_mean": 2.8125,
+      "n_analysts": 13
     },
     "BBY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "BLK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+6% / EPS差+nan% (n=21)",
+      "upside": 6.2,
+      "rec_mean": 2.80769,
+      "n_analysts": 21
     },
     "BRK-B": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "上昇余地-5% / EPS差+nan% (n=3)",
+      "upside": -4.5,
+      "rec_mean": null,
+      "n_analysts": 3
     },
     "BDX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+7% / EPS差+nan% (n=16)",
+      "upside": 6.7,
+      "rec_mean": 2.0,
+      "n_analysts": 16
     },
     "BIIB": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.8 / 上昇余地-2% / EPS差+nan% (n=32)",
+      "upside": -1.7,
+      "rec_mean": 1.77778,
+      "n_analysts": 32
+    },
+    "BLK": {
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+22% / EPS差+nan% (n=18)",
+      "upside": 22.4,
+      "rec_mean": 1.36842,
+      "n_analysts": 18
+    },
+    "BX": {
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+23% / EPS差+nan% (n=23)",
+      "upside": 22.7,
+      "rec_mean": 2.08,
+      "n_analysts": 23
+    },
+    "XYZ": {
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+40% / EPS差+nan% (n=45)",
+      "upside": 39.6,
+      "rec_mean": 1.56,
+      "n_analysts": 45
     },
     "BE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "BNY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+31% / EPS差+nan% (n=25)",
+      "upside": 30.6,
+      "rec_mean": 2.17857,
+      "n_analysts": 25
     },
     "BA": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+43% / EPS差+nan% (n=28)",
+      "upside": 43.1,
+      "rec_mean": 1.44828,
+      "n_analysts": 28
     },
-    "BMY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "BSX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "BNY": {
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+17% / EPS差+nan% (n=15)",
+      "upside": 17.0,
+      "rec_mean": 2.11765,
+      "n_analysts": 15
     },
     "BKNG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+45% / EPS差+nan% (n=35)",
+      "upside": 45.4,
+      "rec_mean": 1.54054,
+      "n_analysts": 35
     },
-    "BR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "BSX": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+10% / EPS差+nan% (n=29)",
+      "upside": 10.1,
+      "rec_mean": 1.96875,
+      "n_analysts": 29
     },
     "AVGO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.3 / 上昇余地+28% / EPS差+nan% (n=47)",
+      "upside": 27.5,
+      "rec_mean": 1.29412,
+      "n_analysts": 47
+    },
+    "BMY": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+14% / EPS差+nan% (n=24)",
+      "upside": 14.4,
+      "rec_mean": 2.5,
+      "n_analysts": 24
+    },
+    "BR": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+11% / EPS差+nan% (n=10)",
+      "upside": 10.7,
+      "rec_mean": 2.36364,
+      "n_analysts": 10
     },
     "BRO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CHRW": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "BXP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+5% / EPS差+nan% (n=17)",
+      "upside": 4.5,
+      "rec_mean": 2.52381,
+      "n_analysts": 17
     },
     "BG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+57% / EPS差+nan% (n=9)",
+      "upside": 56.5,
+      "rec_mean": 1.55556,
+      "n_analysts": 9
     },
-    "BF-B": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CHRW": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+23% / EPS差+nan% (n=23)",
+      "upside": 23.2,
+      "rec_mean": 1.6087,
+      "n_analysts": 23
     },
     "CDNS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.3 / 上昇余地+50% / EPS差+nan% (n=24)",
+      "upside": 50.4,
+      "rec_mean": 1.28,
+      "n_analysts": 24
+    },
+    "BF-B": {
+      "grade": "D",
+      "note": "推奨3.3 / 上昇余地+7% / EPS差+nan% (n=17)",
+      "upside": 7.4,
+      "rec_mean": 3.27778,
+      "n_analysts": 17
+    },
+    "BXP": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+15% / EPS差+nan% (n=20)",
+      "upside": 14.7,
+      "rec_mean": 2.22727,
+      "n_analysts": 20
     },
     "CPT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+9% / EPS差+nan% (n=22)",
+      "upside": 9.2,
+      "rec_mean": 2.54167,
+      "n_analysts": 22
     },
     "COF": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+48% / EPS差+nan% (n=22)",
+      "upside": 48.3,
+      "rec_mean": 1.5,
+      "n_analysts": 22
     },
     "CAH": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CCL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CVNA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CARR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CAT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+6% / EPS差+nan% (n=15)",
+      "upside": 6.5,
+      "rec_mean": 1.52941,
+      "n_analysts": 15
     },
     "CASY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+3% / EPS差+nan% (n=22)",
+      "upside": 2.8,
+      "rec_mean": 1.73913,
+      "n_analysts": 22
     },
-    "CBRE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CARR": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+29% / EPS差+nan% (n=23)",
+      "upside": 29.3,
+      "rec_mean": 2.15385,
+      "n_analysts": 23
+    },
+    "CVNA": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+6% / EPS差+nan% (n=22)",
+      "upside": 5.7,
+      "rec_mean": 2.0,
+      "n_analysts": 22
+    },
+    "CAT": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+35% / EPS差+nan% (n=26)",
+      "upside": 34.9,
+      "rec_mean": 1.93103,
+      "n_analysts": 26
     },
     "CBOE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨2.7 / 上昇余地-2% / EPS差+nan% (n=15)",
+      "upside": -2.0,
+      "rec_mean": 2.72222,
+      "n_analysts": 15
+    },
+    "CBRE": {
+      "grade": "C",
+      "note": "上昇余地+24% / EPS差+nan% (n=12)",
+      "upside": 24.4,
+      "rec_mean": null,
+      "n_analysts": 12
     },
     "CDW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "上昇余地-1% / EPS差+nan% (n=9)",
+      "upside": -1.3,
+      "rec_mean": null,
+      "n_analysts": 9
+    },
+    "CCL": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+20% / EPS差+nan% (n=27)",
+      "upside": 20.1,
+      "rec_mean": 1.63333,
+      "n_analysts": 27
     },
     "COR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+7% / EPS差+nan% (n=12)",
+      "upside": 7.2,
+      "rec_mean": 1.78571,
+      "n_analysts": 12
     },
     "CNC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CNP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+19% / EPS差+nan% (n=18)",
+      "upside": 18.5,
+      "rec_mean": 2.38095,
+      "n_analysts": 18
     },
     "CRL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.6 / 上昇余地-0% / EPS差+nan% (n=15)",
+      "upside": -0.3,
+      "rec_mean": 1.61111,
+      "n_analysts": 15
     },
-    "CHTR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CNP": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+11% / EPS差+nan% (n=19)",
+      "upside": 10.8,
+      "rec_mean": 2.19048,
+      "n_analysts": 19
     },
     "CF": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+19% / EPS差+nan% (n=20)",
+      "upside": 18.7,
+      "rec_mean": 2.81818,
+      "n_analysts": 20
     },
     "SCHW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+24% / EPS差+nan% (n=22)",
+      "upside": 24.2,
+      "rec_mean": 1.79167,
+      "n_analysts": 22
     },
-    "CVX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CIEN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CHD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CHTR": {
+      "grade": "D",
+      "note": "推奨3.0 / 上昇余地-5% / EPS差+nan% (n=17)",
+      "upside": -4.6,
+      "rec_mean": 2.95,
+      "n_analysts": 17
     },
     "LNG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+8% / EPS差+nan% (n=20)",
+      "upside": 8.2,
+      "rec_mean": 1.59091,
+      "n_analysts": 20
     },
-    "CI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CVX": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+13% / EPS差+nan% (n=25)",
+      "upside": 13.3,
+      "rec_mean": 1.66667,
+      "n_analysts": 25
     },
     "CMG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+11% / EPS差+nan% (n=32)",
+      "upside": 10.9,
+      "rec_mean": 1.86111,
+      "n_analysts": 32
+    },
+    "CIEN": {
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+43% / EPS差+nan% (n=21)",
+      "upside": 42.9,
+      "rec_mean": 1.63636,
+      "n_analysts": 21
+    },
+    "CB": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+4% / EPS差+nan% (n=23)",
+      "upside": 3.8,
+      "rec_mean": 2.52,
+      "n_analysts": 23
+    },
+    "CHD": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+5% / EPS差+nan% (n=18)",
+      "upside": 5.0,
+      "rec_mean": 2.35,
+      "n_analysts": 18
+    },
+    "CI": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+30% / EPS差+nan% (n=25)",
+      "upside": 29.5,
+      "rec_mean": 1.75,
+      "n_analysts": 25
     },
     "CINF": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "上昇余地+7% / EPS差+nan% (n=6)",
+      "upside": 7.0,
+      "rec_mean": null,
+      "n_analysts": 6
     },
     "CTAS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CSCO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CME": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CMS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CLX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "KO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CFG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+3% / EPS差+nan% (n=16)",
+      "upside": 2.6,
+      "rec_mean": 2.2,
+      "n_analysts": 16
     },
     "C": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+33% / EPS差+nan% (n=24)",
+      "upside": 33.4,
+      "rec_mean": 1.48,
+      "n_analysts": 24
+    },
+    "CSCO": {
+      "grade": "D",
+      "note": "上昇余地-6% / EPS差+nan% (n=24)",
+      "upside": -6.1,
+      "rec_mean": null,
+      "n_analysts": 24
+    },
+    "CLX": {
+      "grade": "C",
+      "note": "推奨2.9 / 上昇余地+5% / EPS差+nan% (n=16)",
+      "upside": 4.6,
+      "rec_mean": 2.88889,
+      "n_analysts": 16
+    },
+    "CFG": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+36% / EPS差+nan% (n=19)",
+      "upside": 35.7,
+      "rec_mean": 1.45,
+      "n_analysts": 19
+    },
+    "CMS": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+7% / EPS差+nan% (n=13)",
+      "upside": 7.3,
+      "rec_mean": 2.375,
+      "n_analysts": 13
+    },
+    "CME": {
+      "grade": "D",
+      "note": "推奨2.4 / 上昇余地-0% / EPS差+nan% (n=16)",
+      "upside": -0.3,
+      "rec_mean": 2.41176,
+      "n_analysts": 16
+    },
+    "KO": {
+      "grade": "C",
+      "note": "推奨1.8 / 上昇余地+8% / EPS差+nan% (n=25)",
+      "upside": 7.7,
+      "rec_mean": 1.81481,
+      "n_analysts": 25
     },
     "CTSH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+15% / EPS差+nan% (n=27)",
+      "upside": 14.7,
+      "rec_mean": 2.36667,
+      "n_analysts": 27
     },
     "COHR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "FIX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CMCSA": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "上昇余地+51% / EPS差+nan% (n=26)",
+      "upside": 50.9,
+      "rec_mean": null,
+      "n_analysts": 26
     },
     "COIN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ED": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "COP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+79% / EPS差+nan% (n=35)",
+      "upside": 79.0,
+      "rec_mean": 1.84615,
+      "n_analysts": 35
     },
     "CL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+9% / EPS差+nan% (n=20)",
+      "upside": 8.7,
+      "rec_mean": 2.0,
+      "n_analysts": 20
     },
-    "STZ": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CMCSA": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+8% / EPS差+nan% (n=22)",
+      "upside": 7.6,
+      "rec_mean": 2.46154,
+      "n_analysts": 22
     },
-    "CEG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "FIX": {
+      "grade": "B",
+      "note": "上昇余地+41% / EPS差+nan% (n=13)",
+      "upside": 40.9,
+      "rec_mean": null,
+      "n_analysts": 13
     },
-    "CPRT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "ED": {
+      "grade": "D",
+      "note": "推奨3.2 / 上昇余地-2% / EPS差+nan% (n=17)",
+      "upside": -2.0,
+      "rec_mean": 3.21053,
+      "n_analysts": 17
+    },
+    "COP": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+12% / EPS差+nan% (n=29)",
+      "upside": 11.5,
+      "rec_mean": 2.03125,
+      "n_analysts": 29
     },
     "COO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "上昇余地+13% / EPS差+nan% (n=15)",
+      "upside": 12.7,
+      "rec_mean": null,
+      "n_analysts": 15
+    },
+    "STZ": {
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+22% / EPS差+nan% (n=23)",
+      "upside": 22.1,
+      "rec_mean": 2.04,
+      "n_analysts": 23
+    },
+    "CEG": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+23% / EPS差+nan% (n=24)",
+      "upside": 23.4,
+      "rec_mean": 1.76923,
+      "n_analysts": 24
     },
     "GLW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "上昇余地+63% / EPS差+nan% (n=18)",
+      "upside": 62.7,
+      "rec_mean": null,
+      "n_analysts": 18
     },
-    "COST": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CSGP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CPRT": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+15% / EPS差+nan% (n=11)",
+      "upside": 14.5,
+      "rec_mean": 2.15385,
+      "n_analysts": 11
     },
     "CPAY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+11% / EPS差+nan% (n=18)",
+      "upside": 10.8,
+      "rec_mean": 1.63158,
+      "n_analysts": 18
+    },
+    "COST": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+6% / EPS差+nan% (n=36)",
+      "upside": 6.2,
+      "rec_mean": 2.07317,
+      "n_analysts": 36
+    },
+    "CSGP": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+15% / EPS差+nan% (n=21)",
+      "upside": 15.2,
+      "rec_mean": 2.18182,
+      "n_analysts": 21
     },
     "CRH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+39% / EPS差+nan% (n=24)",
+      "upside": 39.4,
+      "rec_mean": 1.3913,
+      "n_analysts": 24
     },
     "CRWD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CSX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DHR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CVS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CMI": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DRI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.6 / 上昇余地-5% / EPS差+nan% (n=50)",
+      "upside": -5.2,
+      "rec_mean": 1.56863,
+      "n_analysts": 50
     },
     "CCI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+6% / EPS差+nan% (n=22)",
+      "upside": 6.4,
+      "rec_mean": 2.17391,
+      "n_analysts": 22
     },
-    "DVA": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "CSX": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+8% / EPS差+nan% (n=23)",
+      "upside": 7.7,
+      "rec_mean": 2.08,
+      "n_analysts": 23
+    },
+    "CMI": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+33% / EPS差+nan% (n=20)",
+      "upside": 32.7,
+      "rec_mean": 1.91304,
+      "n_analysts": 20
+    },
+    "CVS": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+37% / EPS差+nan% (n=26)",
+      "upside": 37.0,
+      "rec_mean": 1.46429,
+      "n_analysts": 26
+    },
+    "DHR": {
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+11% / EPS差+nan% (n=23)",
+      "upside": 11.1,
+      "rec_mean": 1.42308,
+      "n_analysts": 23
+    },
+    "DRI": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+4% / EPS差+nan% (n=26)",
+      "upside": 4.4,
+      "rec_mean": 1.9,
+      "n_analysts": 26
     },
     "DDOG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+32% / EPS差+nan% (n=48)",
+      "upside": 32.1,
+      "rec_mean": 1.40816,
+      "n_analysts": 48
     },
-    "DE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "DVA": {
+      "grade": "B",
+      "note": "推奨2.5 / 上昇余地+36% / EPS差+nan% (n=7)",
+      "upside": 36.0,
+      "rec_mean": 2.5,
+      "n_analysts": 7
     },
     "DECK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+30% / EPS差+nan% (n=23)",
+      "upside": 29.6,
+      "rec_mean": 2.55172,
+      "n_analysts": 23
     },
-    "DAL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DVN": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "DE": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+12% / EPS差+nan% (n=24)",
+      "upside": 12.2,
+      "rec_mean": 1.92,
+      "n_analysts": 24
     },
     "DELL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+32% / EPS差+nan% (n=26)",
+      "upside": 32.1,
+      "rec_mean": 1.83333,
+      "n_analysts": 26
     },
-    "DXCM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "DAL": {
+      "grade": "B",
+      "note": "推奨1.3 / 上昇余地+21% / EPS差+nan% (n=24)",
+      "upside": 20.6,
+      "rec_mean": 1.32,
+      "n_analysts": 24
+    },
+    "DVN": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+32% / EPS差+nan% (n=28)",
+      "upside": 31.7,
+      "rec_mean": 1.37931,
+      "n_analysts": 28
     },
     "FANG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+33% / EPS差+nan% (n=30)",
+      "upside": 32.9,
+      "rec_mean": 1.5625,
+      "n_analysts": 30
     },
     "DLR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+31% / EPS差+nan% (n=33)",
+      "upside": 30.6,
+      "rec_mean": 1.38235,
+      "n_analysts": 33
     },
-    "DOV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DASH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "DXCM": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+18% / EPS差+nan% (n=27)",
+      "upside": 18.4,
+      "rec_mean": 1.5,
+      "n_analysts": 27
     },
     "DG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DLTR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DPZ": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+4% / EPS差+nan% (n=30)",
+      "upside": 4.3,
+      "rec_mean": 2.1875,
+      "n_analysts": 30
     },
     "D": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+7% / EPS差+nan% (n=12)",
+      "upside": 7.0,
+      "rec_mean": 2.5,
+      "n_analysts": 12
+    },
+    "DLTR": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+3% / EPS差+nan% (n=26)",
+      "upside": 2.7,
+      "rec_mean": 2.58621,
+      "n_analysts": 26
+    },
+    "DPZ": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地-4% / EPS差+nan% (n=28)",
+      "upside": -4.5,
+      "rec_mean": 2.22581,
+      "n_analysts": 28
+    },
+    "DASH": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+43% / EPS差+nan% (n=39)",
+      "upside": 43.2,
+      "rec_mean": 1.47619,
+      "n_analysts": 39
+    },
+    "DOV": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+20% / EPS差+nan% (n=20)",
+      "upside": 20.4,
+      "rec_mean": 1.7,
+      "n_analysts": 20
     },
     "DHI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.9 / 上昇余地+15% / EPS差+nan% (n=14)",
+      "upside": 15.4,
+      "rec_mean": 2.85714,
+      "n_analysts": 14
     },
     "DOW": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DUK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+25% / EPS差+nan% (n=18)",
+      "upside": 25.1,
+      "rec_mean": 2.55,
+      "n_analysts": 18
     },
     "DTE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ETN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ECHO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+14% / EPS差+nan% (n=15)",
+      "upside": 13.9,
+      "rec_mean": 1.94444,
+      "n_analysts": 15
     },
     "DD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+16% / EPS差+nan% (n=17)",
+      "upside": 15.9,
+      "rec_mean": 1.66667,
+      "n_analysts": 17
+    },
+    "DUK": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+6% / EPS差+nan% (n=19)",
+      "upside": 5.9,
+      "rec_mean": 2.17391,
+      "n_analysts": 19
+    },
+    "ETN": {
+      "grade": "A",
+      "note": "推奨1.8 / 上昇余地+32% / EPS差+nan% (n=26)",
+      "upside": 31.8,
+      "rec_mean": 1.75,
+      "n_analysts": 26
+    },
+    "ECHO": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+42% / EPS差+nan% (n=11)",
+      "upside": 41.9,
+      "rec_mean": 1.4,
+      "n_analysts": 11
     },
     "EBAY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EIX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.5 / 上昇余地+33% / EPS差+nan% (n=27)",
+      "upside": 33.0,
+      "rec_mean": 2.46875,
+      "n_analysts": 27
     },
     "ECL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+14% / EPS差+nan% (n=21)",
+      "upside": 14.2,
+      "rec_mean": 1.41667,
+      "n_analysts": 21
+    },
+    "EIX": {
+      "grade": "D",
+      "note": "推奨3.2 / 上昇余地-1% / EPS差+nan% (n=14)",
+      "upside": -0.7,
+      "rec_mean": 3.1875,
+      "n_analysts": 14
+    },
+    "EW": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+14% / EPS差+nan% (n=28)",
+      "upside": 13.9,
+      "rec_mean": 1.48387,
+      "n_analysts": 28
     },
     "ELV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EME": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+23% / EPS差+nan% (n=21)",
+      "upside": 23.0,
+      "rec_mean": 1.68182,
+      "n_analysts": 21
     },
     "EMR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+12% / EPS差+nan% (n=27)",
+      "upside": 11.9,
+      "rec_mean": 2.03333,
+      "n_analysts": 27
     },
-    "EOG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "EME": {
+      "grade": "C",
+      "note": "上昇余地+25% / EPS差+nan% (n=10)",
+      "upside": 25.4,
+      "rec_mean": null,
+      "n_analysts": 10
     },
     "ETR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+16% / EPS差+nan% (n=21)",
+      "upside": 16.4,
+      "rec_mean": 1.70833,
+      "n_analysts": 21
     },
-    "EFX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "EOG": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+10% / EPS差+nan% (n=30)",
+      "upside": 10.4,
+      "rec_mean": 2.42424,
+      "n_analysts": 30
     },
     "EQT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+38% / EPS差+nan% (n=24)",
+      "upside": 38.0,
+      "rec_mean": 1.625,
+      "n_analysts": 24
     },
     "EQIX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "上昇余地+16% / EPS差+nan% (n=32)",
+      "upside": 15.6,
+      "rec_mean": null,
+      "n_analysts": 32
     },
-    "EVRG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ESS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "EFX": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+21% / EPS差+nan% (n=20)",
+      "upside": 21.2,
+      "rec_mean": 1.75,
+      "n_analysts": 20
     },
     "ERIE": {
       "grade": null,
       "note": "カバレッジ不足"
     },
+    "ESS": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+7% / EPS差+nan% (n=25)",
+      "upside": 7.4,
+      "rec_mean": 2.57692,
+      "n_analysts": 25
+    },
+    "EG": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+9% / EPS差+nan% (n=16)",
+      "upside": 8.6,
+      "rec_mean": 2.47059,
+      "n_analysts": 16
+    },
+    "EVRG": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+11% / EPS差+nan% (n=14)",
+      "upside": 11.2,
+      "rec_mean": 1.75,
+      "n_analysts": 14
+    },
+    "EL": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+16% / EPS差+nan% (n=29)",
+      "upside": 16.4,
+      "rec_mean": 2.22581,
+      "n_analysts": 29
+    },
     "P": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ES": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EXR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EXPD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "XOM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+9% / EPS差+nan% (n=18)",
+      "upside": 9.2,
+      "rec_mean": 1.57895,
+      "n_analysts": 18
     },
     "EXC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "EXE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+10% / EPS差+nan% (n=17)",
+      "upside": 9.7,
+      "rec_mean": 2.81818,
+      "n_analysts": 17
     },
     "EXPE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.3 / 上昇余地+41% / EPS差+nan% (n=35)",
+      "upside": 41.1,
+      "rec_mean": 2.26316,
+      "n_analysts": 35
     },
-    "FFIV": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "ES": {
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+6% / EPS差+nan% (n=15)",
+      "upside": 5.9,
+      "rec_mean": 2.77778,
+      "n_analysts": 15
     },
-    "FICO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "EXE": {
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+40% / EPS差+nan% (n=30)",
+      "upside": 39.5,
+      "rec_mean": 1.66667,
+      "n_analysts": 30
+    },
+    "EXPD": {
+      "grade": "C",
+      "note": "上昇余地+1% / EPS差+nan% (n=16)",
+      "upside": 1.3,
+      "rec_mean": null,
+      "n_analysts": 16
+    },
+    "XOM": {
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+13% / EPS差+nan% (n=23)",
+      "upside": 13.3,
+      "rec_mean": 2.33333,
+      "n_analysts": 23
+    },
+    "EXR": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+7% / EPS差+nan% (n=20)",
+      "upside": 7.4,
+      "rec_mean": 2.19048,
+      "n_analysts": 20
     },
     "FDS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨3.2 / 上昇余地+2% / EPS差+nan% (n=17)",
+      "upside": 2.0,
+      "rec_mean": 3.21053,
+      "n_analysts": 17
     },
-    "FDXF": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "FFIV": {
+      "grade": "D",
+      "note": "上昇余地-6% / EPS差+nan% (n=9)",
+      "upside": -5.6,
+      "rec_mean": null,
+      "n_analysts": 9
     },
     "FAST": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨2.9 / 上昇余地-1% / EPS差+nan% (n=13)",
+      "upside": -0.9,
+      "rec_mean": 2.94444,
+      "n_analysts": 13
     },
     "FRT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+17% / EPS差+nan% (n=19)",
+      "upside": 16.7,
+      "rec_mean": 1.89474,
+      "n_analysts": 19
+    },
+    "FICO": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+29% / EPS差+nan% (n=19)",
+      "upside": 28.9,
+      "rec_mean": 2.47619,
+      "n_analysts": 19
     },
     "FDX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+15% / EPS差+11% (n=26)",
+      "upside": 14.9,
+      "rec_mean": 1.72414,
+      "n_analysts": 26
+    },
+    "FDXF": {
+      "grade": "A",
+      "note": "推奨1.9 / 上昇余地+19% / EPS差+7% (n=16)",
+      "upside": 19.0,
+      "rec_mean": 1.9375,
+      "n_analysts": 16
     },
     "FERG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "FIS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "FSLR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "FITB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "FTNT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+22% / EPS差+nan% (n=22)",
+      "upside": 22.2,
+      "rec_mean": 1.79167,
+      "n_analysts": 22
     },
     "FISV": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.8 / 上昇余地+34% / EPS差+nan% (n=29)",
+      "upside": 33.6,
+      "rec_mean": 2.78049,
+      "n_analysts": 29
     },
-    "FE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "FSLR": {
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+63% / EPS差+nan% (n=30)",
+      "upside": 63.5,
+      "rec_mean": 1.72222,
+      "n_analysts": 30
     },
     "FLEX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "上昇余地+66% / EPS差+nan% (n=11)",
+      "upside": 65.7,
+      "rec_mean": null,
+      "n_analysts": 11
+    },
+    "FIS": {
+      "grade": "B",
+      "note": "推奨2.7 / 上昇余地+40% / EPS差+nan% (n=23)",
+      "upside": 40.5,
+      "rec_mean": 2.67742,
+      "n_analysts": 23
+    },
+    "FE": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+14% / EPS差+nan% (n=14)",
+      "upside": 13.9,
+      "rec_mean": 2.0,
+      "n_analysts": 14
+    },
+    "FITB": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+29% / EPS差+nan% (n=22)",
+      "upside": 28.6,
+      "rec_mean": 1.52174,
+      "n_analysts": 22
     },
     "F": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+21% / EPS差+nan% (n=19)",
+      "upside": 20.8,
+      "rec_mean": 2.2381,
+      "n_analysts": 19
+    },
+    "FTNT": {
+      "grade": "D",
+      "note": "推奨2.9 / 上昇余地-28% / EPS差+nan% (n=37)",
+      "upside": -28.1,
+      "rec_mean": 2.88636,
+      "n_analysts": 37
     },
     "FTV": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+6% / EPS差+nan% (n=14)",
+      "upside": 5.8,
+      "rec_mean": 2.75,
+      "n_analysts": 14
     },
     "FOXA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "FCX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+10% / EPS差+nan% (n=21)",
+      "upside": 9.8,
+      "rec_mean": 1.68182,
+      "n_analysts": 21
     },
     "FOX": {
       "grade": null,
       "note": "カバレッジ不足"
     },
-    "GE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
     "GRMN": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+4% / EPS差+nan% (n=8)",
+      "upside": 4.5,
+      "rec_mean": 2.44444,
+      "n_analysts": 8
     },
-    "BEN": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "FCX": {
+      "grade": "A",
+      "note": "推奨1.8 / 上昇余地+47% / EPS差+nan% (n=22)",
+      "upside": 47.3,
+      "rec_mean": 1.78261,
+      "n_analysts": 22
     },
     "IT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+11% / EPS差+nan% (n=13)",
+      "upside": 11.4,
+      "rec_mean": 3.0,
+      "n_analysts": 13
+    },
+    "BEN": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+21% / EPS差+nan% (n=14)",
+      "upside": 20.9,
+      "rec_mean": 2.64286,
+      "n_analysts": 14
+    },
+    "GE": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+8% / EPS差+nan% (n=22)",
+      "upside": 7.9,
+      "rec_mean": 1.5,
+      "n_analysts": 22
     },
     "GEHC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GEV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GEN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GNRC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+14% / EPS差+nan% (n=23)",
+      "upside": 13.6,
+      "rec_mean": 2.0,
+      "n_analysts": 23
     },
     "GD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+8% / EPS差+nan% (n=22)",
+      "upside": 7.9,
+      "rec_mean": 2.24,
+      "n_analysts": 22
     },
-    "GILD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "GEV": {
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+36% / EPS差+nan% (n=33)",
+      "upside": 36.0,
+      "rec_mean": 1.56757,
+      "n_analysts": 33
     },
-    "GPC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "GEN": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地-3% / EPS差+nan% (n=10)",
+      "upside": -3.0,
+      "rec_mean": 2.18182,
+      "n_analysts": 10
     },
     "GIS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+12% / EPS差+nan% (n=18)",
+      "upside": 11.7,
+      "rec_mean": 3.0,
+      "n_analysts": 18
+    },
+    "GNRC": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+22% / EPS差+nan% (n=18)",
+      "upside": 21.7,
+      "rec_mean": 1.63636,
+      "n_analysts": 18
+    },
+    "GM": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+14% / EPS差+nan% (n=24)",
+      "upside": 14.0,
+      "rec_mean": 1.52,
+      "n_analysts": 24
+    },
+    "GPC": {
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+17% / EPS差+nan% (n=10)",
+      "upside": 17.0,
+      "rec_mean": 2.33333,
+      "n_analysts": 10
+    },
+    "GILD": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+8% / EPS差+nan% (n=26)",
+      "upside": 8.5,
+      "rec_mean": 1.68966,
+      "n_analysts": 26
     },
     "GL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GPN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+30% / EPS差+nan% (n=11)",
+      "upside": 30.4,
+      "rec_mean": 2.0,
+      "n_analysts": 11
     },
     "HAL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+38% / EPS差+nan% (n=25)",
+      "upside": 37.5,
+      "rec_mean": 1.71429,
+      "n_analysts": 25
     },
-    "GDDY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "GS": {
+      "grade": "B",
+      "note": "推奨2.3 / 上昇余地+26% / EPS差+nan% (n=21)",
+      "upside": 25.8,
+      "rec_mean": 2.26923,
+      "n_analysts": 21
+    },
+    "GPN": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+26% / EPS差+nan% (n=34)",
+      "upside": 25.5,
+      "rec_mean": 2.18421,
+      "n_analysts": 34
     },
     "HAS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+24% / EPS差+nan% (n=12)",
+      "upside": 23.5,
+      "rec_mean": 1.57143,
+      "n_analysts": 12
+    },
+    "GDDY": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+11% / EPS差+nan% (n=16)",
+      "upside": 11.3,
+      "rec_mean": 2.44444,
+      "n_analysts": 16
     },
     "HIG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+12% / EPS差+nan% (n=21)",
+      "upside": 12.3,
+      "rec_mean": 2.5,
+      "n_analysts": 21
     },
     "HCA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HPE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HSIC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HONA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HON": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HSY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HLT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地-5% / EPS差+nan% (n=22)",
+      "upside": -4.5,
+      "rec_mean": 2.15385,
+      "n_analysts": 22
     },
     "DOC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+9% / EPS差+nan% (n=19)",
+      "upside": 9.5,
+      "rec_mean": 2.40909,
+      "n_analysts": 19
+    },
+    "HSY": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+3% / EPS差+nan% (n=22)",
+      "upside": 3.3,
+      "rec_mean": 2.625,
+      "n_analysts": 22
+    },
+    "HSIC": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+15% / EPS差+nan% (n=15)",
+      "upside": 14.6,
+      "rec_mean": 2.375,
+      "n_analysts": 15
+    },
+    "HONA": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+12% / EPS差+nan% (n=16)",
+      "upside": 11.8,
+      "rec_mean": 2.55556,
+      "n_analysts": 16
+    },
+    "HON": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+10% / EPS差+nan% (n=23)",
+      "upside": 9.5,
+      "rec_mean": 2.08333,
+      "n_analysts": 23
+    },
+    "HD": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+16% / EPS差+nan% (n=32)",
+      "upside": 15.8,
+      "rec_mean": 1.88889,
+      "n_analysts": 32
+    },
+    "HLT": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+6% / EPS差+nan% (n=27)",
+      "upside": 6.2,
+      "rec_mean": 1.89655,
+      "n_analysts": 27
+    },
+    "HPE": {
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+29% / EPS差+nan% (n=21)",
+      "upside": 29.1,
+      "rec_mean": 2.0,
+      "n_analysts": 21
     },
     "HRL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HPQ": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HII": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HBAN": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+14% / EPS差+nan% (n=8)",
+      "upside": 14.2,
+      "rec_mean": 3.0,
+      "n_analysts": 8
     },
     "HST": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HUBB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HUM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+12% / EPS差+nan% (n=20)",
+      "upside": 12.1,
+      "rec_mean": 1.90476,
+      "n_analysts": 20
     },
     "HWM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.3 / 上昇余地+21% / EPS差+nan% (n=21)",
+      "upside": 20.7,
+      "rec_mean": 1.27273,
+      "n_analysts": 21
+    },
+    "HUM": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+20% / EPS差+nan% (n=25)",
+      "upside": 19.9,
+      "rec_mean": 1.61538,
+      "n_analysts": 25
+    },
+    "HUBB": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+18% / EPS差+nan% (n=13)",
+      "upside": 18.5,
+      "rec_mean": 1.93333,
+      "n_analysts": 13
+    },
+    "HBAN": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+36% / EPS差+nan% (n=19)",
+      "upside": 36.3,
+      "rec_mean": 1.81818,
+      "n_analysts": 19
+    },
+    "HPQ": {
+      "grade": "D",
+      "note": "上昇余地-13% / EPS差+nan% (n=17)",
+      "upside": -13.0,
+      "rec_mean": null,
+      "n_analysts": 17
+    },
+    "HII": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+11% / EPS差+nan% (n=12)",
+      "upside": 11.1,
+      "rec_mean": 2.08333,
+      "n_analysts": 12
     },
     "IBM": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ILMN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PODD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "IEX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ITW": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "IR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "IDXX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地-3% / EPS差+nan% (n=24)",
+      "upside": -3.2,
+      "rec_mean": 2.23077,
+      "n_analysts": 24
     },
     "INCY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+19% / EPS差+nan% (n=25)",
+      "upside": 19.4,
+      "rec_mean": 2.2069,
+      "n_analysts": 25
+    },
+    "IEX": {
+      "grade": "C",
+      "note": "推奨1.8 / 上昇余地+14% / EPS差+nan% (n=15)",
+      "upside": 14.3,
+      "rec_mean": 1.8125,
+      "n_analysts": 15
+    },
+    "ILMN": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+6% / EPS差+nan% (n=21)",
+      "upside": 6.0,
+      "rec_mean": 2.5,
+      "n_analysts": 21
+    },
+    "PODD": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+21% / EPS差+nan% (n=25)",
+      "upside": 20.5,
+      "rec_mean": 2.39286,
+      "n_analysts": 25
+    },
+    "ITW": {
+      "grade": "D",
+      "note": "推奨3.4 / 上昇余地+4% / EPS差+nan% (n=14)",
+      "upside": 4.0,
+      "rec_mean": 3.375,
+      "n_analysts": 14
+    },
+    "IDXX": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地-0% / EPS差+nan% (n=12)",
+      "upside": -0.2,
+      "rec_mean": 2.21429,
+      "n_analysts": 12
+    },
+    "IR": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+16% / EPS差+nan% (n=15)",
+      "upside": 16.0,
+      "rec_mean": 1.73333,
+      "n_analysts": 15
     },
     "INTC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.5 / 上昇余地+53% / EPS差+nan% (n=42)",
+      "upside": 53.5,
+      "rec_mean": 2.5,
+      "n_analysts": 42
     },
     "IBKR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+26% / EPS差+nan% (n=16)",
+      "upside": 26.2,
+      "rec_mean": 1.70588,
+      "n_analysts": 16
     },
     "ICE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+12% / EPS差+nan% (n=15)",
+      "upside": 11.6,
+      "rec_mean": 1.875,
+      "n_analysts": 15
     },
     "IFF": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "IVZ": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ISRG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+25% / EPS差+nan% (n=17)",
+      "upside": 25.5,
+      "rec_mean": 1.9,
+      "n_analysts": 17
     },
     "INTU": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+29% / EPS差+nan% (n=32)",
+      "upside": 28.9,
+      "rec_mean": 2.14286,
+      "n_analysts": 32
+    },
+    "ISRG": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+14% / EPS差+nan% (n=32)",
+      "upside": 13.7,
+      "rec_mean": 1.72222,
+      "n_analysts": 32
+    },
+    "IVZ": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+26% / EPS差+nan% (n=15)",
+      "upside": 26.3,
+      "rec_mean": 2.25,
+      "n_analysts": 15
     },
     "IP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+24% / EPS差+nan% (n=12)",
+      "upside": 23.8,
+      "rec_mean": 1.69231,
+      "n_analysts": 12
     },
     "INVH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+19% / EPS差+nan% (n=23)",
+      "upside": 19.0,
+      "rec_mean": 2.04,
+      "n_analysts": 23
     },
     "IQV": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+14% / EPS差+nan% (n=20)",
+      "upside": 13.7,
+      "rec_mean": 1.43478,
+      "n_analysts": 20
     },
     "IRM": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "JBHT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "上昇余地+20% / EPS差+nan% (n=12)",
+      "upside": 19.9,
+      "rec_mean": null,
+      "n_analysts": 12
     },
     "JBL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+37% / EPS差+nan% (n=9)",
+      "upside": 36.5,
+      "rec_mean": 1.6,
+      "n_analysts": 9
     },
     "JNJ": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "JCI": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "J": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+11% / EPS差+nan% (n=22)",
+      "upside": 10.8,
+      "rec_mean": 1.95652,
+      "n_analysts": 22
     },
     "JKHY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "上昇余地+28% / EPS差+nan% (n=19)",
+      "upside": 28.4,
+      "rec_mean": null,
+      "n_analysts": 19
     },
-    "JPM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "JBHT": {
+      "grade": "C",
+      "note": "上昇余地+24% / EPS差+nan% (n=23)",
+      "upside": 23.7,
+      "rec_mean": null,
+      "n_analysts": 23
+    },
+    "J": {
+      "grade": "C",
+      "note": "上昇余地+21% / EPS差+nan% (n=15)",
+      "upside": 20.5,
+      "rec_mean": null,
+      "n_analysts": 15
+    },
+    "JCI": {
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+19% / EPS差+nan% (n=21)",
+      "upside": 19.1,
+      "rec_mean": 1.95652,
+      "n_analysts": 21
     },
     "KDP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+18% / EPS差+nan% (n=21)",
+      "upside": 17.5,
+      "rec_mean": 1.86364,
+      "n_analysts": 21
     },
     "KEYS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "KEY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "KMI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+28% / EPS差+nan% (n=12)",
+      "upside": 27.7,
+      "rec_mean": 1.58333,
+      "n_analysts": 12
     },
     "KMB": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+18% / EPS差+nan% (n=17)",
+      "upside": 18.3,
+      "rec_mean": 2.5,
+      "n_analysts": 17
+    },
+    "JPM": {
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+20% / EPS差+nan% (n=24)",
+      "upside": 20.0,
+      "rec_mean": 2.0,
+      "n_analysts": 24
     },
     "KIM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+11% / EPS差+nan% (n=22)",
+      "upside": 10.8,
+      "rec_mean": 2.41667,
+      "n_analysts": 22
+    },
+    "KEY": {
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+36% / EPS差+nan% (n=20)",
+      "upside": 35.7,
+      "rec_mean": 2.0,
+      "n_analysts": 20
+    },
+    "KMI": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+10% / EPS差+nan% (n=22)",
+      "upside": 10.0,
+      "rec_mean": 2.04,
+      "n_analysts": 22
     },
     "KKR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+32% / EPS差+nan% (n=22)",
+      "upside": 32.3,
+      "rec_mean": 1.625,
+      "n_analysts": 22
     },
     "KLAC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "KR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "KHC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "LDOS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "LRCX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.8 / 上昇余地+51% / EPS差+nan% (n=26)",
+      "upside": 50.6,
+      "rec_mean": 1.75862,
+      "n_analysts": 26
     },
     "LH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+5% / EPS差+nan% (n=17)",
+      "upside": 5.0,
+      "rec_mean": 1.55556,
+      "n_analysts": 17
     },
-    "LVS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "KHC": {
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+5% / EPS差+nan% (n=18)",
+      "upside": 4.9,
+      "rec_mean": 3.05,
+      "n_analysts": 18
     },
     "LHX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+17% / EPS差+nan% (n=21)",
+      "upside": 17.2,
+      "rec_mean": 1.91304,
+      "n_analysts": 21
+    },
+    "KR": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+7% / EPS差+nan% (n=23)",
+      "upside": 7.5,
+      "rec_mean": 1.96,
+      "n_analysts": 23
+    },
+    "LRCX": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+86% / EPS差+nan% (n=30)",
+      "upside": 86.1,
+      "rec_mean": 1.38235,
+      "n_analysts": 30
+    },
+    "LDOS": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+9% / EPS差+nan% (n=16)",
+      "upside": 8.9,
+      "rec_mean": 2.44444,
+      "n_analysts": 16
+    },
+    "LVS": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+28% / EPS差+nan% (n=19)",
+      "upside": 28.3,
+      "rec_mean": 1.90476,
+      "n_analysts": 19
     },
     "LEN": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨3.5 / 上昇余地+4% / EPS差+nan% (n=15)",
+      "upside": 4.3,
+      "rec_mean": 3.52381,
+      "n_analysts": 15
     },
     "LII": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.8 / 上昇余地+10% / EPS差+nan% (n=13)",
+      "upside": 9.6,
+      "rec_mean": 2.83333,
+      "n_analysts": 13
+    },
+    "LLY": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+14% / EPS差+nan% (n=30)",
+      "upside": 14.3,
+      "rec_mean": 1.625,
+      "n_analysts": 30
+    },
+    "LIN": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+10% / EPS差+nan% (n=27)",
+      "upside": 10.4,
+      "rec_mean": 1.62069,
+      "n_analysts": 27
     },
     "LMT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+5% / EPS差+nan% (n=24)",
+      "upside": 4.9,
+      "rec_mean": 2.11538,
+      "n_analysts": 24
     },
-    "LOW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "LYV": {
+      "grade": "C",
+      "note": "上昇余地+6% / EPS差+nan% (n=24)",
+      "upside": 5.8,
+      "rec_mean": null,
+      "n_analysts": 24
     },
     "L": {
       "grade": null,
       "note": "カバレッジ不足"
     },
-    "LYV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "LIN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "LLY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "LOW": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+16% / EPS差+nan% (n=33)",
+      "upside": 16.0,
+      "rec_mean": 1.94286,
+      "n_analysts": 33
     },
     "LULU": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨3.2 / 上昇余地-3% / EPS差+nan% (n=28)",
+      "upside": -2.9,
+      "rec_mean": 3.25,
+      "n_analysts": 28
     },
     "LITE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MTB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MRSH": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MAR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+66% / EPS差+nan% (n=25)",
+      "upside": 65.5,
+      "rec_mean": 1.52,
+      "n_analysts": 25
     },
     "LYB": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.9 / 上昇余地+39% / EPS差+nan% (n=18)",
+      "upside": 39.4,
+      "rec_mean": 2.85,
+      "n_analysts": 18
+    },
+    "MTB": {
+      "grade": "C",
+      "note": "推奨2.7 / 上昇余地+27% / EPS差+nan% (n=21)",
+      "upside": 27.4,
+      "rec_mean": 2.68182,
+      "n_analysts": 21
     },
     "MPC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+12% / EPS差+nan% (n=18)",
+      "upside": 11.7,
+      "rec_mean": 2.47368,
+      "n_analysts": 18
+    },
+    "MAR": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+5% / EPS差+nan% (n=26)",
+      "upside": 4.9,
+      "rec_mean": 2.24138,
+      "n_analysts": 26
     },
     "MRVL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "上昇余地+61% / EPS差+nan% (n=38)",
+      "upside": 61.3,
+      "rec_mean": null,
+      "n_analysts": 38
     },
     "MLM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+13% / EPS差+nan% (n=24)",
+      "upside": 13.0,
+      "rec_mean": 1.79167,
+      "n_analysts": 24
+    },
+    "MRSH": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+2% / EPS差+nan% (n=21)",
+      "upside": 1.8,
+      "rec_mean": 2.3913,
+      "n_analysts": 21
     },
     "MAS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MRK": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MCD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "META": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+9% / EPS差+nan% (n=19)",
+      "upside": 8.7,
+      "rec_mean": 2.59091,
+      "n_analysts": 19
     },
     "MA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MDT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MCK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+9% / EPS差+nan% (n=40)",
+      "upside": 8.6,
+      "rec_mean": 1.46512,
+      "n_analysts": 40
     },
     "MKC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+16% / EPS差+nan% (n=16)",
+      "upside": 15.9,
+      "rec_mean": 2.35294,
+      "n_analysts": 16
+    },
+    "MCD": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+3% / EPS差+nan% (n=30)",
+      "upside": 3.5,
+      "rec_mean": 2.17143,
+      "n_analysts": 30
+    },
+    "MCK": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+6% / EPS差+nan% (n=14)",
+      "upside": 6.3,
+      "rec_mean": 1.5625,
+      "n_analysts": 14
+    },
+    "MDT": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+16% / EPS差+nan% (n=28)",
+      "upside": 16.1,
+      "rec_mean": 1.74194,
+      "n_analysts": 28
+    },
+    "META": {
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+19% / EPS差+nan% (n=59)",
+      "upside": 19.2,
+      "rec_mean": 1.39683,
+      "n_analysts": 59
+    },
+    "MRK": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+18% / EPS差+nan% (n=26)",
+      "upside": 17.6,
+      "rec_mean": 1.82143,
+      "n_analysts": 26
     },
     "MET": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MTD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MCHP": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MSFT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MAA": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+20% / EPS差+nan% (n=17)",
+      "upside": 20.1,
+      "rec_mean": 1.78947,
+      "n_analysts": 17
     },
     "MGM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+15% / EPS差+nan% (n=19)",
+      "upside": 14.9,
+      "rec_mean": 2.30435,
+      "n_analysts": 19
+    },
+    "MTD": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+7% / EPS差+nan% (n=14)",
+      "upside": 6.7,
+      "rec_mean": 2.4,
+      "n_analysts": 14
+    },
+    "MCHP": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+28% / EPS差+nan% (n=25)",
+      "upside": 28.2,
+      "rec_mean": 1.5,
+      "n_analysts": 25
+    },
+    "MSFT": {
+      "grade": "A",
+      "note": "推奨1.3 / 上昇余地+37% / EPS差+nan% (n=54)",
+      "upside": 37.5,
+      "rec_mean": 1.34483,
+      "n_analysts": 54
+    },
+    "MAA": {
+      "grade": "C",
+      "note": "推奨2.7 / 上昇余地+8% / EPS差+nan% (n=25)",
+      "upside": 7.9,
+      "rec_mean": 2.69231,
+      "n_analysts": 25
     },
     "MU": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MRNA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MNST": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MPWR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MCO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+84% / EPS差+nan% (n=46)",
+      "upside": 84.4,
+      "rec_mean": 1.42857,
+      "n_analysts": 46
     },
     "MDLZ": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+13% / EPS差+nan% (n=23)",
+      "upside": 13.4,
+      "rec_mean": 1.79167,
+      "n_analysts": 23
     },
-    "MSI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "MPWR": {
+      "grade": "B",
+      "note": "上昇余地+30% / EPS差+nan% (n=14)",
+      "upside": 30.3,
+      "rec_mean": null,
+      "n_analysts": 14
+    },
+    "MRNA": {
+      "grade": "D",
+      "note": "推奨3.0 / 上昇余地-35% / EPS差+nan% (n=19)",
+      "upside": -34.6,
+      "rec_mean": 3.0,
+      "n_analysts": 19
+    },
+    "MNST": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+15% / EPS差+nan% (n=25)",
+      "upside": 14.8,
+      "rec_mean": 1.88889,
+      "n_analysts": 25
+    },
+    "MCO": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+16% / EPS差+nan% (n=22)",
+      "upside": 15.9,
+      "rec_mean": 1.68,
+      "n_analysts": 22
+    },
+    "MS": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+27% / EPS差+nan% (n=22)",
+      "upside": 27.1,
+      "rec_mean": 2.23077,
+      "n_analysts": 22
     },
     "MSCI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+8% / EPS差+nan% (n=18)",
+      "upside": 7.8,
+      "rec_mean": 1.47368,
+      "n_analysts": 18
     },
-    "NDAQ": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "MSI": {
+      "grade": "D",
+      "note": "上昇余地-2% / EPS差+nan% (n=10)",
+      "upside": -1.7,
+      "rec_mean": null,
+      "n_analysts": 10
     },
     "NTAP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "D",
+      "note": "推奨2.4 / 上昇余地-0% / EPS差+nan% (n=15)",
+      "upside": -0.1,
+      "rec_mean": 2.42105,
+      "n_analysts": 15
+    },
+    "NDAQ": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+6% / EPS差+nan% (n=16)",
+      "upside": 5.7,
+      "rec_mean": 1.77778,
+      "n_analysts": 16
     },
     "NEM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+26% / EPS差+nan% (n=14)",
+      "upside": 26.0,
+      "rec_mean": 1.6,
+      "n_analysts": 14
     },
     "NFLX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+34% / EPS差+nan% (n=44)",
+      "upside": 33.7,
+      "rec_mean": 1.96154,
+      "n_analysts": 44
+    },
+    "NWSA": {
+      "grade": "B",
+      "note": "上昇余地+38% / EPS差+nan% (n=9)",
+      "upside": 37.9,
+      "rec_mean": null,
+      "n_analysts": 9
     },
     "NEE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+14% / EPS差+nan% (n=19)",
+      "upside": 14.3,
+      "rec_mean": 1.90909,
+      "n_analysts": 19
     },
     "NWS": {
       "grade": null,
       "note": "カバレッジ不足"
     },
-    "NWSA": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "NKE": {
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+9% / EPS差+nan% (n=38)",
+      "upside": 9.0,
+      "rec_mean": 2.97727,
+      "n_analysts": 38
     },
     "NI": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NKE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NDSN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NRG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+13% / EPS差+nan% (n=16)",
+      "upside": 13.1,
+      "rec_mean": 1.64706,
+      "n_analysts": 16
     },
     "NSC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+8% / EPS差+nan% (n=18)",
+      "upside": 7.6,
+      "rec_mean": 2.57143,
+      "n_analysts": 18
     },
-    "NUE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NOC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NVDA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NCLH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "NDSN": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+10% / EPS差+nan% (n=8)",
+      "upside": 10.2,
+      "rec_mean": 1.875,
+      "n_analysts": 8
     },
     "NTRS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.9 / 上昇余地+16% / EPS差+nan% (n=14)",
+      "upside": 15.8,
+      "rec_mean": 2.9375,
+      "n_analysts": 14
+    },
+    "NOC": {
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+8% / EPS差+nan% (n=25)",
+      "upside": 7.7,
+      "rec_mean": 1.88889,
+      "n_analysts": 25
+    },
+    "NRG": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+43% / EPS差+nan% (n=17)",
+      "upside": 43.4,
+      "rec_mean": 1.47059,
+      "n_analysts": 17
+    },
+    "NCLH": {
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+10% / EPS差+nan% (n=24)",
+      "upside": 9.7,
+      "rec_mean": 2.30769,
+      "n_analysts": 24
+    },
+    "NUE": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+10% / EPS差+nan% (n=16)",
+      "upside": 10.1,
+      "rec_mean": 1.47059,
+      "n_analysts": 16
+    },
+    "NVDA": {
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+70% / EPS差+nan% (n=59)",
+      "upside": 69.7,
+      "rec_mean": 1.66154,
+      "n_analysts": 59
     },
     "NVR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "OXY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "OKTA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "OMC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ORLY": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.4 / 上昇余地+32% / EPS差+nan% (n=6)",
+      "upside": 32.4,
+      "rec_mean": 3.42857,
+      "n_analysts": 6
     },
     "NXPI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+13% / EPS差+nan% (n=29)",
+      "upside": 13.1,
+      "rec_mean": 1.93333,
+      "n_analysts": 29
+    },
+    "ORLY": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+19% / EPS差+nan% (n=27)",
+      "upside": 18.5,
+      "rec_mean": 1.56667,
+      "n_analysts": 27
+    },
+    "OXY": {
+      "grade": "B",
+      "note": "推奨2.3 / 上昇余地+32% / EPS差+nan% (n=28)",
+      "upside": 31.6,
+      "rec_mean": 2.27586,
+      "n_analysts": 28
+    },
+    "OKTA": {
+      "grade": "C",
+      "note": "推奨1.6 / 上昇余地-10% / EPS差+nan% (n=42)",
+      "upside": -10.4,
+      "rec_mean": 1.62791,
+      "n_analysts": 42
     },
     "ODFL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "上昇余地+24% / EPS差+nan% (n=21)",
+      "upside": 24.1,
+      "rec_mean": null,
+      "n_analysts": 21
+    },
+    "OMC": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+14% / EPS差+nan% (n=11)",
+      "upside": 13.9,
+      "rec_mean": 2.16667,
+      "n_analysts": 11
     },
     "ON": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ORCL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PKG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PLTR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+41% / EPS差+nan% (n=25)",
+      "upside": 40.5,
+      "rec_mean": 2.10345,
+      "n_analysts": 25
     },
     "OTIS": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+25% / EPS差+nan% (n=13)",
+      "upside": 24.8,
+      "rec_mean": 2.33333,
+      "n_analysts": 13
     },
-    "PANW": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PH": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "ORCL": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+80% / EPS差+nan% (n=41)",
+      "upside": 80.1,
+      "rec_mean": 1.48837,
+      "n_analysts": 41
     },
     "OKE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+7% / EPS差+nan% (n=21)",
+      "upside": 7.1,
+      "rec_mean": 2.34783,
+      "n_analysts": 21
     },
     "PCAR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+19% / EPS差+nan% (n=16)",
+      "upside": 18.7,
+      "rec_mean": 2.0,
+      "n_analysts": 16
     },
-    "PYPL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PKG": {
+      "grade": "B",
+      "note": "推奨1.9 / 上昇余地+21% / EPS差+nan% (n=10)",
+      "upside": 20.8,
+      "rec_mean": 1.90909,
+      "n_analysts": 10
     },
-    "PNR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PANW": {
+      "grade": "C",
+      "note": "推奨1.6 / 上昇余地-16% / EPS差+nan% (n=53)",
+      "upside": -16.5,
+      "rec_mean": 1.64912,
+      "n_analysts": 53
+    },
+    "PLTR": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+6% / EPS差+nan% (n=33)",
+      "upside": 5.6,
+      "rec_mean": 1.73684,
+      "n_analysts": 33
+    },
+    "PH": {
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+20% / EPS差+nan% (n=25)",
+      "upside": 19.9,
+      "rec_mean": 1.6,
+      "n_analysts": 25
     },
     "PAYX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.9 / 上昇余地+4% / EPS差+nan% (n=16)",
+      "upside": 3.7,
+      "rec_mean": 2.90476,
+      "n_analysts": 16
     },
-    "PCG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PYPL": {
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+2% / EPS差+nan% (n=35)",
+      "upside": 2.0,
+      "rec_mean": 3.02222,
+      "n_analysts": 35
     },
-    "PSX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PM": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PFE": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PNR": {
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+16% / EPS差+nan% (n=15)",
+      "upside": 16.5,
+      "rec_mean": 2.05882,
+      "n_analysts": 15
     },
     "PEP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.9 / 上昇余地+2% / EPS差+nan% (n=22)",
+      "upside": 2.0,
+      "rec_mean": 2.88462,
+      "n_analysts": 22
     },
-    "PNW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PCG": {
+      "grade": "B",
+      "note": "推奨2.1 / 上昇余地+24% / EPS差+nan% (n=16)",
+      "upside": 24.2,
+      "rec_mean": 2.11765,
+      "n_analysts": 16
+    },
+    "PFE": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+12% / EPS差+nan% (n=26)",
+      "upside": 11.8,
+      "rec_mean": 2.39286,
+      "n_analysts": 26
+    },
+    "PSX": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+8% / EPS差+nan% (n=21)",
+      "upside": 8.5,
+      "rec_mean": 1.95455,
+      "n_analysts": 21
+    },
+    "PM": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+15% / EPS差+nan% (n=16)",
+      "upside": 15.2,
+      "rec_mean": 1.76471,
+      "n_analysts": 16
     },
     "PNC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+29% / EPS差+nan% (n=21)",
+      "upside": 28.8,
+      "rec_mean": 1.82609,
+      "n_analysts": 21
     },
-    "PGR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PPG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "PG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PNW": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+9% / EPS差+nan% (n=17)",
+      "upside": 9.4,
+      "rec_mean": 2.21053,
+      "n_analysts": 17
     },
     "PPL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.6 / 上昇余地+23% / EPS差+nan% (n=18)",
+      "upside": 22.9,
+      "rec_mean": 1.57895,
+      "n_analysts": 18
     },
-    "PLD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PPG": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+14% / EPS差+nan% (n=22)",
+      "upside": 13.7,
+      "rec_mean": 2.04,
+      "n_analysts": 22
     },
     "PFG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+11% / EPS差+nan% (n=13)",
+      "upside": 11.0,
+      "rec_mean": 3.0,
+      "n_analysts": 13
     },
-    "PRU": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PG": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+4% / EPS差+nan% (n=23)",
+      "upside": 4.4,
+      "rec_mean": 2.0,
+      "n_analysts": 23
     },
-    "PEG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PGR": {
+      "grade": "C",
+      "note": "推奨2.7 / 上昇余地+1% / EPS差+nan% (n=21)",
+      "upside": 0.8,
+      "rec_mean": 2.72,
+      "n_analysts": 21
     },
-    "Q": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PLD": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+17% / EPS差+nan% (n=14)",
+      "upside": 16.8,
+      "rec_mean": 1.70588,
+      "n_analysts": 14
     },
     "PTC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+2% / EPS差+nan% (n=14)",
+      "upside": 2.3,
+      "rec_mean": 3.0,
+      "n_analysts": 14
+    },
+    "PRU": {
+      "grade": "D",
+      "note": "推奨3.5 / 上昇余地+3% / EPS差+nan% (n=16)",
+      "upside": 3.3,
+      "rec_mean": 3.47368,
+      "n_analysts": 16
+    },
+    "PEG": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+10% / EPS差+nan% (n=19)",
+      "upside": 9.7,
+      "rec_mean": 2.36364,
+      "n_analysts": 19
     },
     "PSA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "QCOM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+9% / EPS差+nan% (n=18)",
+      "upside": 8.7,
+      "rec_mean": 2.54545,
+      "n_analysts": 18
     },
     "PHM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+22% / EPS差+nan% (n=17)",
+      "upside": 22.1,
+      "rec_mean": 2.0,
+      "n_analysts": 17
     },
-    "PWR": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "Q": {
+      "grade": "A",
+      "note": "推奨1.3 / 上昇余地+57% / EPS差+nan% (n=10)",
+      "upside": 56.8,
+      "rec_mean": 1.3,
+      "n_analysts": 10
+    },
+    "QCOM": {
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+18% / EPS差+nan% (n=29)",
+      "upside": 17.8,
+      "rec_mean": 2.62162,
+      "n_analysts": 29
     },
     "DGX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地-2% / EPS差+nan% (n=16)",
+      "upside": -1.9,
+      "rec_mean": 2.11111,
+      "n_analysts": 16
     },
-    "RDDT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "RF": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "RJF": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "REGN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "REG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "O": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "PWR": {
+      "grade": "B",
+      "note": "推奨1.4 / 上昇余地+14% / EPS差+nan% (n=31)",
+      "upside": 13.7,
+      "rec_mean": 1.4375,
+      "n_analysts": 31
     },
     "RL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+20% / EPS差+nan% (n=17)",
+      "upside": 20.3,
+      "rec_mean": 1.52632,
+      "n_analysts": 17
+    },
+    "RJF": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+19% / EPS差+nan% (n=14)",
+      "upside": 19.1,
+      "rec_mean": 2.4375,
+      "n_analysts": 14
+    },
+    "RDDT": {
+      "grade": "B",
+      "note": "推奨2.2 / 上昇余地+29% / EPS差+nan% (n=30)",
+      "upside": 29.1,
+      "rec_mean": 2.18182,
+      "n_analysts": 30
+    },
+    "O": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+8% / EPS差+nan% (n=21)",
+      "upside": 8.4,
+      "rec_mean": 2.52,
+      "n_analysts": 21
+    },
+    "REG": {
+      "grade": "B",
+      "note": "推奨2.0 / 上昇余地+16% / EPS差+nan% (n=18)",
+      "upside": 15.8,
+      "rec_mean": 2.05,
+      "n_analysts": 18
     },
     "RSG": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨1.9 / 上昇余地+4% / EPS差+nan% (n=25)",
+      "upside": 3.8,
+      "rec_mean": 1.92857,
+      "n_analysts": 25
     },
-    "RMD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "RF": {
+      "grade": "C",
+      "note": "推奨2.7 / 上昇余地+27% / EPS差+nan% (n=21)",
+      "upside": 26.7,
+      "rec_mean": 2.69565,
+      "n_analysts": 21
     },
-    "RVTY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "RKT": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "REGN": {
+      "grade": "B",
+      "note": "推奨1.8 / 上昇余地+1% / EPS差+nan% (n=27)",
+      "upside": 0.6,
+      "rec_mean": 1.7931,
+      "n_analysts": 27
     },
     "HOOD": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+65% / EPS差+nan% (n=32)",
+      "upside": 64.8,
+      "rec_mean": 1.67647,
+      "n_analysts": 32
     },
-    "ROIV": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "RKT": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+13% / EPS差+nan% (n=13)",
+      "upside": 13.4,
+      "rec_mean": 2.11765,
+      "n_analysts": 13
     },
-    "ROL": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "RMD": {
+      "grade": "C",
+      "note": "推奨2.2 / 上昇余地+11% / EPS差+nan% (n=17)",
+      "upside": 11.4,
+      "rec_mean": 2.2,
+      "n_analysts": 17
     },
     "ROK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+11% / EPS差+nan% (n=25)",
+      "upside": 10.9,
+      "rec_mean": 2.32143,
+      "n_analysts": 25
+    },
+    "RVTY": {
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+8% / EPS差+nan% (n=16)",
+      "upside": 7.9,
+      "rec_mean": 2.42105,
+      "n_analysts": 16
+    },
+    "ROL": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+1% / EPS差+nan% (n=17)",
+      "upside": 1.2,
+      "rec_mean": 2.47368,
+      "n_analysts": 17
+    },
+    "ROIV": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+23% / EPS差+nan% (n=11)",
+      "upside": 23.3,
+      "rec_mean": 1.46154,
+      "n_analysts": 11
     },
     "ROP": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+4% / EPS差+nan% (n=14)",
+      "upside": 3.5,
+      "rec_mean": 2.36842,
+      "n_analysts": 14
     },
     "ROST": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "RCL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SNDK": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "RTX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SBAC": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.6 / 上昇余地+35% / EPS差+nan% (n=19)",
+      "upside": 34.5,
+      "rec_mean": 1.57143,
+      "n_analysts": 19
     },
     "CRM": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.7 / 上昇余地+57% / EPS差+nan% (n=53)",
+      "upside": 57.3,
+      "rec_mean": 1.7037,
+      "n_analysts": 53
+    },
+    "RCL": {
+      "grade": "B",
+      "note": "推奨1.5 / 上昇余地+17% / EPS差+nan% (n=27)",
+      "upside": 17.0,
+      "rec_mean": 1.51724,
+      "n_analysts": 27
+    },
+    "RTX": {
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+9% / EPS差+nan% (n=25)",
+      "upside": 8.8,
+      "rec_mean": 2.0,
+      "n_analysts": 25
     },
     "SPGI": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.3 / 上昇余地+13% / EPS差+nan% (n=21)",
+      "upside": 13.5,
+      "rec_mean": 1.33333,
+      "n_analysts": 21
+    },
+    "SNDK": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+158% / EPS差+nan% (n=24)",
+      "upside": 157.7,
+      "rec_mean": 1.48,
+      "n_analysts": 24
     },
     "SLB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SRE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "STX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NOW": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SKYD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SPG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SHW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+31% / EPS差+nan% (n=29)",
+      "upside": 31.1,
+      "rec_mean": 1.5,
+      "n_analysts": 29
     },
     "SN": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "B",
+      "note": "推奨1.1 / 上昇余地+7% / EPS差+nan% (n=14)",
+      "upside": 6.9,
+      "rec_mean": 1.125,
+      "n_analysts": 14
+    },
+    "STX": {
+      "grade": "A",
+      "note": "推奨1.5 / 上昇余地+58% / EPS差+nan% (n=24)",
+      "upside": 57.9,
+      "rec_mean": 1.53846,
+      "n_analysts": 24
+    },
+    "SRE": {
+      "grade": "B",
+      "note": "推奨1.7 / 上昇余地+24% / EPS差+nan% (n=19)",
+      "upside": 24.5,
+      "rec_mean": 1.66667,
+      "n_analysts": 19
+    },
+    "SBAC": {
+      "grade": "C",
+      "note": "上昇余地+20% / EPS差+nan% (n=21)",
+      "upside": 20.3,
+      "rec_mean": null,
+      "n_analysts": 21
+    },
+    "NOW": {
+      "grade": "A",
+      "note": "推奨1.4 / 上昇余地+82% / EPS差+nan% (n=45)",
+      "upside": 82.4,
+      "rec_mean": 1.4375,
+      "n_analysts": 45
+    },
+    "SHW": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+12% / EPS差+nan% (n=24)",
+      "upside": 11.8,
+      "rec_mean": 2.13793,
+      "n_analysts": 24
+    },
+    "SPG": {
+      "grade": "C",
+      "note": "推奨2.5 / 上昇余地+10% / EPS差+nan% (n=19)",
+      "upside": 9.7,
+      "rec_mean": 2.47619,
+      "n_analysts": 19
     },
     "SWKS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SJM": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SNA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SW": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨3.0 / 上昇余地+3% / EPS差+nan% (n=18)",
+      "upside": 3.1,
+      "rec_mean": 3.04,
+      "n_analysts": 18
     },
     "SOLV": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.0 / 上昇余地+12% / EPS差+nan% (n=14)",
+      "upside": 12.1,
+      "rec_mean": 2.0,
+      "n_analysts": 14
+    },
+    "SKYD": {
+      "grade": "C",
+      "note": "推奨3.1 / 上昇余地+7% / EPS差+nan% (n=20)",
+      "upside": 7.2,
+      "rec_mean": 3.07692,
+      "n_analysts": 20
+    },
+    "SW": {
+      "grade": "A",
+      "note": "推奨1.3 / 上昇余地+38% / EPS差+nan% (n=16)",
+      "upside": 38.2,
+      "rec_mean": 1.29412,
+      "n_analysts": 16
     },
     "SO": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.6 / 上昇余地+6% / EPS差+nan% (n=20)",
+      "upside": 5.9,
+      "rec_mean": 2.56522,
+      "n_analysts": 20
     },
-    "SBUX": {
-      "grade": null,
-      "note": "カバレッジ不足"
+    "SJM": {
+      "grade": "C",
+      "note": "推奨2.1 / 上昇余地+12% / EPS差+nan% (n=17)",
+      "upside": 12.4,
+      "rec_mean": 2.15,
+      "n_analysts": 17
+    },
+    "SNA": {
+      "grade": "C",
+      "note": "上昇余地+15% / EPS差+nan% (n=9)",
+      "upside": 14.6,
+      "rec_mean": null,
+      "n_analysts": 9
     },
     "LUV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SWK": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "STT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "STLD": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SYK": {
-      "grade": null,
-      "note": "カバレッジ不足"
+      "grade": "C",
+      "note": "推奨2.4 / 上昇余地+16% / EPS差+nan% (n=24)",
+      "upside": 15.8,
+      "rec_mean": 2.42308,
+      "n_analysts": 24
     },
     "STE": {
       "grade": null,
-      "note": "カバレッジ不足"
+      "note": "err"
     },
-    "SMCI": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SYF": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SNPS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "SYY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TEL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TGT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TRGP": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TROW": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TMUS": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TDY": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TPR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TTWO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TER": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TSLA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TPL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TKO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TXT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TJX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TMO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TXN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TSCO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TDG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TRV": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TRMB": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TFC": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TWLO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "TYL": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "UPS": {
+    "STT": {
       "grade": null,
       "note": "err"
     },
-    "UAL": {
+    "SYK": {
+      "grade": null,
+      "note": "err"
+    },
+    "STLD": {
+      "grade": null,
+      "note": "err"
+    },
+    "SMCI": {
+      "grade": null,
+      "note": "err"
+    },
+    "SBUX": {
+      "grade": "C",
+      "note": "推奨2.3 / 上昇余地+4% (n=31)",
+      "upside": 3.8,
+      "rec_mean": 2.32432,
+      "n_analysts": 31
+    },
+    "SNPS": {
+      "grade": null,
+      "note": "err"
+    },
+    "SYY": {
+      "grade": null,
+      "note": "err"
+    },
+    "SYF": {
+      "grade": null,
+      "note": "err"
+    },
+    "TROW": {
+      "grade": null,
+      "note": "err"
+    },
+    "TTWO": {
+      "grade": null,
+      "note": "err"
+    },
+    "TPR": {
+      "grade": null,
+      "note": "err"
+    },
+    "TMUS": {
+      "grade": null,
+      "note": "err"
+    },
+    "TDY": {
+      "grade": null,
+      "note": "err"
+    },
+    "TGT": {
+      "grade": null,
+      "note": "err"
+    },
+    "TEL": {
+      "grade": null,
+      "note": "err"
+    },
+    "TER": {
+      "grade": null,
+      "note": "err"
+    },
+    "TRGP": {
+      "grade": null,
+      "note": "err"
+    },
+    "TSLA": {
+      "grade": null,
+      "note": "err"
+    },
+    "TPL": {
+      "grade": null,
+      "note": "err"
+    },
+    "TXN": {
+      "grade": null,
+      "note": "err"
+    },
+    "TKO": {
+      "grade": null,
+      "note": "err"
+    },
+    "TMO": {
+      "grade": null,
+      "note": "err"
+    },
+    "TXT": {
+      "grade": null,
+      "note": "err"
+    },
+    "TSCO": {
+      "grade": null,
+      "note": "err"
+    },
+    "TJX": {
+      "grade": null,
+      "note": "err"
+    },
+    "TT": {
+      "grade": null,
+      "note": "err"
+    },
+    "TDG": {
+      "grade": null,
+      "note": "err"
+    },
+    "TRV": {
+      "grade": null,
+      "note": "err"
+    },
+    "TYL": {
+      "grade": null,
+      "note": "err"
+    },
+    "TSN": {
+      "grade": null,
+      "note": "err"
+    },
+    "TWLO": {
+      "grade": null,
+      "note": "err"
+    },
+    "TRMB": {
+      "grade": null,
+      "note": "err"
+    },
+    "TFC": {
+      "grade": null,
+      "note": "err"
+    },
+    "USB": {
       "grade": null,
       "note": "err"
     },
@@ -1824,11 +3065,19 @@
       "grade": null,
       "note": "err"
     },
-    "TSN": {
+    "UDR": {
       "grade": null,
-      "note": "カバレッジ不足"
+      "note": "err"
     },
-    "USB": {
+    "UAL": {
+      "grade": null,
+      "note": "err"
+    },
+    "UNP": {
+      "grade": null,
+      "note": "err"
+    },
+    "ULTA": {
       "grade": null,
       "note": "err"
     },
@@ -1836,11 +3085,11 @@
       "grade": null,
       "note": "err"
     },
-    "UDR": {
+    "VEEV": {
       "grade": null,
       "note": "err"
     },
-    "UHS": {
+    "UPS": {
       "grade": null,
       "note": "err"
     },
@@ -1848,7 +3097,15 @@
       "grade": null,
       "note": "err"
     },
+    "UHS": {
+      "grade": null,
+      "note": "err"
+    },
     "UNH": {
+      "grade": null,
+      "note": "err"
+    },
+    "VTR": {
       "grade": null,
       "note": "err"
     },
@@ -1860,7 +3117,7 @@
       "grade": null,
       "note": "err"
     },
-    "VTR": {
+    "VRTX": {
       "grade": null,
       "note": "err"
     },
@@ -1868,15 +3125,19 @@
       "grade": null,
       "note": "err"
     },
-    "VZ": {
-      "grade": null,
-      "note": "err"
-    },
     "VTRS": {
       "grade": null,
       "note": "err"
     },
-    "VRTX": {
+    "VICI": {
+      "grade": null,
+      "note": "err"
+    },
+    "VZ": {
+      "grade": null,
+      "note": "err"
+    },
+    "V": {
       "grade": null,
       "note": "err"
     },
@@ -1892,31 +3153,7 @@
       "grade": null,
       "note": "err"
     },
-    "V": {
-      "grade": null,
-      "note": "err"
-    },
-    "VICI": {
-      "grade": null,
-      "note": "err"
-    },
-    "VEEV": {
-      "grade": null,
-      "note": "err"
-    },
     "VMC": {
-      "grade": null,
-      "note": "err"
-    },
-    "WRB": {
-      "grade": null,
-      "note": "err"
-    },
-    "WAB": {
-      "grade": null,
-      "note": "err"
-    },
-    "GWW": {
       "grade": null,
       "note": "err"
     },
@@ -1924,15 +3161,31 @@
       "grade": null,
       "note": "err"
     },
+    "GWW": {
+      "grade": null,
+      "note": "err"
+    },
+    "WAB": {
+      "grade": null,
+      "note": "err"
+    },
+    "WRB": {
+      "grade": null,
+      "note": "err"
+    },
+    "WMT": {
+      "grade": null,
+      "note": "err"
+    },
     "DIS": {
       "grade": null,
       "note": "err"
     },
-    "WAT": {
+    "WM": {
       "grade": null,
       "note": "err"
     },
-    "WM": {
+    "WELL": {
       "grade": null,
       "note": "err"
     },
@@ -1944,27 +3197,18 @@
       "grade": null,
       "note": "err"
     },
-    "ULTA": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "UNP": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "WELL": {
+    "WAT": {
       "grade": null,
       "note": "err"
+    },
+    "SWK": {
+      "grade": "B",
+      "note": "上昇余地+16% (n=11)",
+      "upside": 16.5,
+      "rec_mean": null,
+      "n_analysts": 11
     },
     "WSM": {
-      "grade": null,
-      "note": "err"
-    },
-    "WMB": {
-      "grade": null,
-      "note": "err"
-    },
-    "WDC": {
       "grade": null,
       "note": "err"
     },
@@ -1972,15 +3216,19 @@
       "grade": null,
       "note": "err"
     },
+    "WDC": {
+      "grade": null,
+      "note": "err"
+    },
     "WST": {
       "grade": null,
       "note": "err"
     },
-    "WDAY": {
+    "WTW": {
       "grade": null,
       "note": "err"
     },
-    "XEL": {
+    "WMB": {
       "grade": null,
       "note": "err"
     },
@@ -1988,11 +3236,11 @@
       "grade": null,
       "note": "err"
     },
-    "XYL": {
+    "WDAY": {
       "grade": null,
       "note": "err"
     },
-    "WMT": {
+    "XYL": {
       "grade": null,
       "note": "err"
     },
@@ -2000,19 +3248,11 @@
       "grade": null,
       "note": "err"
     },
-    "IONQ": {
-      "grade": null,
-      "note": "err"
-    },
     "ZBRA": {
       "grade": null,
       "note": "err"
     },
-    "RGTI": {
-      "grade": null,
-      "note": "err"
-    },
-    "ZTS": {
+    "XEL": {
       "grade": null,
       "note": "err"
     },
@@ -2020,15 +3260,19 @@
       "grade": null,
       "note": "err"
     },
-    "ASTS": {
+    "QBTS": {
       "grade": null,
       "note": "err"
     },
-    "ARQQ": {
+    "IONQ": {
       "grade": null,
       "note": "err"
     },
-    "RKLB": {
+    "ZTS": {
+      "grade": null,
+      "note": "err"
+    },
+    "RGTI": {
       "grade": null,
       "note": "err"
     },
@@ -2040,7 +3284,19 @@
       "grade": null,
       "note": "err"
     },
+    "ARQQ": {
+      "grade": null,
+      "note": "err"
+    },
     "PL": {
+      "grade": null,
+      "note": "err"
+    },
+    "ASTS": {
+      "grade": null,
+      "note": "err"
+    },
+    "RKLB": {
       "grade": null,
       "note": "err"
     },
@@ -2052,15 +3308,11 @@
       "grade": null,
       "note": "err"
     },
-    "ACHR": {
-      "grade": null,
-      "note": "err"
-    },
     "BKSY": {
       "grade": null,
       "note": "err"
     },
-    "KTOS": {
+    "MVST": {
       "grade": null,
       "note": "err"
     },
@@ -2068,7 +3320,19 @@
       "grade": null,
       "note": "err"
     },
-    "MVST": {
+    "KTOS": {
+      "grade": null,
+      "note": "err"
+    },
+    "QS": {
+      "grade": null,
+      "note": "err"
+    },
+    "ACHR": {
+      "grade": null,
+      "note": "err"
+    },
+    "ENVX": {
       "grade": null,
       "note": "err"
     },
@@ -2080,27 +3344,7 @@
       "grade": null,
       "note": "err"
     },
-    "QS": {
-      "grade": null,
-      "note": "err"
-    },
     "FREY": {
-      "grade": null,
-      "note": "err"
-    },
-    "ENVX": {
-      "grade": null,
-      "note": "err"
-    },
-    "QBTS": {
-      "grade": null,
-      "note": "err"
-    },
-    "POET": {
-      "grade": null,
-      "note": "err"
-    },
-    "ATOM": {
       "grade": null,
       "note": "err"
     },
@@ -2108,11 +3352,19 @@
       "grade": null,
       "note": "err"
     },
+    "ACMR": {
+      "grade": null,
+      "note": "err"
+    },
+    "ATOM": {
+      "grade": null,
+      "note": "err"
+    },
     "NVTS": {
       "grade": null,
       "note": "err"
     },
-    "LWLG": {
+    "POET": {
       "grade": null,
       "note": "err"
     },
@@ -2120,15 +3372,19 @@
       "grade": null,
       "note": "err"
     },
+    "SMR": {
+      "grade": null,
+      "note": "err"
+    },
+    "INDI": {
+      "grade": null,
+      "note": "err"
+    },
+    "LWLG": {
+      "grade": null,
+      "note": "err"
+    },
     "AEHR": {
-      "grade": null,
-      "note": "err"
-    },
-    "ACMR": {
-      "grade": null,
-      "note": "err"
-    },
-    "NNE": {
       "grade": null,
       "note": "err"
     },
@@ -2136,23 +3392,11 @@
       "grade": null,
       "note": "err"
     },
-    "SMR": {
-      "grade": null,
-      "note": "err"
-    },
-    "CCJ": {
+    "NNE": {
       "grade": null,
       "note": "err"
     },
     "UEC": {
-      "grade": null,
-      "note": "err"
-    },
-    "SOUN": {
-      "grade": null,
-      "note": "err"
-    },
-    "BBAI": {
       "grade": null,
       "note": "err"
     },
@@ -2164,11 +3408,15 @@
       "grade": null,
       "note": "err"
     },
-    "INDI": {
+    "CCJ": {
       "grade": null,
       "note": "err"
     },
-    "PLUG": {
+    "BBAI": {
+      "grade": null,
+      "note": "err"
+    },
+    "SOUN": {
       "grade": null,
       "note": "err"
     },
@@ -2176,11 +3424,23 @@
       "grade": null,
       "note": "err"
     },
+    "BLDP": {
+      "grade": null,
+      "note": "err"
+    },
     "MP": {
       "grade": null,
       "note": "err"
     },
-    "1332.T": {
+    "1801.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "1721.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "PLUG": {
       "grade": null,
       "note": "err"
     },
@@ -2188,15 +3448,15 @@
       "grade": null,
       "note": "err"
     },
-    "BLDP": {
+    "1332.T": {
       "grade": null,
       "note": "err"
     },
-    "WTW": {
+    "1803.T": {
       "grade": null,
-      "note": "カバレッジ不足"
+      "note": "err"
     },
-    "1925.T": {
+    "1802.T": {
       "grade": null,
       "note": "err"
     },
@@ -2216,31 +3476,15 @@
       "grade": null,
       "note": "err"
     },
+    "1925.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "1928.T": {
+      "grade": null,
+      "note": "err"
+    },
     "2269.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "1802.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "1801.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "2502.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "2501.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "1721.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "2801.T": {
       "grade": null,
       "note": "err"
     },
@@ -2252,19 +3496,19 @@
       "grade": null,
       "note": "err"
     },
+    "2502.T": {
+      "grade": null,
+      "note": "err"
+    },
     "2871.T": {
       "grade": null,
       "note": "err"
     },
-    "3401.T": {
+    "2801.T": {
       "grade": null,
       "note": "err"
     },
-    "3402.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "3861.T": {
+    "2501.T": {
       "grade": null,
       "note": "err"
     },
@@ -2272,11 +3516,15 @@
       "grade": null,
       "note": "err"
     },
-    "3405.T": {
+    "3861.T": {
       "grade": null,
       "note": "err"
     },
-    "3407.T": {
+    "2914.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "3402.T": {
       "grade": null,
       "note": "err"
     },
@@ -2284,15 +3532,27 @@
       "grade": null,
       "note": "err"
     },
+    "3407.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "3405.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "3401.T": {
+      "grade": null,
+      "note": "err"
+    },
     "4005.T": {
       "grade": null,
       "note": "err"
     },
-    "4021.T": {
+    "4042.T": {
       "grade": null,
       "note": "err"
     },
-    "4042.T": {
+    "4183.T": {
       "grade": null,
       "note": "err"
     },
@@ -2308,7 +3568,7 @@
       "grade": null,
       "note": "err"
     },
-    "4183.T": {
+    "4188.T": {
       "grade": null,
       "note": "err"
     },
@@ -2316,11 +3576,7 @@
       "grade": null,
       "note": "err"
     },
-    "2914.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "4188.T": {
+    "4021.T": {
       "grade": null,
       "note": "err"
     },
@@ -2336,15 +3592,7 @@
       "grade": null,
       "note": "err"
     },
-    "1803.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
     "6988.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "4502.T": {
       "grade": null,
       "note": "err"
     },
@@ -2356,27 +3604,19 @@
       "grade": null,
       "note": "err"
     },
+    "4502.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "4151.T": {
+      "grade": null,
+      "note": "err"
+    },
     "4507.T": {
       "grade": null,
       "note": "err"
     },
-    "1928.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "4523.T": {
-      "grade": null,
-      "note": "err"
-    },
     "4519.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5019.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "4568.T": {
       "grade": null,
       "note": "err"
     },
@@ -2388,23 +3628,19 @@
       "grade": null,
       "note": "err"
     },
-    "5108.T": {
+    "5101.T": {
       "grade": null,
       "note": "err"
     },
-    "5301.T": {
+    "5019.T": {
       "grade": null,
       "note": "err"
     },
-    "5214.T": {
+    "4523.T": {
       "grade": null,
       "note": "err"
     },
-    "4151.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5233.T": {
+    "4568.T": {
       "grade": null,
       "note": "err"
     },
@@ -2412,11 +3648,23 @@
       "grade": null,
       "note": "err"
     },
+    "5108.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5214.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5332.T": {
+      "grade": null,
+      "note": "err"
+    },
     "5401.T": {
       "grade": null,
       "note": "err"
     },
-    "5406.T": {
+    "5301.T": {
       "grade": null,
       "note": "err"
     },
@@ -2424,11 +3672,7 @@
       "grade": null,
       "note": "err"
     },
-    "3436.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5016.T": {
+    "5233.T": {
       "grade": null,
       "note": "err"
     },
@@ -2436,7 +3680,11 @@
       "grade": null,
       "note": "err"
     },
-    "5706.T": {
+    "5714.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5411.T": {
       "grade": null,
       "note": "err"
     },
@@ -2444,7 +3692,19 @@
       "grade": null,
       "note": "err"
     },
-    "5714.T": {
+    "3436.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5706.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5406.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5016.T": {
       "grade": null,
       "note": "err"
     },
@@ -2464,19 +3724,7 @@
       "grade": null,
       "note": "err"
     },
-    "5802.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5411.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6301.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6302.T": {
+    "6113.T": {
       "grade": null,
       "note": "err"
     },
@@ -2484,47 +3732,11 @@
       "grade": null,
       "note": "err"
     },
-    "6305.T": {
+    "5802.T": {
       "grade": null,
       "note": "err"
     },
-    "6113.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6367.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6361.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6472.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6473.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "4062.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "7011.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6479.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "7013.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6506.T": {
+    "6302.T": {
       "grade": null,
       "note": "err"
     },
@@ -2532,7 +3744,31 @@
       "grade": null,
       "note": "err"
     },
+    "6305.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6361.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6367.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6301.T": {
+      "grade": null,
+      "note": "err"
+    },
     "6326.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6472.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7011.T": {
       "grade": null,
       "note": "err"
     },
@@ -2540,31 +3776,23 @@
       "grade": null,
       "note": "err"
     },
+    "4062.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7013.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6473.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6479.T": {
+      "grade": null,
+      "note": "err"
+    },
     "6503.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5332.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "6525.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6526.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5101.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "6701.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6702.T": {
       "grade": null,
       "note": "err"
     },
@@ -2572,19 +3800,31 @@
       "grade": null,
       "note": "err"
     },
-    "6758.T": {
+    "6506.T": {
       "grade": null,
       "note": "err"
     },
-    "6770.T": {
+    "6702.T": {
       "grade": null,
       "note": "err"
     },
-    "6762.T": {
+    "6526.T": {
       "grade": null,
       "note": "err"
     },
-    "6724.T": {
+    "6701.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6645.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6525.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6723.T": {
       "grade": null,
       "note": "err"
     },
@@ -2592,7 +3832,23 @@
       "grade": null,
       "note": "err"
     },
-    "6723.T": {
+    "6724.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6762.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6758.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6753.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6770.T": {
       "grade": null,
       "note": "err"
     },
@@ -2604,19 +3860,7 @@
       "grade": null,
       "note": "err"
     },
-    "6645.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6861.T": {
-      "grade": null,
-      "note": "err"
-    },
     "6920.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6902.T": {
       "grade": null,
       "note": "err"
     },
@@ -2624,23 +3868,11 @@
       "grade": null,
       "note": "err"
     },
-    "6981.T": {
-      "grade": null,
-      "note": "err"
-    },
     "6963.T": {
       "grade": null,
       "note": "err"
     },
-    "7751.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "7735.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "7752.T": {
+    "6902.T": {
       "grade": null,
       "note": "err"
     },
@@ -2648,7 +3880,11 @@
       "grade": null,
       "note": "err"
     },
-    "8035.T": {
+    "6861.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6976.T": {
       "grade": null,
       "note": "err"
     },
@@ -2656,11 +3892,27 @@
       "grade": null,
       "note": "err"
     },
-    "7211.T": {
+    "7012.T": {
       "grade": null,
       "note": "err"
     },
-    "7012.T": {
+    "7752.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8035.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7735.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6981.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7751.T": {
       "grade": null,
       "note": "err"
     },
@@ -2676,15 +3928,15 @@
       "grade": null,
       "note": "err"
     },
+    "7267.T": {
+      "grade": null,
+      "note": "err"
+    },
     "7270.T": {
       "grade": null,
       "note": "err"
     },
-    "7269.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "7267.T": {
+    "7211.T": {
       "grade": null,
       "note": "err"
     },
@@ -2692,11 +3944,7 @@
       "grade": null,
       "note": "err"
     },
-    "4543.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6976.T": {
+    "7269.T": {
       "grade": null,
       "note": "err"
     },
@@ -2720,11 +3968,11 @@
       "grade": null,
       "note": "err"
     },
-    "7911.T": {
+    "4543.T": {
       "grade": null,
       "note": "err"
     },
-    "2768.T": {
+    "7911.T": {
       "grade": null,
       "note": "err"
     },
@@ -2732,15 +3980,15 @@
       "grade": null,
       "note": "err"
     },
+    "2768.T": {
+      "grade": null,
+      "note": "err"
+    },
     "8001.T": {
       "grade": null,
       "note": "err"
     },
-    "8002.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8031.T": {
+    "7912.T": {
       "grade": null,
       "note": "err"
     },
@@ -2748,7 +3996,7 @@
       "grade": null,
       "note": "err"
     },
-    "8015.T": {
+    "8002.T": {
       "grade": null,
       "note": "err"
     },
@@ -2756,55 +4004,7 @@
       "grade": null,
       "note": "err"
     },
-    "7453.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "3382.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "7532.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "3092.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "3099.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8267.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8252.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8233.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6753.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "7912.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9843.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "5831.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9983.T": {
+    "8015.T": {
       "grade": null,
       "note": "err"
     },
@@ -2812,7 +4012,55 @@
       "grade": null,
       "note": "err"
     },
+    "8031.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "3099.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "3382.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "3092.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7453.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8233.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8267.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9843.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7532.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8252.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9983.T": {
+      "grade": null,
+      "note": "err"
+    },
     "7186.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "5831.T": {
       "grade": null,
       "note": "err"
     },
@@ -2824,7 +4072,7 @@
       "grade": null,
       "note": "err"
     },
-    "8354.T": {
+    "8308.T": {
       "grade": null,
       "note": "err"
     },
@@ -2832,19 +4080,23 @@
       "grade": null,
       "note": "err"
     },
+    "8306.T": {
+      "grade": null,
+      "note": "err"
+    },
     "8331.T": {
       "grade": null,
       "note": "err"
     },
+    "8601.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8354.T": {
+      "grade": null,
+      "note": "err"
+    },
     "8411.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8725.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8604.T": {
       "grade": null,
       "note": "err"
     },
@@ -2853,6 +4105,22 @@
       "note": "err"
     },
     "8766.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8725.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8750.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8604.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "8697.T": {
       "grade": null,
       "note": "err"
     },
@@ -2868,19 +4136,15 @@
       "grade": null,
       "note": "err"
     },
-    "8308.T": {
+    "8804.T": {
       "grade": null,
       "note": "err"
     },
-    "8601.T": {
+    "8830.T": {
       "grade": null,
       "note": "err"
     },
-    "3289.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8697.T": {
+    "9001.T": {
       "grade": null,
       "note": "err"
     },
@@ -2892,19 +4156,7 @@
       "grade": null,
       "note": "err"
     },
-    "9001.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9005.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8830.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9008.T": {
+    "3289.T": {
       "grade": null,
       "note": "err"
     },
@@ -2912,11 +4164,15 @@
       "grade": null,
       "note": "err"
     },
+    "9005.T": {
+      "grade": null,
+      "note": "err"
+    },
     "9009.T": {
       "grade": null,
       "note": "err"
     },
-    "9020.T": {
+    "9008.T": {
       "grade": null,
       "note": "err"
     },
@@ -2924,19 +4180,11 @@
       "grade": null,
       "note": "err"
     },
-    "9064.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "8804.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9101.T": {
-      "grade": null,
-      "note": "err"
-    },
     "9022.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9064.T": {
       "grade": null,
       "note": "err"
     },
@@ -2944,7 +4192,15 @@
       "grade": null,
       "note": "err"
     },
+    "9020.T": {
+      "grade": null,
+      "note": "err"
+    },
     "9107.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9201.T": {
       "grade": null,
       "note": "err"
     },
@@ -2956,7 +4212,11 @@
       "grade": null,
       "note": "err"
     },
-    "2432.T": {
+    "9101.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "4689.T": {
       "grade": null,
       "note": "err"
     },
@@ -2964,11 +4224,7 @@
       "grade": null,
       "note": "err"
     },
-    "8306.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "3697.T": {
+    "4704.T": {
       "grade": null,
       "note": "err"
     },
@@ -2980,15 +4236,27 @@
       "grade": null,
       "note": "err"
     },
-    "4704.T": {
+    "2432.T": {
       "grade": null,
       "note": "err"
     },
-    "9432.T": {
+    "3697.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "7974.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9697.T": {
       "grade": null,
       "note": "err"
     },
     "9434.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9432.T": {
       "grade": null,
       "note": "err"
     },
@@ -3000,7 +4268,7 @@
       "grade": null,
       "note": "err"
     },
-    "9697.T": {
+    "9501.T": {
       "grade": null,
       "note": "err"
     },
@@ -3012,27 +4280,15 @@
       "grade": null,
       "note": "err"
     },
-    "8750.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "9201.T": {
-      "grade": null,
-      "note": "err"
-    },
     "9502.T": {
       "grade": null,
       "note": "err"
     },
-    "9501.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "4689.T": {
-      "grade": null,
-      "note": "err"
-    },
     "9531.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9532.T": {
       "grade": null,
       "note": "err"
     },
@@ -3044,7 +4300,7 @@
       "grade": null,
       "note": "err"
     },
-    "4751.T": {
+    "2413.T": {
       "grade": null,
       "note": "err"
     },
@@ -3056,11 +4312,11 @@
       "grade": null,
       "note": "err"
     },
-    "6098.T": {
+    "6178.T": {
       "grade": null,
       "note": "err"
     },
-    "9532.T": {
+    "4751.T": {
       "grade": null,
       "note": "err"
     },
@@ -3068,7 +4324,11 @@
       "grade": null,
       "note": "err"
     },
-    "8036.T": {
+    "6098.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6324.T": {
       "grade": null,
       "note": "err"
     },
@@ -3080,23 +4340,11 @@
       "grade": null,
       "note": "err"
     },
-    "6178.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6324.T": {
+    "8036.T": {
       "grade": null,
       "note": "err"
     },
     "6707.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "2413.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "6674.T": {
       "grade": null,
       "note": "err"
     },
@@ -3108,23 +4356,7 @@
       "grade": null,
       "note": "err"
     },
-    "4204.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "1662.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9301.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9505.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9504.T": {
+    "6674.T": {
       "grade": null,
       "note": "err"
     },
@@ -3132,11 +4364,27 @@
       "grade": null,
       "note": "err"
     },
-    "7974.T": {
+    "9301.T": {
       "grade": null,
-      "note": "カバレッジ不足"
+      "note": "err"
     },
-    "9507.T": {
+    "4204.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9504.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9513.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "1662.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9505.T": {
       "grade": null,
       "note": "err"
     },
@@ -3144,7 +4392,7 @@
       "grade": null,
       "note": "err"
     },
-    "9509.T": {
+    "9507.T": {
       "grade": null,
       "note": "err"
     },
@@ -3156,7 +4404,7 @@
       "grade": null,
       "note": "err"
     },
-    "6521.T": {
+    "9509.T": {
       "grade": null,
       "note": "err"
     },
@@ -3164,11 +4412,23 @@
       "grade": null,
       "note": "err"
     },
-    "9348.T": {
+    "4393.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "6521.T": {
       "grade": null,
       "note": "err"
     },
     "5595.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "9348.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "4598.T": {
       "grade": null,
       "note": "err"
     },
@@ -3180,15 +4440,19 @@
       "grade": null,
       "note": "err"
     },
-    "4598.T": {
+    "1407.T": {
       "grade": null,
       "note": "err"
     },
-    "4218.T": {
+    "9514.T": {
       "grade": null,
       "note": "err"
     },
     "9519.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "4218.T": {
       "grade": null,
       "note": "err"
     },
@@ -3200,22 +4464,6 @@
       "grade": null,
       "note": "err"
     },
-    "9514.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "9513.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "1719.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "4382.T": {
-      "grade": null,
-      "note": "err"
-    },
     "4475.T": {
       "grade": null,
       "note": "err"
@@ -3224,11 +4472,7 @@
       "grade": null,
       "note": "err"
     },
-    "1407.T": {
-      "grade": null,
-      "note": "err"
-    },
-    "ABAT": {
+    "ACLS": {
       "grade": null,
       "note": "err"
     },
@@ -3236,11 +4480,19 @@
       "grade": null,
       "note": "err"
     },
-    "ACLS": {
+    "ABAT": {
       "grade": null,
       "note": "err"
     },
-    "ADSE": {
+    "ACFN": {
+      "grade": null,
+      "note": "err"
+    },
+    "4382.T": {
+      "grade": null,
+      "note": "err"
+    },
+    "1719.T": {
       "grade": null,
       "note": "err"
     },
@@ -3252,11 +4504,11 @@
       "grade": null,
       "note": "err"
     },
-    "AEC": {
+    "AEIS": {
       "grade": null,
       "note": "err"
     },
-    "AERT": {
+    "AEC": {
       "grade": null,
       "note": "err"
     },
@@ -3264,15 +4516,11 @@
       "grade": null,
       "note": "err"
     },
-    "AEIS": {
-      "grade": null,
-      "note": "err"
-    },
-    "AIAI": {
-      "grade": null,
-      "note": "err"
-    },
     "AETR": {
+      "grade": null,
+      "note": "err"
+    },
+    "AERT": {
       "grade": null,
       "note": "err"
     },
@@ -3280,7 +4528,11 @@
       "grade": null,
       "note": "err"
     },
-    "AIFA": {
+    "AIFC": {
+      "grade": null,
+      "note": "err"
+    },
+    "AIAI": {
       "grade": null,
       "note": "err"
     },
@@ -3288,11 +4540,11 @@
       "grade": null,
       "note": "err"
     },
-    "ACFN": {
+    "AIFA": {
       "grade": null,
       "note": "err"
     },
-    "AIFC": {
+    "ADSE": {
       "grade": null,
       "note": "err"
     },
@@ -3308,7 +4560,7 @@
       "grade": null,
       "note": "err"
     },
-    "AIRS": {
+    "ALLO": {
       "grade": null,
       "note": "err"
     },
@@ -3316,19 +4568,15 @@
       "grade": null,
       "note": "err"
     },
+    "AISP": {
+      "grade": null,
+      "note": "err"
+    },
     "ALKT": {
       "grade": null,
       "note": "err"
     },
-    "ALVO": {
-      "grade": null,
-      "note": "err"
-    },
-    "ALLO": {
-      "grade": null,
-      "note": "err"
-    },
-    "AMCI": {
+    "AIRS": {
       "grade": null,
       "note": "err"
     },
@@ -3336,11 +4584,15 @@
       "grade": null,
       "note": "err"
     },
-    "AOSL": {
+    "AMPG": {
       "grade": null,
       "note": "err"
     },
-    "AMPG": {
+    "AMCI": {
+      "grade": null,
+      "note": "err"
+    },
+    "ALVO": {
       "grade": null,
       "note": "err"
     },
@@ -3348,7 +4600,15 @@
       "grade": null,
       "note": "err"
     },
+    "AOSL": {
+      "grade": null,
+      "note": "err"
+    },
     "AQB": {
+      "grade": null,
+      "note": "err"
+    },
+    "ARBE": {
       "grade": null,
       "note": "err"
     },
@@ -3356,11 +4616,15 @@
       "grade": null,
       "note": "err"
     },
+    "ASYS": {
+      "grade": null,
+      "note": "err"
+    },
     "ARRY": {
       "grade": null,
       "note": "err"
     },
-    "ARBE": {
+    "ASTI": {
       "grade": null,
       "note": "err"
     },
@@ -3372,27 +4636,11 @@
       "grade": null,
       "note": "err"
     },
-    "ASYS": {
-      "grade": null,
-      "note": "err"
-    },
-    "ASTI": {
-      "grade": null,
-      "note": "err"
-    },
-    "4393.T": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ATLX": {
-      "grade": null,
-      "note": "err"
-    },
     "ATTT": {
       "grade": null,
       "note": "err"
     },
-    "AXNX": {
+    "ATLX": {
       "grade": null,
       "note": "err"
     },
@@ -3400,7 +4648,31 @@
       "grade": null,
       "note": "err"
     },
+    "AVR": {
+      "grade": null,
+      "note": "err"
+    },
+    "AXNX": {
+      "grade": null,
+      "note": "err"
+    },
     "AZIO": {
+      "grade": null,
+      "note": "err"
+    },
+    "AZI": {
+      "grade": null,
+      "note": "err"
+    },
+    "AVX": {
+      "grade": null,
+      "note": "err"
+    },
+    "BDAI": {
+      "grade": null,
+      "note": "err"
+    },
+    "BGDE": {
       "grade": null,
       "note": "err"
     },
@@ -3412,19 +4684,7 @@
       "grade": null,
       "note": "err"
     },
-    "BDAI": {
-      "grade": null,
-      "note": "err"
-    },
     "BFRG": {
-      "grade": null,
-      "note": "err"
-    },
-    "BGDE": {
-      "grade": null,
-      "note": "err"
-    },
-    "AISP": {
       "grade": null,
       "note": "err"
     },
@@ -3432,7 +4692,7 @@
       "grade": null,
       "note": "err"
     },
-    "BGIN": {
+    "BIAF": {
       "grade": null,
       "note": "err"
     },
@@ -3440,15 +4700,7 @@
       "grade": null,
       "note": "err"
     },
-    "BIAF": {
-      "grade": null,
-      "note": "err"
-    },
-    "BIS": {
-      "grade": null,
-      "note": "err"
-    },
-    "BLNK": {
+    "BGIN": {
       "grade": null,
       "note": "err"
     },
@@ -3456,11 +4708,11 @@
       "grade": null,
       "note": "err"
     },
-    "BMM": {
+    "BLNK": {
       "grade": null,
       "note": "err"
     },
-    "BRTM": {
+    "BIS": {
       "grade": null,
       "note": "err"
     },
@@ -3468,7 +4720,11 @@
       "grade": null,
       "note": "err"
     },
-    "BSEM": {
+    "BMMX": {
+      "grade": null,
+      "note": "err"
+    },
+    "BRTM": {
       "grade": null,
       "note": "err"
     },
@@ -3476,11 +4732,15 @@
       "grade": null,
       "note": "err"
     },
-    "BMMX": {
+    "BMM": {
       "grade": null,
       "note": "err"
     },
-    "BTQ": {
+    "BSEM": {
+      "grade": null,
+      "note": "err"
+    },
+    "BWEN": {
       "grade": null,
       "note": "err"
     },
@@ -3488,7 +4748,11 @@
       "grade": null,
       "note": "err"
     },
-    "CBAT": {
+    "CAAS": {
+      "grade": null,
+      "note": "err"
+    },
+    "BTQ": {
       "grade": null,
       "note": "err"
     },
@@ -3500,35 +4764,11 @@
       "grade": null,
       "note": "err"
     },
-    "CAAS": {
-      "grade": null,
-      "note": "err"
-    },
-    "AVX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "AVR": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CCLD": {
-      "grade": null,
-      "note": "err"
-    },
-    "CCSI": {
+    "CBAT": {
       "grade": null,
       "note": "err"
     },
     "CCEC": {
-      "grade": null,
-      "note": "err"
-    },
-    "AZI": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CEPL": {
       "grade": null,
       "note": "err"
     },
@@ -3540,7 +4780,7 @@
       "grade": null,
       "note": "err"
     },
-    "BWEN": {
+    "CEPL": {
       "grade": null,
       "note": "err"
     },
@@ -3548,7 +4788,11 @@
       "grade": null,
       "note": "err"
     },
-    "CGTL": {
+    "CCSI": {
+      "grade": null,
+      "note": "err"
+    },
+    "CCLD": {
       "grade": null,
       "note": "err"
     },
@@ -3556,11 +4800,15 @@
       "grade": null,
       "note": "err"
     },
-    "CETY": {
+    "CHKP": {
       "grade": null,
       "note": "err"
     },
-    "CHKP": {
+    "CHAI": {
+      "grade": null,
+      "note": "err"
+    },
+    "CLNE": {
       "grade": null,
       "note": "err"
     },
@@ -3572,10 +4820,6 @@
       "grade": null,
       "note": "err"
     },
-    "CNET": {
-      "grade": null,
-      "note": "err"
-    },
     "CMTL": {
       "grade": null,
       "note": "err"
@@ -3584,11 +4828,23 @@
       "grade": null,
       "note": "err"
     },
-    "CNEY": {
+    "CRDO": {
       "grade": null,
       "note": "err"
     },
-    "CRDO": {
+    "CETY": {
+      "grade": null,
+      "note": "err"
+    },
+    "CPSH": {
+      "grade": null,
+      "note": "err"
+    },
+    "CNET": {
+      "grade": null,
+      "note": "err"
+    },
+    "CNEY": {
       "grade": null,
       "note": "err"
     },
@@ -3600,7 +4856,7 @@
       "grade": null,
       "note": "err"
     },
-    "CSIQ": {
+    "DCX": {
       "grade": null,
       "note": "err"
     },
@@ -3608,11 +4864,19 @@
       "grade": null,
       "note": "err"
     },
+    "CSIQ": {
+      "grade": null,
+      "note": "err"
+    },
+    "CGTL": {
+      "grade": null,
+      "note": "err"
+    },
     "DETX": {
       "grade": null,
       "note": "err"
     },
-    "DCX": {
+    "DFLI": {
       "grade": null,
       "note": "err"
     },
@@ -3624,19 +4888,11 @@
       "grade": null,
       "note": "err"
     },
-    "CLNE": {
-      "grade": null,
-      "note": "err"
-    },
-    "DFLI": {
+    "DSY": {
       "grade": null,
       "note": "err"
     },
     "DRK": {
-      "grade": null,
-      "note": "err"
-    },
-    "DJT": {
       "grade": null,
       "note": "err"
     },
@@ -3648,15 +4904,7 @@
       "grade": null,
       "note": "err"
     },
-    "DTSS": {
-      "grade": null,
-      "note": "err"
-    },
-    "DUKR": {
-      "grade": null,
-      "note": "err"
-    },
-    "DUOT": {
+    "DJT": {
       "grade": null,
       "note": "err"
     },
@@ -3668,7 +4916,27 @@
       "grade": null,
       "note": "err"
     },
+    "DUOT": {
+      "grade": null,
+      "note": "err"
+    },
+    "DUKR": {
+      "grade": null,
+      "note": "err"
+    },
+    "ELBM": {
+      "grade": null,
+      "note": "err"
+    },
     "EFOI": {
+      "grade": null,
+      "note": "err"
+    },
+    "ELVR": {
+      "grade": null,
+      "note": "err"
+    },
+    "ENPH": {
       "grade": null,
       "note": "err"
     },
@@ -3680,19 +4948,11 @@
       "grade": null,
       "note": "err"
     },
-    "ELBM": {
-      "grade": null,
-      "note": "err"
-    },
-    "ELVR": {
-      "grade": null,
-      "note": "err"
-    },
-    "CHAI": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
     "ENGS": {
+      "grade": null,
+      "note": "err"
+    },
+    "ENLT": {
       "grade": null,
       "note": "err"
     },
@@ -3700,27 +4960,7 @@
       "grade": null,
       "note": "err"
     },
-    "CPSH": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ENLT": {
-      "grade": null,
-      "note": "err"
-    },
-    "EOSE": {
-      "grade": null,
-      "note": "err"
-    },
-    "DSY": {
-      "grade": null,
-      "note": "err"
-    },
-    "ENPH": {
-      "grade": null,
-      "note": "err"
-    },
-    "ERII": {
+    "EPSN": {
       "grade": null,
       "note": "err"
     },
@@ -3732,7 +4972,7 @@
       "grade": null,
       "note": "err"
     },
-    "EXYN": {
+    "ERII": {
       "grade": null,
       "note": "err"
     },
@@ -3740,23 +4980,15 @@
       "grade": null,
       "note": "err"
     },
-    "FABC": {
+    "EOSE": {
       "grade": null,
       "note": "err"
     },
-    "FBIO": {
+    "DTSS": {
       "grade": null,
       "note": "err"
     },
-    "FAC": {
-      "grade": null,
-      "note": "err"
-    },
-    "FCEL": {
-      "grade": null,
-      "note": "err"
-    },
-    "FEAM": {
+    "EXYN": {
       "grade": null,
       "note": "err"
     },
@@ -3764,11 +4996,31 @@
       "grade": null,
       "note": "err"
     },
+    "FBIO": {
+      "grade": null,
+      "note": "err"
+    },
+    "FCEL": {
+      "grade": null,
+      "note": "err"
+    },
+    "FAC": {
+      "grade": null,
+      "note": "err"
+    },
     "FFR": {
       "grade": null,
       "note": "err"
     },
-    "FIGR": {
+    "EZGO": {
+      "grade": null,
+      "note": "err"
+    },
+    "FEAM": {
+      "grade": null,
+      "note": "err"
+    },
+    "FABC": {
       "grade": null,
       "note": "err"
     },
@@ -3776,11 +5028,7 @@
       "grade": null,
       "note": "err"
     },
-    "FLGT": {
-      "grade": null,
-      "note": "err"
-    },
-    "FMST": {
+    "FLNC": {
       "grade": null,
       "note": "err"
     },
@@ -3788,7 +5036,15 @@
       "grade": null,
       "note": "err"
     },
-    "FLNC": {
+    "FIGR": {
+      "grade": null,
+      "note": "err"
+    },
+    "FMST": {
+      "grade": null,
+      "note": "err"
+    },
+    "FLGT": {
       "grade": null,
       "note": "err"
     },
@@ -3796,7 +5052,7 @@
       "grade": null,
       "note": "err"
     },
-    "EZGO": {
+    "FRTT": {
       "grade": null,
       "note": "err"
     },
@@ -3812,7 +5068,11 @@
       "grade": null,
       "note": "err"
     },
-    "FRTT": {
+    "FTFT": {
+      "grade": null,
+      "note": "err"
+    },
+    "FTEK": {
       "grade": null,
       "note": "err"
     },
@@ -3820,23 +5080,7 @@
       "grade": null,
       "note": "err"
     },
-    "FTAI": {
-      "grade": null,
-      "note": "err"
-    },
-    "GDEV": {
-      "grade": null,
-      "note": "err"
-    },
-    "GCT": {
-      "grade": null,
-      "note": "err"
-    },
     "GCGR": {
-      "grade": null,
-      "note": "err"
-    },
-    "FTFT": {
       "grade": null,
       "note": "err"
     },
@@ -3844,7 +5088,11 @@
       "grade": null,
       "note": "err"
     },
-    "GENB": {
+    "GCT": {
+      "grade": null,
+      "note": "err"
+    },
+    "GDEV": {
       "grade": null,
       "note": "err"
     },
@@ -3856,7 +5104,7 @@
       "grade": null,
       "note": "err"
     },
-    "GEOS": {
+    "GIPR": {
       "grade": null,
       "note": "err"
     },
@@ -3864,35 +5112,19 @@
       "grade": null,
       "note": "err"
     },
+    "GENB": {
+      "grade": null,
+      "note": "err"
+    },
+    "GEOS": {
+      "grade": null,
+      "note": "err"
+    },
+    "FTAI": {
+      "grade": null,
+      "note": "err"
+    },
     "GITS": {
-      "grade": null,
-      "note": "err"
-    },
-    "GIPR": {
-      "grade": null,
-      "note": "err"
-    },
-    "EPSN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GLTK": {
-      "grade": null,
-      "note": "err"
-    },
-    "GLNG": {
-      "grade": null,
-      "note": "err"
-    },
-    "GLND": {
-      "grade": null,
-      "note": "err"
-    },
-    "GMEX": {
-      "grade": null,
-      "note": "err"
-    },
-    "GRRR": {
       "grade": null,
       "note": "err"
     },
@@ -3900,23 +5132,31 @@
       "grade": null,
       "note": "err"
     },
+    "GLND": {
+      "grade": null,
+      "note": "err"
+    },
     "GNLX": {
       "grade": null,
       "note": "err"
     },
-    "FTEK": {
+    "GLNG": {
       "grade": null,
       "note": "err"
     },
-    "GRWG": {
+    "GLTK": {
       "grade": null,
       "note": "err"
     },
-    "GSIT": {
+    "GMEX": {
       "grade": null,
       "note": "err"
     },
-    "GVAI": {
+    "GRDX": {
+      "grade": null,
+      "note": "err"
+    },
+    "GRRR": {
       "grade": null,
       "note": "err"
     },
@@ -3924,15 +5164,31 @@
       "grade": null,
       "note": "err"
     },
+    "GSIT": {
+      "grade": null,
+      "note": "err"
+    },
     "GTEC": {
       "grade": null,
       "note": "err"
     },
-    "GXAI": {
+    "GVAI": {
       "grade": null,
       "note": "err"
     },
-    "HAO": {
+    "GRWG": {
+      "grade": null,
+      "note": "err"
+    },
+    "GSUN": {
+      "grade": null,
+      "note": "err"
+    },
+    "GWAV": {
+      "grade": null,
+      "note": "err"
+    },
+    "GXAI": {
       "grade": null,
       "note": "err"
     },
@@ -3944,7 +5200,15 @@
       "grade": null,
       "note": "err"
     },
-    "HKPD": {
+    "HCAI": {
+      "grade": null,
+      "note": "err"
+    },
+    "HAO": {
+      "grade": null,
+      "note": "err"
+    },
+    "HDSN": {
       "grade": null,
       "note": "err"
     },
@@ -3952,23 +5216,11 @@
       "grade": null,
       "note": "err"
     },
-    "HCAI": {
-      "grade": null,
-      "note": "err"
-    },
     "HNRG": {
       "grade": null,
       "note": "err"
     },
-    "HPAI": {
-      "grade": null,
-      "note": "err"
-    },
-    "HOLO": {
-      "grade": null,
-      "note": "err"
-    },
-    "GWAV": {
+    "HKPD": {
       "grade": null,
       "note": "err"
     },
@@ -3976,7 +5228,7 @@
       "grade": null,
       "note": "err"
     },
-    "HQ": {
+    "HOLO": {
       "grade": null,
       "note": "err"
     },
@@ -3984,39 +5236,15 @@
       "grade": null,
       "note": "err"
     },
+    "HQ": {
+      "grade": null,
+      "note": "err"
+    },
     "HTOO": {
       "grade": null,
       "note": "err"
     },
-    "ICCC": {
-      "grade": null,
-      "note": "err"
-    },
-    "IMA": {
-      "grade": null,
-      "note": "err"
-    },
-    "IGIC": {
-      "grade": null,
-      "note": "err"
-    },
-    "ICON": {
-      "grade": null,
-      "note": "err"
-    },
-    "IMTE": {
-      "grade": null,
-      "note": "err"
-    },
-    "IMSR": {
-      "grade": null,
-      "note": "err"
-    },
-    "INVZ": {
-      "grade": null,
-      "note": "err"
-    },
-    "INVE": {
+    "HPAI": {
       "grade": null,
       "note": "err"
     },
@@ -4024,63 +5252,35 @@
       "grade": null,
       "note": "err"
     },
-    "IRD": {
+    "IMSR": {
       "grade": null,
       "note": "err"
     },
-    "ISPR": {
+    "INVE": {
       "grade": null,
       "note": "err"
     },
-    "IPGP": {
+    "IMTE": {
       "grade": null,
       "note": "err"
     },
-    "JCSE": {
+    "ICON": {
       "grade": null,
       "note": "err"
     },
-    "KGEI": {
+    "IMA": {
       "grade": null,
       "note": "err"
     },
-    "KLXE": {
+    "ICCC": {
       "grade": null,
       "note": "err"
     },
-    "KITT": {
+    "INVZ": {
       "grade": null,
       "note": "err"
     },
-    "KIDZ": {
-      "grade": null,
-      "note": "err"
-    },
-    "GSUN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "GRDX": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "HDSN": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "KMTS": {
-      "grade": null,
-      "note": "err"
-    },
-    "KNDI": {
-      "grade": null,
-      "note": "err"
-    },
-    "KRYS": {
-      "grade": null,
-      "note": "err"
-    },
-    "KSMH": {
+    "IGIC": {
       "grade": null,
       "note": "err"
     },
@@ -4088,7 +5288,35 @@
       "grade": null,
       "note": "err"
     },
-    "LIQT": {
+    "IPGP": {
+      "grade": null,
+      "note": "err"
+    },
+    "ISPR": {
+      "grade": null,
+      "note": "err"
+    },
+    "IRD": {
+      "grade": null,
+      "note": "err"
+    },
+    "KGEI": {
+      "grade": null,
+      "note": "err"
+    },
+    "JCSE": {
+      "grade": null,
+      "note": "err"
+    },
+    "KITT": {
+      "grade": null,
+      "note": "err"
+    },
+    "KNDI": {
+      "grade": null,
+      "note": "err"
+    },
+    "KIDZ": {
       "grade": null,
       "note": "err"
     },
@@ -4096,7 +5324,19 @@
       "grade": null,
       "note": "err"
     },
-    "LIS": {
+    "KMTS": {
+      "grade": null,
+      "note": "err"
+    },
+    "KLXE": {
+      "grade": null,
+      "note": "err"
+    },
+    "KRYS": {
+      "grade": null,
+      "note": "err"
+    },
+    "LIFE": {
       "grade": null,
       "note": "err"
     },
@@ -4104,7 +5344,23 @@
       "grade": null,
       "note": "err"
     },
+    "LIQT": {
+      "grade": null,
+      "note": "err"
+    },
+    "KSMH": {
+      "grade": null,
+      "note": "err"
+    },
+    "LIS": {
+      "grade": null,
+      "note": "err"
+    },
     "LOBO": {
+      "grade": null,
+      "note": "err"
+    },
+    "LSE": {
       "grade": null,
       "note": "err"
     },
@@ -4112,11 +5368,15 @@
       "grade": null,
       "note": "err"
     },
+    "LPTH": {
+      "grade": null,
+      "note": "err"
+    },
     "LSAK": {
       "grade": null,
       "note": "err"
     },
-    "LSE": {
+    "LSCC": {
       "grade": null,
       "note": "err"
     },
@@ -4128,7 +5388,7 @@
       "grade": null,
       "note": "err"
     },
-    "LSCC": {
+    "MBRX": {
       "grade": null,
       "note": "err"
     },
@@ -4136,19 +5396,7 @@
       "grade": null,
       "note": "err"
     },
-    "MBAI": {
-      "grade": null,
-      "note": "err"
-    },
-    "MATH": {
-      "grade": null,
-      "note": "err"
-    },
     "MBOT": {
-      "grade": null,
-      "note": "err"
-    },
-    "MBRX": {
       "grade": null,
       "note": "err"
     },
@@ -4156,7 +5404,19 @@
       "grade": null,
       "note": "err"
     },
-    "LPTH": {
+    "MBAI": {
+      "grade": null,
+      "note": "err"
+    },
+    "MAKO": {
+      "grade": null,
+      "note": "err"
+    },
+    "MATH": {
+      "grade": null,
+      "note": "err"
+    },
+    "MGEE": {
       "grade": null,
       "note": "err"
     },
@@ -4172,19 +5432,19 @@
       "grade": null,
       "note": "err"
     },
-    "MGEE": {
+    "MNTK": {
       "grade": null,
       "note": "err"
     },
-    "MTEK": {
-      "grade": null,
-      "note": "err"
-    },
-    "MYGN": {
+    "MSAI": {
       "grade": null,
       "note": "err"
     },
     "MTEX": {
+      "grade": null,
+      "note": "err"
+    },
+    "MTEK": {
       "grade": null,
       "note": "err"
     },
@@ -4200,11 +5460,11 @@
       "grade": null,
       "note": "err"
     },
-    "NEXM": {
+    "MYGN": {
       "grade": null,
       "note": "err"
     },
-    "NEXR": {
+    "NEXM": {
       "grade": null,
       "note": "err"
     },
@@ -4212,11 +5472,19 @@
       "grade": null,
       "note": "err"
     },
-    "MNTK": {
+    "NFE": {
       "grade": null,
       "note": "err"
     },
-    "NFE": {
+    "NNNN": {
+      "grade": null,
+      "note": "err"
+    },
+    "NEXR": {
+      "grade": null,
+      "note": "err"
+    },
+    "NOEM": {
       "grade": null,
       "note": "err"
     },
@@ -4228,39 +5496,7 @@
       "grade": null,
       "note": "err"
     },
-    "NNNN": {
-      "grade": null,
-      "note": "err"
-    },
-    "NOEM": {
-      "grade": null,
-      "note": "err"
-    },
-    "LIFE": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "MSAI": {
-      "grade": null,
-      "note": "err"
-    },
-    "MAKO": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "NTCL": {
-      "grade": null,
-      "note": "err"
-    },
-    "NTIC": {
-      "grade": null,
-      "note": "err"
-    },
     "NSSC": {
-      "grade": null,
-      "note": "err"
-    },
-    "NSYS": {
       "grade": null,
       "note": "err"
     },
@@ -4268,23 +5504,27 @@
       "grade": null,
       "note": "err"
     },
+    "NUAI": {
+      "grade": null,
+      "note": "err"
+    },
+    "NSYS": {
+      "grade": null,
+      "note": "err"
+    },
+    "NTCL": {
+      "grade": null,
+      "note": "err"
+    },
+    "NTWK": {
+      "grade": null,
+      "note": "err"
+    },
+    "NTIC": {
+      "grade": null,
+      "note": "err"
+    },
     "NXAT": {
-      "grade": null,
-      "note": "err"
-    },
-    "NXTS": {
-      "grade": null,
-      "note": "err"
-    },
-    "NXL": {
-      "grade": null,
-      "note": "err"
-    },
-    "NUCL": {
-      "grade": null,
-      "note": "err"
-    },
-    "ODD": {
       "grade": null,
       "note": "err"
     },
@@ -4292,19 +5532,7 @@
       "grade": null,
       "note": "err"
     },
-    "ODYS": {
-      "grade": null,
-      "note": "err"
-    },
-    "OPEN": {
-      "grade": null,
-      "note": "err"
-    },
-    "OMSE": {
-      "grade": null,
-      "note": "err"
-    },
-    "ONEN": {
+    "NXL": {
       "grade": null,
       "note": "err"
     },
@@ -4312,11 +5540,19 @@
       "grade": null,
       "note": "err"
     },
-    "ONCY": {
+    "NXTS": {
       "grade": null,
       "note": "err"
     },
-    "ORKT": {
+    "NUCL": {
+      "grade": null,
+      "note": "err"
+    },
+    "ODYS": {
+      "grade": null,
+      "note": "err"
+    },
+    "ODD": {
       "grade": null,
       "note": "err"
     },
@@ -4324,11 +5560,15 @@
       "grade": null,
       "note": "err"
     },
-    "PARA": {
+    "ONCY": {
       "grade": null,
       "note": "err"
     },
-    "OST": {
+    "ONEN": {
+      "grade": null,
+      "note": "err"
+    },
+    "ORKT": {
       "grade": null,
       "note": "err"
     },
@@ -4336,15 +5576,15 @@
       "grade": null,
       "note": "err"
     },
-    "NUAI": {
+    "OMSE": {
       "grade": null,
       "note": "err"
     },
-    "PAVS": {
+    "OPEN": {
       "grade": null,
       "note": "err"
     },
-    "PCT": {
+    "OST": {
       "grade": null,
       "note": "err"
     },
@@ -4356,7 +5596,15 @@
       "grade": null,
       "note": "err"
     },
+    "PCT": {
+      "grade": null,
+      "note": "err"
+    },
     "PGY": {
+      "grade": null,
+      "note": "err"
+    },
+    "PARA": {
       "grade": null,
       "note": "err"
     },
@@ -4364,19 +5612,7 @@
       "grade": null,
       "note": "err"
     },
-    "PRCT": {
-      "grade": null,
-      "note": "err"
-    },
-    "PRFX": {
-      "grade": null,
-      "note": "err"
-    },
-    "PN": {
-      "grade": null,
-      "note": "err"
-    },
-    "PNRG": {
+    "PAVS": {
       "grade": null,
       "note": "err"
     },
@@ -4384,7 +5620,27 @@
       "grade": null,
       "note": "err"
     },
+    "PRCT": {
+      "grade": null,
+      "note": "err"
+    },
+    "PN": {
+      "grade": null,
+      "note": "err"
+    },
+    "PMA": {
+      "grade": null,
+      "note": "err"
+    },
+    "PNRG": {
+      "grade": null,
+      "note": "err"
+    },
     "PRTH": {
+      "grade": null,
+      "note": "err"
+    },
+    "PRFX": {
       "grade": null,
       "note": "err"
     },
@@ -4392,27 +5648,15 @@
       "grade": null,
       "note": "err"
     },
-    "PTEN": {
-      "grade": null,
-      "note": "err"
-    },
-    "QMCO": {
-      "grade": null,
-      "note": "err"
-    },
-    "PTN": {
-      "grade": null,
-      "note": "err"
-    },
-    "PSNY": {
-      "grade": null,
-      "note": "err"
-    },
     "QCLS": {
       "grade": null,
       "note": "err"
     },
-    "QTEX": {
+    "PTEN": {
+      "grade": null,
+      "note": "err"
+    },
+    "QSI": {
       "grade": null,
       "note": "err"
     },
@@ -4424,15 +5668,19 @@
       "grade": null,
       "note": "err"
     },
-    "QSI": {
+    "PTN": {
       "grade": null,
       "note": "err"
     },
-    "PMA": {
+    "QMCO": {
       "grade": null,
       "note": "err"
     },
-    "QXL": {
+    "PSNY": {
+      "grade": null,
+      "note": "err"
+    },
+    "QTEX": {
       "grade": null,
       "note": "err"
     },
@@ -4448,15 +5696,23 @@
       "grade": null,
       "note": "err"
     },
+    "RCMT": {
+      "grade": null,
+      "note": "err"
+    },
     "RCKT": {
       "grade": null,
       "note": "err"
     },
-    "RDGT": {
+    "QXL": {
       "grade": null,
       "note": "err"
     },
-    "RCMT": {
+    "RCON": {
+      "grade": null,
+      "note": "err"
+    },
+    "RGC": {
       "grade": null,
       "note": "err"
     },
@@ -4464,7 +5720,15 @@
       "grade": null,
       "note": "err"
     },
-    "RGC": {
+    "RKTO": {
+      "grade": null,
+      "note": "err"
+    },
+    "RXT": {
+      "grade": null,
+      "note": "err"
+    },
+    "RDGT": {
       "grade": null,
       "note": "err"
     },
@@ -4476,19 +5740,23 @@
       "grade": null,
       "note": "err"
     },
-    "RKTO": {
-      "grade": null,
-      "note": "err"
-    },
     "RR": {
       "grade": null,
       "note": "err"
     },
-    "RXT": {
+    "RZLV": {
       "grade": null,
       "note": "err"
     },
-    "RZLV": {
+    "SANA": {
+      "grade": null,
+      "note": "err"
+    },
+    "SDA": {
+      "grade": null,
+      "note": "err"
+    },
+    "SAIQ": {
       "grade": null,
       "note": "err"
     },
@@ -4500,11 +5768,7 @@
       "grade": null,
       "note": "err"
     },
-    "SANA": {
-      "grade": null,
-      "note": "err"
-    },
-    "SAIQ": {
+    "SEDG": {
       "grade": null,
       "note": "err"
     },
@@ -4512,11 +5776,11 @@
       "grade": null,
       "note": "err"
     },
-    "SEED": {
+    "SHAZ": {
       "grade": null,
       "note": "err"
     },
-    "SGML": {
+    "SEED": {
       "grade": null,
       "note": "err"
     },
@@ -4524,31 +5788,7 @@
       "grade": null,
       "note": "err"
     },
-    "SDA": {
-      "grade": null,
-      "note": "err"
-    },
-    "SEDG": {
-      "grade": null,
-      "note": "err"
-    },
-    "RCON": {
-      "grade": null,
-      "note": "err"
-    },
-    "SHAZ": {
-      "grade": null,
-      "note": "err"
-    },
     "SHLS": {
-      "grade": null,
-      "note": "err"
-    },
-    "SIGA": {
-      "grade": null,
-      "note": "err"
-    },
-    "SINT": {
       "grade": null,
       "note": "err"
     },
@@ -4556,7 +5796,11 @@
       "grade": null,
       "note": "err"
     },
-    "SLGL": {
+    "SGML": {
+      "grade": null,
+      "note": "err"
+    },
+    "SIGA": {
       "grade": null,
       "note": "err"
     },
@@ -4564,19 +5808,15 @@
       "grade": null,
       "note": "err"
     },
+    "SMTC": {
+      "grade": null,
+      "note": "err"
+    },
+    "SINT": {
+      "grade": null,
+      "note": "err"
+    },
     "SNES": {
-      "grade": null,
-      "note": "err"
-    },
-    "SNT": {
-      "grade": null,
-      "note": "err"
-    },
-    "SOLS": {
-      "grade": null,
-      "note": "err"
-    },
-    "SOPH": {
       "grade": null,
       "note": "err"
     },
@@ -4584,15 +5824,15 @@
       "grade": null,
       "note": "err"
     },
-    "SOXX": {
+    "SOLS": {
       "grade": null,
       "note": "err"
     },
-    "SPCX": {
+    "SNT": {
       "grade": null,
       "note": "err"
     },
-    "SUNE": {
+    "SOPH": {
       "grade": null,
       "note": "err"
     },
@@ -4600,11 +5840,15 @@
       "grade": null,
       "note": "err"
     },
-    "SSRM": {
+    "SPCX": {
       "grade": null,
       "note": "err"
     },
-    "STI": {
+    "SOXX": {
+      "grade": null,
+      "note": "err"
+    },
+    "SUNE": {
       "grade": null,
       "note": "err"
     },
@@ -4612,7 +5856,11 @@
       "grade": null,
       "note": "err"
     },
-    "SMTC": {
+    "STI": {
+      "grade": null,
+      "note": "err"
+    },
+    "SSRM": {
       "grade": null,
       "note": "err"
     },
@@ -4624,10 +5872,6 @@
       "grade": null,
       "note": "err"
     },
-    "TACT": {
-      "grade": null,
-      "note": "err"
-    },
     "TATT": {
       "grade": null,
       "note": "err"
@@ -4636,15 +5880,19 @@
       "grade": null,
       "note": "err"
     },
-    "TNMG": {
+    "TACT": {
+      "grade": null,
+      "note": "err"
+    },
+    "TDTH": {
+      "grade": null,
+      "note": "err"
+    },
+    "TLN": {
       "grade": null,
       "note": "err"
     },
     "TMC": {
-      "grade": null,
-      "note": "err"
-    },
-    "TRSG": {
       "grade": null,
       "note": "err"
     },
@@ -4656,18 +5904,6 @@
       "grade": null,
       "note": "err"
     },
-    "TDTH": {
-      "grade": null,
-      "note": "err"
-    },
-    "TSEM": {
-      "grade": null,
-      "note": "err"
-    },
-    "TSHA": {
-      "grade": null,
-      "note": "err"
-    },
     "TRT": {
       "grade": null,
       "note": "err"
@@ -4676,31 +5912,23 @@
       "grade": null,
       "note": "err"
     },
+    "TSHA": {
+      "grade": null,
+      "note": "err"
+    },
+    "TNMG": {
+      "grade": null,
+      "note": "err"
+    },
+    "TSEM": {
+      "grade": null,
+      "note": "err"
+    },
     "TTGT": {
       "grade": null,
       "note": "err"
     },
-    "TTMI": {
-      "grade": null,
-      "note": "err"
-    },
-    "UFPT": {
-      "grade": null,
-      "note": "err"
-    },
-    "UCFI": {
-      "grade": null,
-      "note": "err"
-    },
-    "TLN": {
-      "grade": null,
-      "note": "err"
-    },
-    "UROY": {
-      "grade": null,
-      "note": "err"
-    },
-    "TUSK": {
+    "TRSG": {
       "grade": null,
       "note": "err"
     },
@@ -4708,7 +5936,23 @@
       "grade": null,
       "note": "err"
     },
+    "TUSK": {
+      "grade": null,
+      "note": "err"
+    },
     "USAR": {
+      "grade": null,
+      "note": "err"
+    },
+    "UCFI": {
+      "grade": null,
+      "note": "err"
+    },
+    "UROY": {
+      "grade": null,
+      "note": "err"
+    },
+    "UFPT": {
       "grade": null,
       "note": "err"
     },
@@ -4716,7 +5960,19 @@
       "grade": null,
       "note": "err"
     },
-    "VAI": {
+    "TTMI": {
+      "grade": null,
+      "note": "err"
+    },
+    "VIR": {
+      "grade": null,
+      "note": "err"
+    },
+    "VMAR": {
+      "grade": null,
+      "note": "err"
+    },
+    "WDAF": {
       "grade": null,
       "note": "err"
     },
@@ -4728,7 +5984,7 @@
       "grade": null,
       "note": "err"
     },
-    "VMAR": {
+    "VAI": {
       "grade": null,
       "note": "err"
     },
@@ -4740,11 +5996,15 @@
       "grade": null,
       "note": "err"
     },
+    "WRAP": {
+      "grade": null,
+      "note": "err"
+    },
     "WETH": {
       "grade": null,
       "note": "err"
     },
-    "WDAF": {
+    "WGS": {
       "grade": null,
       "note": "err"
     },
@@ -4752,7 +6012,7 @@
       "grade": null,
       "note": "err"
     },
-    "WGS": {
+    "WIMI": {
       "grade": null,
       "note": "err"
     },
@@ -4768,27 +6028,7 @@
       "grade": null,
       "note": "err"
     },
-    "WRAP": {
-      "grade": null,
-      "note": "err"
-    },
     "XBIT": {
-      "grade": null,
-      "note": "err"
-    },
-    "WIMI": {
-      "grade": null,
-      "note": "err"
-    },
-    "VIR": {
-      "grade": null,
-      "note": "err"
-    },
-    "XELLL": {
-      "grade": null,
-      "note": "err"
-    },
-    "XE": {
       "grade": null,
       "note": "err"
     },
@@ -4796,15 +6036,19 @@
       "grade": null,
       "note": "err"
     },
-    "NTWK": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "YAAS": {
+    "XE": {
       "grade": null,
       "note": "err"
     },
-    "YDDL": {
+    "XELLL": {
+      "grade": null,
+      "note": "err"
+    },
+    "ZBAO": {
+      "grade": null,
+      "note": "err"
+    },
+    "YAAS": {
       "grade": null,
       "note": "err"
     },
@@ -4812,7 +6056,7 @@
       "grade": null,
       "note": "err"
     },
-    "ZENA": {
+    "YDDL": {
       "grade": null,
       "note": "err"
     },
@@ -4820,15 +6064,15 @@
       "grade": null,
       "note": "err"
     },
-    "AADX": {
-      "grade": null,
-      "note": "err"
-    },
     "ZEO": {
       "grade": null,
       "note": "err"
     },
-    "ABG": {
+    "ZENA": {
+      "grade": null,
+      "note": "err"
+    },
+    "ZYBT": {
       "grade": null,
       "note": "err"
     },
@@ -4836,11 +6080,11 @@
       "grade": null,
       "note": "err"
     },
-    "AIM": {
+    "AADX": {
       "grade": null,
       "note": "err"
     },
-    "AIQD": {
+    "AIM": {
       "grade": null,
       "note": "err"
     },
@@ -4848,11 +6092,11 @@
       "grade": null,
       "note": "err"
     },
-    "AIT": {
+    "ABG": {
       "grade": null,
       "note": "err"
     },
-    "AMR": {
+    "AIQD": {
       "grade": null,
       "note": "err"
     },
@@ -4860,15 +6104,15 @@
       "grade": null,
       "note": "err"
     },
+    "AIVL": {
+      "grade": null,
+      "note": "err"
+    },
     "AMBP": {
       "grade": null,
       "note": "err"
     },
-    "AMPY": {
-      "grade": null,
-      "note": "err"
-    },
-    "AIVL": {
+    "AIT": {
       "grade": null,
       "note": "err"
     },
@@ -4876,7 +6120,11 @@
       "grade": null,
       "note": "err"
     },
-    "AUXX": {
+    "AMR": {
+      "grade": null,
+      "note": "err"
+    },
+    "AMPY": {
       "grade": null,
       "note": "err"
     },
@@ -4884,7 +6132,7 @@
       "grade": null,
       "note": "err"
     },
-    "ARLO": {
+    "AUXX": {
       "grade": null,
       "note": "err"
     },
@@ -4892,7 +6140,7 @@
       "grade": null,
       "note": "err"
     },
-    "BESS": {
+    "ARLO": {
       "grade": null,
       "note": "err"
     },
@@ -4900,11 +6148,7 @@
       "grade": null,
       "note": "err"
     },
-    "BGR": {
-      "grade": null,
-      "note": "err"
-    },
-    "BETA": {
+    "BKTI": {
       "grade": null,
       "note": "err"
     },
@@ -4912,11 +6156,19 @@
       "grade": null,
       "note": "err"
     },
-    "BUD": {
+    "B": {
       "grade": null,
       "note": "err"
     },
-    "BMNR": {
+    "BGR": {
+      "grade": null,
+      "note": "err"
+    },
+    "BESS": {
+      "grade": null,
+      "note": "err"
+    },
+    "BETA": {
       "grade": null,
       "note": "err"
     },
@@ -4924,11 +6176,11 @@
       "grade": null,
       "note": "err"
     },
-    "BKTI": {
+    "BMNR": {
       "grade": null,
       "note": "err"
     },
-    "BTE": {
+    "BVN": {
       "grade": null,
       "note": "err"
     },
@@ -4936,11 +6188,15 @@
       "grade": null,
       "note": "err"
     },
-    "CCEL": {
+    "BUD": {
       "grade": null,
       "note": "err"
     },
-    "BVN": {
+    "BTE": {
+      "grade": null,
+      "note": "err"
+    },
+    "CCEL": {
       "grade": null,
       "note": "err"
     },
@@ -4952,11 +6208,7 @@
       "grade": null,
       "note": "err"
     },
-    "CMBT": {
-      "grade": null,
-      "note": "err"
-    },
-    "CMSA": {
+    "CMSD": {
       "grade": null,
       "note": "err"
     },
@@ -4968,15 +6220,19 @@
       "grade": null,
       "note": "err"
     },
+    "CMT": {
+      "grade": null,
+      "note": "err"
+    },
     "CMSC": {
       "grade": null,
       "note": "err"
     },
-    "CMSD": {
+    "CMSA": {
       "grade": null,
       "note": "err"
     },
-    "CQP": {
+    "CMBT": {
       "grade": null,
       "note": "err"
     },
@@ -4984,23 +6240,11 @@
       "grade": null,
       "note": "err"
     },
-    "CRS": {
-      "grade": null,
-      "note": "err"
-    },
-    "CMT": {
-      "grade": null,
-      "note": "err"
-    },
-    "CTEV": {
+    "CQP": {
       "grade": null,
       "note": "err"
     },
     "CWEN": {
-      "grade": null,
-      "note": "err"
-    },
-    "CVI": {
       "grade": null,
       "note": "err"
     },
@@ -5012,11 +6256,15 @@
       "grade": null,
       "note": "err"
     },
-    "DEC": {
+    "CVI": {
       "grade": null,
       "note": "err"
     },
-    "DBE": {
+    "CTEV": {
+      "grade": null,
+      "note": "err"
+    },
+    "CRS": {
       "grade": null,
       "note": "err"
     },
@@ -5024,15 +6272,7 @@
       "grade": null,
       "note": "err"
     },
-    "ZYBT": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "CYD": {
-      "grade": null,
-      "note": "err"
-    },
-    "DBB": {
+    "DTB": {
       "grade": null,
       "note": "err"
     },
@@ -5040,7 +6280,11 @@
       "grade": null,
       "note": "err"
     },
-    "DUG": {
+    "DBB": {
+      "grade": null,
+      "note": "err"
+    },
+    "DEC": {
       "grade": null,
       "note": "err"
     },
@@ -5048,15 +6292,11 @@
       "grade": null,
       "note": "err"
     },
-    "DTB": {
+    "DBE": {
       "grade": null,
       "note": "err"
     },
-    "DTK": {
-      "grade": null,
-      "note": "err"
-    },
-    "DXC": {
+    "CYD": {
       "grade": null,
       "note": "err"
     },
@@ -5068,7 +6308,11 @@
       "grade": null,
       "note": "err"
     },
-    "DUKB": {
+    "DXC": {
+      "grade": null,
+      "note": "err"
+    },
+    "DUG": {
       "grade": null,
       "note": "err"
     },
@@ -5076,7 +6320,15 @@
       "grade": null,
       "note": "err"
     },
-    "EMN": {
+    "DTK": {
+      "grade": null,
+      "note": "err"
+    },
+    "DTG": {
+      "grade": null,
+      "note": "err"
+    },
+    "DUKB": {
       "grade": null,
       "note": "err"
     },
@@ -5088,6 +6340,14 @@
       "grade": null,
       "note": "err"
     },
+    "EMN": {
+      "grade": null,
+      "note": "err"
+    },
+    "EVTL": {
+      "grade": null,
+      "note": "err"
+    },
     "ET": {
       "grade": null,
       "note": "err"
@@ -5096,7 +6356,11 @@
       "grade": null,
       "note": "err"
     },
-    "EVTL": {
+    "EXP": {
+      "grade": null,
+      "note": "err"
+    },
+    "FSM": {
       "grade": null,
       "note": "err"
     },
@@ -5104,19 +6368,7 @@
       "grade": null,
       "note": "err"
     },
-    "EXP": {
-      "grade": null,
-      "note": "err"
-    },
-    "FET": {
-      "grade": null,
-      "note": "err"
-    },
-    "FN": {
-      "grade": null,
-      "note": "err"
-    },
-    "FSM": {
+    "GAM": {
       "grade": null,
       "note": "err"
     },
@@ -5128,11 +6380,7 @@
       "grade": null,
       "note": "err"
     },
-    "GAM": {
-      "grade": null,
-      "note": "err"
-    },
-    "GBR": {
+    "FN": {
       "grade": null,
       "note": "err"
     },
@@ -5140,11 +6388,7 @@
       "grade": null,
       "note": "err"
     },
-    "GEL": {
-      "grade": null,
-      "note": "err"
-    },
-    "GMTL": {
+    "GBR": {
       "grade": null,
       "note": "err"
     },
@@ -5152,11 +6396,15 @@
       "grade": null,
       "note": "err"
     },
-    "GLDG": {
+    "GMTL": {
       "grade": null,
       "note": "err"
     },
-    "GORO": {
+    "GEL": {
+      "grade": null,
+      "note": "err"
+    },
+    "GLDG": {
       "grade": null,
       "note": "err"
     },
@@ -5168,15 +6416,11 @@
       "grade": null,
       "note": "err"
     },
+    "GORO": {
+      "grade": null,
+      "note": "err"
+    },
     "GPI": {
-      "grade": null,
-      "note": "err"
-    },
-    "GTE": {
-      "grade": null,
-      "note": "err"
-    },
-    "HMY": {
       "grade": null,
       "note": "err"
     },
@@ -5184,11 +6428,11 @@
       "grade": null,
       "note": "err"
     },
-    "HTFC": {
+    "HLIO": {
       "grade": null,
       "note": "err"
     },
-    "HLIO": {
+    "INDO": {
       "grade": null,
       "note": "err"
     },
@@ -5196,7 +6440,11 @@
       "grade": null,
       "note": "err"
     },
-    "IVAI": {
+    "HMY": {
+      "grade": null,
+      "note": "err"
+    },
+    "FET": {
       "grade": null,
       "note": "err"
     },
@@ -5204,7 +6452,11 @@
       "grade": null,
       "note": "err"
     },
-    "ITP": {
+    "HTFC": {
+      "grade": null,
+      "note": "err"
+    },
+    "IVAI": {
       "grade": null,
       "note": "err"
     },
@@ -5212,15 +6464,11 @@
       "grade": null,
       "note": "err"
     },
-    "KOS": {
+    "ITP": {
       "grade": null,
       "note": "err"
     },
-    "KTH": {
-      "grade": null,
-      "note": "err"
-    },
-    "KULR": {
+    "LAR": {
       "grade": null,
       "note": "err"
     },
@@ -5232,11 +6480,15 @@
       "grade": null,
       "note": "err"
     },
-    "LAR": {
+    "KULR": {
       "grade": null,
       "note": "err"
     },
-    "LCTX": {
+    "KOS": {
+      "grade": null,
+      "note": "err"
+    },
+    "KTH": {
       "grade": null,
       "note": "err"
     },
@@ -5244,11 +6496,11 @@
       "grade": null,
       "note": "err"
     },
-    "LZM": {
+    "LUD": {
       "grade": null,
       "note": "err"
     },
-    "LUD": {
+    "LCTX": {
       "grade": null,
       "note": "err"
     },
@@ -5256,19 +6508,11 @@
       "grade": null,
       "note": "err"
     },
-    "INDO": {
-      "grade": null,
-      "note": "err"
-    },
-    "MCY": {
-      "grade": null,
-      "note": "err"
-    },
     "MDA": {
       "grade": null,
       "note": "err"
     },
-    "MDRN": {
+    "LZM": {
       "grade": null,
       "note": "err"
     },
@@ -5276,7 +6520,11 @@
       "grade": null,
       "note": "err"
     },
-    "MIR": {
+    "MDRN": {
+      "grade": null,
+      "note": "err"
+    },
+    "MCY": {
       "grade": null,
       "note": "err"
     },
@@ -5284,11 +6532,15 @@
       "grade": null,
       "note": "err"
     },
-    "MTUS": {
+    "MIR": {
       "grade": null,
       "note": "err"
     },
-    "MTA": {
+    "GTE": {
+      "grade": null,
+      "note": "err"
+    },
+    "MTUS": {
       "grade": null,
       "note": "err"
     },
@@ -5296,35 +6548,11 @@
       "grade": null,
       "note": "err"
     },
-    "MITQ": {
+    "MTA": {
       "grade": null,
       "note": "err"
-    },
-    "B": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "DTG": {
-      "grade": null,
-      "note": "カバレッジ不足"
-    },
-    "ZBAO": {
-      "grade": null,
-      "note": "カバレッジ不足"
     },
     "MTX": {
-      "grade": null,
-      "note": "err"
-    },
-    "MXC": {
-      "grade": null,
-      "note": "err"
-    },
-    "NET": {
-      "grade": null,
-      "note": "err"
-    },
-    "MX": {
       "grade": null,
       "note": "err"
     },
@@ -5336,7 +6564,15 @@
       "grade": null,
       "note": "err"
     },
-    "NXE": {
+    "MXC": {
+      "grade": null,
+      "note": "err"
+    },
+    "MX": {
+      "grade": null,
+      "note": "err"
+    },
+    "NET": {
       "grade": null,
       "note": "err"
     },
@@ -5344,7 +6580,23 @@
       "grade": null,
       "note": "err"
     },
+    "NINE": {
+      "grade": null,
+      "note": "err"
+    },
+    "NXE": {
+      "grade": null,
+      "note": "err"
+    },
     "NTIP": {
+      "grade": null,
+      "note": "err"
+    },
+    "MITQ": {
+      "grade": null,
+      "note": "err"
+    },
+    "NRGV": {
       "grade": null,
       "note": "err"
     },
@@ -5352,23 +6604,15 @@
       "grade": null,
       "note": "err"
     },
+    "OPTT": {
+      "grade": null,
+      "note": "err"
+    },
     "OGE": {
       "grade": null,
       "note": "err"
     },
-    "ORA": {
-      "grade": null,
-      "note": "err"
-    },
-    "OTF": {
-      "grade": null,
-      "note": "err"
-    },
     "PAR": {
-      "grade": null,
-      "note": "err"
-    },
-    "OPTT": {
       "grade": null,
       "note": "err"
     },
@@ -5380,7 +6624,19 @@
       "grade": null,
       "note": "err"
     },
-    "PKE": {
+    "PCOR": {
+      "grade": null,
+      "note": "err"
+    },
+    "OTF": {
+      "grade": null,
+      "note": "err"
+    },
+    "ORA": {
+      "grade": null,
+      "note": "err"
+    },
+    "PLG": {
       "grade": null,
       "note": "err"
     },
@@ -5388,11 +6644,11 @@
       "grade": null,
       "note": "err"
     },
-    "PCOR": {
+    "PKE": {
       "grade": null,
       "note": "err"
     },
-    "PLG": {
+    "POAS": {
       "grade": null,
       "note": "err"
     },
@@ -5404,19 +6660,11 @@
       "grade": null,
       "note": "err"
     },
-    "REA": {
-      "grade": null,
-      "note": "err"
-    },
     "QSPC": {
       "grade": null,
       "note": "err"
     },
-    "POAS": {
-      "grade": null,
-      "note": "err"
-    },
-    "NRGV": {
+    "REA": {
       "grade": null,
       "note": "err"
     },
@@ -5424,15 +6672,11 @@
       "grade": null,
       "note": "err"
     },
-    "REI": {
-      "grade": null,
-      "note": "err"
-    },
-    "RNGR": {
-      "grade": null,
-      "note": "err"
-    },
     "RGNT": {
+      "grade": null,
+      "note": "err"
+    },
+    "REI": {
       "grade": null,
       "note": "err"
     },
@@ -5440,11 +6684,15 @@
       "grade": null,
       "note": "err"
     },
-    "ROM": {
+    "RNGR": {
       "grade": null,
       "note": "err"
     },
-    "SBMT": {
+    "RVP": {
+      "grade": null,
+      "note": "err"
+    },
+    "SAH": {
       "grade": null,
       "note": "err"
     },
@@ -5452,7 +6700,15 @@
       "grade": null,
       "note": "err"
     },
+    "ROM": {
+      "grade": null,
+      "note": "err"
+    },
     "SD": {
+      "grade": null,
+      "note": "err"
+    },
+    "SBMT": {
       "grade": null,
       "note": "err"
     },
@@ -5464,11 +6720,7 @@
       "grade": null,
       "note": "err"
     },
-    "SAH": {
-      "grade": null,
-      "note": "err"
-    },
-    "SLI": {
+    "SLSR": {
       "grade": null,
       "note": "err"
     },
@@ -5476,35 +6728,15 @@
       "grade": null,
       "note": "err"
     },
-    "SMHD": {
-      "grade": null,
-      "note": "err"
-    },
-    "SLSR": {
-      "grade": null,
-      "note": "err"
-    },
     "SMN": {
       "grade": null,
       "note": "err"
     },
-    "SSMR": {
+    "SMHD": {
       "grade": null,
       "note": "err"
     },
-    "STDN": {
-      "grade": null,
-      "note": "err"
-    },
-    "SPXC": {
-      "grade": null,
-      "note": "err"
-    },
-    "ST": {
-      "grade": null,
-      "note": "err"
-    },
-    "SSG": {
+    "SLI": {
       "grade": null,
       "note": "err"
     },
@@ -5512,11 +6744,11 @@
       "grade": null,
       "note": "err"
     },
-    "SXT": {
+    "ST": {
       "grade": null,
       "note": "err"
     },
-    "RVP": {
+    "STDN": {
       "grade": null,
       "note": "err"
     },
@@ -5524,19 +6756,19 @@
       "grade": null,
       "note": "err"
     },
+    "SSMR": {
+      "grade": null,
+      "note": "err"
+    },
+    "SPXC": {
+      "grade": null,
+      "note": "err"
+    },
+    "SSG": {
+      "grade": null,
+      "note": "err"
+    },
     "SXC": {
-      "grade": null,
-      "note": "err"
-    },
-    "TE": {
-      "grade": null,
-      "note": "err"
-    },
-    "TEN": {
-      "grade": null,
-      "note": "err"
-    },
-    "TALO": {
       "grade": null,
       "note": "err"
     },
@@ -5544,11 +6776,23 @@
       "grade": null,
       "note": "err"
     },
-    "TKC": {
+    "TEN": {
       "grade": null,
       "note": "err"
     },
-    "TGE": {
+    "TE": {
+      "grade": null,
+      "note": "err"
+    },
+    "TALO": {
+      "grade": null,
+      "note": "err"
+    },
+    "TGB": {
+      "grade": null,
+      "note": "err"
+    },
+    "SXT": {
       "grade": null,
       "note": "err"
     },
@@ -5556,7 +6800,15 @@
       "grade": null,
       "note": "err"
     },
-    "TSM": {
+    "TGE": {
+      "grade": null,
+      "note": "err"
+    },
+    "TKC": {
+      "grade": null,
+      "note": "err"
+    },
+    "TMDE": {
       "grade": null,
       "note": "err"
     },
@@ -5564,23 +6816,15 @@
       "grade": null,
       "note": "err"
     },
-    "TXNM": {
-      "grade": null,
-      "note": "err"
-    },
     "TMQ": {
       "grade": null,
       "note": "err"
     },
+    "TSM": {
+      "grade": null,
+      "note": "err"
+    },
     "TTI": {
-      "grade": null,
-      "note": "err"
-    },
-    "TYG": {
-      "grade": null,
-      "note": "err"
-    },
-    "UYM": {
       "grade": null,
       "note": "err"
     },
@@ -5592,23 +6836,23 @@
       "grade": null,
       "note": "err"
     },
-    "USD": {
-      "grade": null,
-      "note": "err"
-    },
-    "VTS": {
-      "grade": null,
-      "note": "err"
-    },
-    "VLN": {
-      "grade": null,
-      "note": "err"
-    },
     "VET": {
       "grade": null,
       "note": "err"
     },
-    "VSH": {
+    "USD": {
+      "grade": null,
+      "note": "err"
+    },
+    "UYM": {
+      "grade": null,
+      "note": "err"
+    },
+    "TYG": {
+      "grade": null,
+      "note": "err"
+    },
+    "TXNM": {
       "grade": null,
       "note": "err"
     },
@@ -5616,7 +6860,23 @@
       "grade": null,
       "note": "err"
     },
-    "TGB": {
+    "VSH": {
+      "grade": null,
+      "note": "err"
+    },
+    "VLN": {
+      "grade": null,
+      "note": "err"
+    },
+    "WAGI": {
+      "grade": null,
+      "note": "err"
+    },
+    "WDEF": {
+      "grade": null,
+      "note": "err"
+    },
+    "VTS": {
       "grade": null,
       "note": "err"
     },
@@ -5628,19 +6888,7 @@
       "grade": null,
       "note": "err"
     },
-    "WDEF": {
-      "grade": null,
-      "note": "err"
-    },
-    "WDRN": {
-      "grade": null,
-      "note": "err"
-    },
-    "WAGI": {
-      "grade": null,
-      "note": "err"
-    },
-    "WTAI": {
+    "WPM": {
       "grade": null,
       "note": "err"
     },
@@ -5648,15 +6896,7 @@
       "grade": null,
       "note": "err"
     },
-    "WTS": {
-      "grade": null,
-      "note": "err"
-    },
-    "WTID": {
-      "grade": null,
-      "note": "err"
-    },
-    "XTND": {
+    "WDRN": {
       "grade": null,
       "note": "err"
     },
@@ -5664,17 +6904,21 @@
       "grade": null,
       "note": "err"
     },
-    "WPM": {
+    "WTAI": {
       "grade": null,
       "note": "err"
     },
-    "NINE": {
+    "XTND": {
       "grade": null,
-      "note": "カバレッジ不足"
+      "note": "err"
     },
-    "TMDE": {
+    "WTID": {
       "grade": null,
-      "note": "カバレッジ不足"
+      "note": "err"
+    },
+    "WTS": {
+      "grade": null,
+      "note": "err"
     }
   }
 }
